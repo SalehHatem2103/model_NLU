@@ -1,0 +1,2467 @@
+{
+  "model": "kandil7",
+  "dataset": "niyyah_test",
+  "num_samples": 263,
+  "num_classes": 5,
+  "accuracy": 0.6273764258555133,
+  "macro_precision": 0.4201825602879669,
+  "macro_recall": 0.3125907111756169,
+  "macro_f1": 0.3304133162765961,
+  "weighted_precision": 0.8393512871922809,
+  "weighted_recall": 0.6273764258555133,
+  "weighted_f1": 0.662050424904511,
+  "per_class": {
+    "call_contact": {
+      "precision": 0.7857142857142857,
+      "recall": 0.6226415094339622,
+      "f1": 0.6947368421052632,
+      "support": 53
+    },
+    "open_app": {
+      "precision": 1.0,
+      "recall": 0.3269230769230769,
+      "f1": 0.4927536231884058,
+      "support": 52
+    },
+    "read_time": {
+      "precision": 0.8301886792452831,
+      "recall": 0.8301886792452831,
+      "f1": 0.8301886792452831,
+      "support": 53
+    },
+    "send_whatsapp": {
+      "precision": 0.9473684210526315,
+      "recall": 0.34615384615384615,
+      "f1": 0.5070422535211268,
+      "support": 52
+    },
+    "set_alarm": {
+      "precision": 0.6385542168674698,
+      "recall": 1.0,
+      "f1": 0.7794117647058824,
+      "support": 53
+    }
+  },
+  "confusion_matrix": {
+    "labels": [
+      "call_contact",
+      "open_app",
+      "read_time",
+      "send_whatsapp",
+      "set_alarm"
+    ],
+    "matrix": [
+      [
+        33,
+        0,
+        2,
+        1,
+        7
+      ],
+      [
+        0,
+        17,
+        7,
+        0,
+        9
+      ],
+      [
+        0,
+        0,
+        44,
+        0,
+        9
+      ],
+      [
+        9,
+        0,
+        0,
+        18,
+        5
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        53
+      ]
+    ]
+  },
+  "details": [
+    {
+      "index": 210,
+      "text": "قول لي وقت أذان المغرب قبل لا أنسى",
+      "niyyah_intent": "الاستعلام عن الوقت",
+      "expected_model_label": "read_time",
+      "predicted_model_label": "read_time",
+      "confidence": 0.5800088047981262,
+      "correct": true
+    },
+    {
+      "index": 211,
+      "text": "اعرض وقت الاختبار",
+      "niyyah_intent": "الاستعلام عن الوقت",
+      "expected_model_label": "read_time",
+      "predicted_model_label": "set_alarm",
+      "confidence": 0.761275053024292,
+      "correct": false
+    },
+    {
+      "index": 212,
+      "text": "ياليت تقول لي وقت المحاضرة",
+      "niyyah_intent": "الاستعلام عن الوقت",
+      "expected_model_label": "read_time",
+      "predicted_model_label": "read_time",
+      "confidence": 0.9325786828994751,
+      "correct": true
+    },
+    {
+      "index": 213,
+      "text": "لو تقدر تعرض وقت التدريب دحين",
+      "niyyah_intent": "الاستعلام عن الوقت",
+      "expected_model_label": "read_time",
+      "predicted_model_label": "read_time",
+      "confidence": 0.8616014719009399,
+      "correct": true
+    },
+    {
+      "index": 214,
+      "text": "أبغى تقول لي وقت موعد الرحلة دحين",
+      "niyyah_intent": "الاستعلام عن الوقت",
+      "expected_model_label": "read_time",
+      "predicted_model_label": "read_time",
+      "confidence": 0.9480761289596558,
+      "correct": true
+    },
+    {
+      "index": 215,
+      "text": "الصراحة تأخرنا عن أذان المغرب ولا باقي دحين؟",
+      "niyyah_intent": "الاستعلام عن الوقت",
+      "expected_model_label": "read_time",
+      "predicted_model_label": "read_time",
+      "confidence": 0.8532302379608154,
+      "correct": true
+    },
+    {
+      "index": 216,
+      "text": "كم باقي على الدوام؟",
+      "niyyah_intent": "الاستعلام عن الوقت",
+      "expected_model_label": "read_time",
+      "predicted_model_label": "read_time",
+      "confidence": 0.9578675031661987,
+      "correct": true
+    },
+    {
+      "index": 217,
+      "text": "ياليت تقول لي وقت الغداء مرة ضروري",
+      "niyyah_intent": "الاستعلام عن الوقت",
+      "expected_model_label": "read_time",
+      "predicted_model_label": "read_time",
+      "confidence": 0.8599893450737,
+      "correct": true
+    },
+    {
+      "index": 218,
+      "text": "الصراحة كم باقي على المحاضرة دحين؟",
+      "niyyah_intent": "الاستعلام عن الوقت",
+      "expected_model_label": "read_time",
+      "predicted_model_label": "read_time",
+      "confidence": 0.9588194489479065,
+      "correct": true
+    },
+    {
+      "index": 219,
+      "text": "اعرض وقت التدريب مرة ضروري",
+      "niyyah_intent": "الاستعلام عن الوقت",
+      "expected_model_label": "read_time",
+      "predicted_model_label": "set_alarm",
+      "confidence": 0.566190242767334,
+      "correct": false
+    },
+    {
+      "index": 220,
+      "text": "ممكن تقول لي وقت موعد الرحلة مرة ضروري؟",
+      "niyyah_intent": "الاستعلام عن الوقت",
+      "expected_model_label": "read_time",
+      "predicted_model_label": "read_time",
+      "confidence": 0.9469794034957886,
+      "correct": true
+    },
+    {
+      "index": 221,
+      "text": "ياليت تعرض وقت الحصة قبل لا أنسى",
+      "niyyah_intent": "الاستعلام عن الوقت",
+      "expected_model_label": "read_time",
+      "predicted_model_label": "set_alarm",
+      "confidence": 0.9443090558052063,
+      "correct": false
+    },
+    {
+      "index": 222,
+      "text": "شيك كم باقي على الاختبار دحين",
+      "niyyah_intent": "الاستعلام عن الوقت",
+      "expected_model_label": "read_time",
+      "predicted_model_label": "read_time",
+      "confidence": 0.9359623789787292,
+      "correct": true
+    },
+    {
+      "index": 223,
+      "text": "لو تقدر تشيك كم باقي على الحصة دحين",
+      "niyyah_intent": "الاستعلام عن الوقت",
+      "expected_model_label": "read_time",
+      "predicted_model_label": "read_time",
+      "confidence": 0.9210509657859802,
+      "correct": true
+    },
+    {
+      "index": 224,
+      "text": "لو تقدر تقول لي وقت المحاضرة مرة ضروري",
+      "niyyah_intent": "الاستعلام عن الوقت",
+      "expected_model_label": "read_time",
+      "predicted_model_label": "read_time",
+      "confidence": 0.9357610940933228,
+      "correct": true
+    },
+    {
+      "index": 225,
+      "text": "أبغى تقول لي وقت الغداء قبل لا أنسى",
+      "niyyah_intent": "الاستعلام عن الوقت",
+      "expected_model_label": "read_time",
+      "predicted_model_label": "set_alarm",
+      "confidence": 0.49098727107048035,
+      "correct": false
+    },
+    {
+      "index": 226,
+      "text": "اعرض وقت المباراة",
+      "niyyah_intent": "الاستعلام عن الوقت",
+      "expected_model_label": "read_time",
+      "predicted_model_label": "read_time",
+      "confidence": 0.8306669592857361,
+      "correct": true
+    },
+    {
+      "index": 227,
+      "text": "ياليت تقول لي وقت التدريب قبل لا أنسى",
+      "niyyah_intent": "الاستعلام عن الوقت",
+      "expected_model_label": "read_time",
+      "predicted_model_label": "read_time",
+      "confidence": 0.7110285758972168,
+      "correct": true
+    },
+    {
+      "index": 228,
+      "text": "الصراحة كم باقي على المباراة دحين؟",
+      "niyyah_intent": "الاستعلام عن الوقت",
+      "expected_model_label": "read_time",
+      "predicted_model_label": "read_time",
+      "confidence": 0.9574235081672668,
+      "correct": true
+    },
+    {
+      "index": 229,
+      "text": "كم باقي على الاختبار؟",
+      "niyyah_intent": "الاستعلام عن الوقت",
+      "expected_model_label": "read_time",
+      "predicted_model_label": "read_time",
+      "confidence": 0.9430345296859741,
+      "correct": true
+    },
+    {
+      "index": 230,
+      "text": "اعرض وقت الاجتماع الحين",
+      "niyyah_intent": "الاستعلام عن الوقت",
+      "expected_model_label": "read_time",
+      "predicted_model_label": "read_time",
+      "confidence": 0.9181535243988037,
+      "correct": true
+    },
+    {
+      "index": 231,
+      "text": "الصراحة قرب وقت الدوام؟",
+      "niyyah_intent": "الاستعلام عن الوقت",
+      "expected_model_label": "read_time",
+      "predicted_model_label": "read_time",
+      "confidence": 0.9550075531005859,
+      "correct": true
+    },
+    {
+      "index": 232,
+      "text": "قل لي وقت الاجتماع اليوم",
+      "niyyah_intent": "الاستعلام عن الوقت",
+      "expected_model_label": "read_time",
+      "predicted_model_label": "read_time",
+      "confidence": 0.9602555632591248,
+      "correct": true
+    },
+    {
+      "index": 233,
+      "text": "ودي تقول لي وقت موعد الرحلة اليوم",
+      "niyyah_intent": "الاستعلام عن الوقت",
+      "expected_model_label": "read_time",
+      "predicted_model_label": "read_time",
+      "confidence": 0.9301561117172241,
+      "correct": true
+    },
+    {
+      "index": 234,
+      "text": "ودي تقول لي وقت الاجتماع الحين",
+      "niyyah_intent": "الاستعلام عن الوقت",
+      "expected_model_label": "read_time",
+      "predicted_model_label": "read_time",
+      "confidence": 0.9168832302093506,
+      "correct": true
+    },
+    {
+      "index": 235,
+      "text": "اعرض وقت الحصة اليوم",
+      "niyyah_intent": "الاستعلام عن الوقت",
+      "expected_model_label": "read_time",
+      "predicted_model_label": "read_time",
+      "confidence": 0.8483971357345581,
+      "correct": true
+    },
+    {
+      "index": 236,
+      "text": "ممكن تعرض وقت الاجتماع؟",
+      "niyyah_intent": "الاستعلام عن الوقت",
+      "expected_model_label": "read_time",
+      "predicted_model_label": "read_time",
+      "confidence": 0.9624200463294983,
+      "correct": true
+    },
+    {
+      "index": 237,
+      "text": "أبيك تشيك كم باقي على أذان المغرب اليوم",
+      "niyyah_intent": "الاستعلام عن الوقت",
+      "expected_model_label": "read_time",
+      "predicted_model_label": "read_time",
+      "confidence": 0.8295037746429443,
+      "correct": true
+    },
+    {
+      "index": 238,
+      "text": "اعرض وقت الحصة قبل لا أنسى",
+      "niyyah_intent": "الاستعلام عن الوقت",
+      "expected_model_label": "read_time",
+      "predicted_model_label": "set_alarm",
+      "confidence": 0.951435387134552,
+      "correct": false
+    },
+    {
+      "index": 239,
+      "text": "ممكن تشيك كم باقي على المباراة اليوم؟",
+      "niyyah_intent": "الاستعلام عن الوقت",
+      "expected_model_label": "read_time",
+      "predicted_model_label": "read_time",
+      "confidence": 0.9394122958183289,
+      "correct": true
+    },
+    {
+      "index": 240,
+      "text": "قرب وقت المباراة هالحين؟",
+      "niyyah_intent": "الاستعلام عن الوقت",
+      "expected_model_label": "read_time",
+      "predicted_model_label": "read_time",
+      "confidence": 0.9647907018661499,
+      "correct": true
+    },
+    {
+      "index": 241,
+      "text": "ودي تعرض وقت الدوام",
+      "niyyah_intent": "الاستعلام عن الوقت",
+      "expected_model_label": "read_time",
+      "predicted_model_label": "set_alarm",
+      "confidence": 0.8669504523277283,
+      "correct": false
+    },
+    {
+      "index": 242,
+      "text": "لاهنت تخبرني كم باقي على الغداء هالحين",
+      "niyyah_intent": "الاستعلام عن الوقت",
+      "expected_model_label": "read_time",
+      "predicted_model_label": "read_time",
+      "confidence": 0.8935609459877014,
+      "correct": true
+    },
+    {
+      "index": 243,
+      "text": "كم باقي على المحاضرة؟",
+      "niyyah_intent": "الاستعلام عن الوقت",
+      "expected_model_label": "read_time",
+      "predicted_model_label": "read_time",
+      "confidence": 0.958534836769104,
+      "correct": true
+    },
+    {
+      "index": 244,
+      "text": "كم باقي على أذان المغرب؟",
+      "niyyah_intent": "الاستعلام عن الوقت",
+      "expected_model_label": "read_time",
+      "predicted_model_label": "read_time",
+      "confidence": 0.9485535025596619,
+      "correct": true
+    },
+    {
+      "index": 245,
+      "text": "كم باقي على موعد الطبيب هالحين؟",
+      "niyyah_intent": "الاستعلام عن الوقت",
+      "expected_model_label": "read_time",
+      "predicted_model_label": "read_time",
+      "confidence": 0.9498854875564575,
+      "correct": true
+    },
+    {
+      "index": 246,
+      "text": "ممكن تقول لي وقت الدوام اليوم؟",
+      "niyyah_intent": "الاستعلام عن الوقت",
+      "expected_model_label": "read_time",
+      "predicted_model_label": "read_time",
+      "confidence": 0.9606137871742249,
+      "correct": true
+    },
+    {
+      "index": 247,
+      "text": "ودي تعلمني كم باقي على موعد الرحلة الحين",
+      "niyyah_intent": "الاستعلام عن الوقت",
+      "expected_model_label": "read_time",
+      "predicted_model_label": "read_time",
+      "confidence": 0.9165821075439453,
+      "correct": true
+    },
+    {
+      "index": 248,
+      "text": "اعرض وقت الغداء الحين",
+      "niyyah_intent": "الاستعلام عن الوقت",
+      "expected_model_label": "read_time",
+      "predicted_model_label": "read_time",
+      "confidence": 0.7423802614212036,
+      "correct": true
+    },
+    {
+      "index": 249,
+      "text": "اعرض وقت الدوام الحين",
+      "niyyah_intent": "الاستعلام عن الوقت",
+      "expected_model_label": "read_time",
+      "predicted_model_label": "read_time",
+      "confidence": 0.8551694750785828,
+      "correct": true
+    },
+    {
+      "index": 250,
+      "text": "لو سمحت شيك كم باقي على التدريب الحين",
+      "niyyah_intent": "الاستعلام عن الوقت",
+      "expected_model_label": "read_time",
+      "predicted_model_label": "read_time",
+      "confidence": 0.9174232482910156,
+      "correct": true
+    },
+    {
+      "index": 251,
+      "text": "ياليتك تشيك كم باقي على الغداء خلاص",
+      "niyyah_intent": "الاستعلام عن الوقت",
+      "expected_model_label": "read_time",
+      "predicted_model_label": "read_time",
+      "confidence": 0.6576452255249023,
+      "correct": true
+    },
+    {
+      "index": 252,
+      "text": "لو سمحت قل لي وقت الاختبار",
+      "niyyah_intent": "الاستعلام عن الوقت",
+      "expected_model_label": "read_time",
+      "predicted_model_label": "read_time",
+      "confidence": 0.9002217054367065,
+      "correct": true
+    },
+    {
+      "index": 253,
+      "text": "الصراحة كم باقي على أذان المغرب؟",
+      "niyyah_intent": "الاستعلام عن الوقت",
+      "expected_model_label": "read_time",
+      "predicted_model_label": "read_time",
+      "confidence": 0.9542558193206787,
+      "correct": true
+    },
+    {
+      "index": 254,
+      "text": "ياليتك تقول لي وقت الغداء اليوم",
+      "niyyah_intent": "الاستعلام عن الوقت",
+      "expected_model_label": "read_time",
+      "predicted_model_label": "read_time",
+      "confidence": 0.8058145046234131,
+      "correct": true
+    },
+    {
+      "index": 255,
+      "text": "ودي تقول لي وقت الغداء",
+      "niyyah_intent": "الاستعلام عن الوقت",
+      "expected_model_label": "read_time",
+      "predicted_model_label": "read_time",
+      "confidence": 0.6244148015975952,
+      "correct": true
+    },
+    {
+      "index": 256,
+      "text": "ترى قرب وقت موعد الرحلة؟",
+      "niyyah_intent": "الاستعلام عن الوقت",
+      "expected_model_label": "read_time",
+      "predicted_model_label": "read_time",
+      "confidence": 0.9528118371963501,
+      "correct": true
+    },
+    {
+      "index": 257,
+      "text": "اعرض وقت المحاضرة الحين",
+      "niyyah_intent": "الاستعلام عن الوقت",
+      "expected_model_label": "read_time",
+      "predicted_model_label": "read_time",
+      "confidence": 0.7955348491668701,
+      "correct": true
+    },
+    {
+      "index": 258,
+      "text": "ياليتك تشيك كم باقي على الحصة خلاص الحين",
+      "niyyah_intent": "الاستعلام عن الوقت",
+      "expected_model_label": "read_time",
+      "predicted_model_label": "read_time",
+      "confidence": 0.7941499352455139,
+      "correct": true
+    },
+    {
+      "index": 259,
+      "text": "هل اقترب وقت الاختبار؟",
+      "niyyah_intent": "الاستعلام عن الوقت",
+      "expected_model_label": "read_time",
+      "predicted_model_label": "read_time",
+      "confidence": 0.9095364212989807,
+      "correct": true
+    },
+    {
+      "index": 260,
+      "text": "تحقق من وقت أذان المغرب في أقرب وقت",
+      "niyyah_intent": "الاستعلام عن الوقت",
+      "expected_model_label": "read_time",
+      "predicted_model_label": "set_alarm",
+      "confidence": 0.9574052691459656,
+      "correct": false
+    },
+    {
+      "index": 261,
+      "text": "تحقق من وقت الغداء الآن",
+      "niyyah_intent": "الاستعلام عن الوقت",
+      "expected_model_label": "read_time",
+      "predicted_model_label": "set_alarm",
+      "confidence": 0.9187709093093872,
+      "correct": false
+    },
+    {
+      "index": 262,
+      "text": "تحقق من وقت موعد الطبيب",
+      "niyyah_intent": "الاستعلام عن الوقت",
+      "expected_model_label": "read_time",
+      "predicted_model_label": "set_alarm",
+      "confidence": 0.9669890999794006,
+      "correct": false
+    },
+    {
+      "index": 420,
+      "text": "دق على العميل مرة ضروري",
+      "niyyah_intent": "إجراء اتصال",
+      "expected_model_label": "call_contact",
+      "predicted_model_label": "call_contact",
+      "confidence": 0.9931423664093018,
+      "correct": true
+    },
+    {
+      "index": 421,
+      "text": "ياليت تبدأ مكالمة مع أمي",
+      "niyyah_intent": "إجراء اتصال",
+      "expected_model_label": "call_contact",
+      "predicted_model_label": "set_alarm",
+      "confidence": 0.8696980476379395,
+      "correct": false
+    },
+    {
+      "index": 422,
+      "text": "أبغى تكلم الطبيب مرة ضروري",
+      "niyyah_intent": "إجراء اتصال",
+      "expected_model_label": "call_contact",
+      "predicted_model_label": "emergency",
+      "confidence": 0.9725412726402283,
+      "correct": false
+    },
+    {
+      "index": 423,
+      "text": "ترى لم أتصل بالعميل بعد",
+      "niyyah_intent": "إجراء اتصال",
+      "expected_model_label": "call_contact",
+      "predicted_model_label": "call_contact",
+      "confidence": 0.47692418098449707,
+      "correct": true
+    },
+    {
+      "index": 424,
+      "text": "أبغى تدق على المكتب دحين",
+      "niyyah_intent": "إجراء اتصال",
+      "expected_model_label": "call_contact",
+      "predicted_model_label": "emergency",
+      "confidence": 0.8604530096054077,
+      "correct": false
+    },
+    {
+      "index": 425,
+      "text": "الصراحة لازم أكلم العميل دحين",
+      "niyyah_intent": "إجراء اتصال",
+      "expected_model_label": "call_contact",
+      "predicted_model_label": "emergency",
+      "confidence": 0.43995362520217896,
+      "correct": false
+    },
+    {
+      "index": 426,
+      "text": "لازم أكلم صديقي",
+      "niyyah_intent": "إجراء اتصال",
+      "expected_model_label": "call_contact",
+      "predicted_model_label": "emergency",
+      "confidence": 0.3407282829284668,
+      "correct": false
+    },
+    {
+      "index": 427,
+      "text": "من جد لازم أكلم صديقي",
+      "niyyah_intent": "إجراء اتصال",
+      "expected_model_label": "call_contact",
+      "predicted_model_label": "emergency",
+      "confidence": 0.7351391911506653,
+      "correct": false
+    },
+    {
+      "index": 428,
+      "text": "لم أتصل بصديقي بعد دحين",
+      "niyyah_intent": "إجراء اتصال",
+      "expected_model_label": "call_contact",
+      "predicted_model_label": "emergency",
+      "confidence": 0.4976591169834137,
+      "correct": false
+    },
+    {
+      "index": 429,
+      "text": "من جد لم أتصل بالعميل بعد",
+      "niyyah_intent": "إجراء اتصال",
+      "expected_model_label": "call_contact",
+      "predicted_model_label": "call_contact",
+      "confidence": 0.6200124025344849,
+      "correct": true
+    },
+    {
+      "index": 430,
+      "text": "لو تقدر تدق على المكتب دحين",
+      "niyyah_intent": "إجراء اتصال",
+      "expected_model_label": "call_contact",
+      "predicted_model_label": "call_contact",
+      "confidence": 0.9385717511177063,
+      "correct": true
+    },
+    {
+      "index": 431,
+      "text": "لو تقدر تتصل على أخوي مرة ضروري",
+      "niyyah_intent": "إجراء اتصال",
+      "expected_model_label": "call_contact",
+      "predicted_model_label": "call_contact",
+      "confidence": 0.7245096564292908,
+      "correct": true
+    },
+    {
+      "index": 432,
+      "text": "اتصل على الطبيب في أقرب وقت",
+      "niyyah_intent": "إجراء اتصال",
+      "expected_model_label": "call_contact",
+      "predicted_model_label": "call_contact",
+      "confidence": 0.9844515323638916,
+      "correct": true
+    },
+    {
+      "index": 433,
+      "text": "كلم المكتب دحين",
+      "niyyah_intent": "إجراء اتصال",
+      "expected_model_label": "call_contact",
+      "predicted_model_label": "call_contact",
+      "confidence": 0.9932453036308289,
+      "correct": true
+    },
+    {
+      "index": 434,
+      "text": "لازم أكلم الطبيب",
+      "niyyah_intent": "إجراء اتصال",
+      "expected_model_label": "call_contact",
+      "predicted_model_label": "call_contact",
+      "confidence": 0.7348117232322693,
+      "correct": true
+    },
+    {
+      "index": 435,
+      "text": "ياليت تتصل على أختي في أقرب وقت",
+      "niyyah_intent": "إجراء اتصال",
+      "expected_model_label": "call_contact",
+      "predicted_model_label": "call_contact",
+      "confidence": 0.7860958576202393,
+      "correct": true
+    },
+    {
+      "index": 436,
+      "text": "ياليت تتصل على المكتب قبل لا أنسى",
+      "niyyah_intent": "إجراء اتصال",
+      "expected_model_label": "call_contact",
+      "predicted_model_label": "call_contact",
+      "confidence": 0.7214272618293762,
+      "correct": true
+    },
+    {
+      "index": 437,
+      "text": "ياليت تتصل على صديقي في أقرب وقت",
+      "niyyah_intent": "إجراء اتصال",
+      "expected_model_label": "call_contact",
+      "predicted_model_label": "call_contact",
+      "confidence": 0.6370961666107178,
+      "correct": true
+    },
+    {
+      "index": 438,
+      "text": "اتصل على الطبيب مرة ضروري",
+      "niyyah_intent": "إجراء اتصال",
+      "expected_model_label": "call_contact",
+      "predicted_model_label": "call_contact",
+      "confidence": 0.9906450510025024,
+      "correct": true
+    },
+    {
+      "index": 439,
+      "text": "ممكن تكلم السائق في أقرب وقت؟",
+      "niyyah_intent": "إجراء اتصال",
+      "expected_model_label": "call_contact",
+      "predicted_model_label": "read_time",
+      "confidence": 0.7308018803596497,
+      "correct": false
+    },
+    {
+      "index": 440,
+      "text": "ودي تتصل على المكتب قبل لا أنسى",
+      "niyyah_intent": "إجراء اتصال",
+      "expected_model_label": "call_contact",
+      "predicted_model_label": "call_contact",
+      "confidence": 0.6644620299339294,
+      "correct": true
+    },
+    {
+      "index": 441,
+      "text": "لم أتصل بالسائق بعد هالحين",
+      "niyyah_intent": "إجراء اتصال",
+      "expected_model_label": "call_contact",
+      "predicted_model_label": "call_contact",
+      "confidence": 0.954062819480896,
+      "correct": true
+    },
+    {
+      "index": 442,
+      "text": "دق على العميل الحين",
+      "niyyah_intent": "إجراء اتصال",
+      "expected_model_label": "call_contact",
+      "predicted_model_label": "call_contact",
+      "confidence": 0.9934885501861572,
+      "correct": true
+    },
+    {
+      "index": 443,
+      "text": "أبيك تبدأ مكالمة مع خدمة العملاء اليوم",
+      "niyyah_intent": "إجراء اتصال",
+      "expected_model_label": "call_contact",
+      "predicted_model_label": "call_contact",
+      "confidence": 0.8677122592926025,
+      "correct": true
+    },
+    {
+      "index": 444,
+      "text": "دق على أمي قبل لا أنسى",
+      "niyyah_intent": "إجراء اتصال",
+      "expected_model_label": "call_contact",
+      "predicted_model_label": "call_contact",
+      "confidence": 0.9797421097755432,
+      "correct": true
+    },
+    {
+      "index": 445,
+      "text": "ممكن تكلم السائق اليوم؟",
+      "niyyah_intent": "إجراء اتصال",
+      "expected_model_label": "call_contact",
+      "predicted_model_label": "read_missed_calls",
+      "confidence": 0.6361889243125916,
+      "correct": false
+    },
+    {
+      "index": 446,
+      "text": "لاهنت تكلم خدمة العملاء الحين",
+      "niyyah_intent": "إجراء اتصال",
+      "expected_model_label": "call_contact",
+      "predicted_model_label": "call_contact",
+      "confidence": 0.9845030903816223,
+      "correct": true
+    },
+    {
+      "index": 447,
+      "text": "لازم أكلم أخوي الحين",
+      "niyyah_intent": "إجراء اتصال",
+      "expected_model_label": "call_contact",
+      "predicted_model_label": "set_alarm",
+      "confidence": 0.926545262336731,
+      "correct": false
+    },
+    {
+      "index": 448,
+      "text": "ودي تبدأ مكالمة مع العميل هالحين",
+      "niyyah_intent": "إجراء اتصال",
+      "expected_model_label": "call_contact",
+      "predicted_model_label": "set_alarm",
+      "confidence": 0.5552614331245422,
+      "correct": false
+    },
+    {
+      "index": 449,
+      "text": "ودي تتصل على أمي اليوم",
+      "niyyah_intent": "إجراء اتصال",
+      "expected_model_label": "call_contact",
+      "predicted_model_label": "call_contact",
+      "confidence": 0.9682185649871826,
+      "correct": true
+    },
+    {
+      "index": 450,
+      "text": "ياليت تتصل على السائق في أقرب وقت",
+      "niyyah_intent": "إجراء اتصال",
+      "expected_model_label": "call_contact",
+      "predicted_model_label": "call_contact",
+      "confidence": 0.8444215655326843,
+      "correct": true
+    },
+    {
+      "index": 451,
+      "text": "أبيك تبدأ مكالمة مع أختي قبل لا أنسى",
+      "niyyah_intent": "إجراء اتصال",
+      "expected_model_label": "call_contact",
+      "predicted_model_label": "set_alarm",
+      "confidence": 0.9106302857398987,
+      "correct": false
+    },
+    {
+      "index": 452,
+      "text": "ودي تدق على المندوب اليوم",
+      "niyyah_intent": "إجراء اتصال",
+      "expected_model_label": "call_contact",
+      "predicted_model_label": "call_contact",
+      "confidence": 0.9220379590988159,
+      "correct": true
+    },
+    {
+      "index": 453,
+      "text": "ياليت تتصل على خدمة العملاء قبل لا أنسى",
+      "niyyah_intent": "إجراء اتصال",
+      "expected_model_label": "call_contact",
+      "predicted_model_label": "call_contact",
+      "confidence": 0.9755411148071289,
+      "correct": true
+    },
+    {
+      "index": 454,
+      "text": "كلم أبوي",
+      "niyyah_intent": "إجراء اتصال",
+      "expected_model_label": "call_contact",
+      "predicted_model_label": "call_contact",
+      "confidence": 0.994446873664856,
+      "correct": true
+    },
+    {
+      "index": 455,
+      "text": "دق على أخوي هالحين",
+      "niyyah_intent": "إجراء اتصال",
+      "expected_model_label": "call_contact",
+      "predicted_model_label": "call_contact",
+      "confidence": 0.9938079714775085,
+      "correct": true
+    },
+    {
+      "index": 456,
+      "text": "أبيك تدق على السائق هالحين",
+      "niyyah_intent": "إجراء اتصال",
+      "expected_model_label": "call_contact",
+      "predicted_model_label": "call_contact",
+      "confidence": 0.9105622172355652,
+      "correct": true
+    },
+    {
+      "index": 457,
+      "text": "ترى لازم أكلم المكتب",
+      "niyyah_intent": "إجراء اتصال",
+      "expected_model_label": "call_contact",
+      "predicted_model_label": "set_alarm",
+      "confidence": 0.765460193157196,
+      "correct": false
+    },
+    {
+      "index": 458,
+      "text": "أبيك تتصل على خدمة العملاء قبل لا أنسى",
+      "niyyah_intent": "إجراء اتصال",
+      "expected_model_label": "call_contact",
+      "predicted_model_label": "call_contact",
+      "confidence": 0.9819907546043396,
+      "correct": true
+    },
+    {
+      "index": 459,
+      "text": "الصراحة لم أتصل بالمكتب بعد",
+      "niyyah_intent": "إجراء اتصال",
+      "expected_model_label": "call_contact",
+      "predicted_model_label": "call_contact",
+      "confidence": 0.5239266753196716,
+      "correct": true
+    },
+    {
+      "index": 460,
+      "text": "لو سمحت ابدأ مكالمة مع أختي الحين",
+      "niyyah_intent": "إجراء اتصال",
+      "expected_model_label": "call_contact",
+      "predicted_model_label": "send_whatsapp",
+      "confidence": 0.5852307081222534,
+      "correct": false
+    },
+    {
+      "index": 461,
+      "text": "ودي تبدأ مكالمة مع أختي في أقرب وقت",
+      "niyyah_intent": "إجراء اتصال",
+      "expected_model_label": "call_contact",
+      "predicted_model_label": "set_alarm",
+      "confidence": 0.5418657064437866,
+      "correct": false
+    },
+    {
+      "index": 462,
+      "text": "ياليتك تتصل على أبوي في أقرب وقت",
+      "niyyah_intent": "إجراء اتصال",
+      "expected_model_label": "call_contact",
+      "predicted_model_label": "call_contact",
+      "confidence": 0.6980783939361572,
+      "correct": true
+    },
+    {
+      "index": 463,
+      "text": "ودي تبدأ مكالمة مع أمي اليوم",
+      "niyyah_intent": "إجراء اتصال",
+      "expected_model_label": "call_contact",
+      "predicted_model_label": "set_alarm",
+      "confidence": 0.7125363349914551,
+      "correct": false
+    },
+    {
+      "index": 464,
+      "text": "ممكن تبدأ مكالمة مع أختي الحين؟",
+      "niyyah_intent": "إجراء اتصال",
+      "expected_model_label": "call_contact",
+      "predicted_model_label": "read_time",
+      "confidence": 0.5126023888587952,
+      "correct": false
+    },
+    {
+      "index": 465,
+      "text": "ممكن تبدأ مكالمة مع أبوي؟",
+      "niyyah_intent": "إجراء اتصال",
+      "expected_model_label": "call_contact",
+      "predicted_model_label": "read_missed_calls",
+      "confidence": 0.8120231628417969,
+      "correct": false
+    },
+    {
+      "index": 466,
+      "text": "لو سمحت دق على خدمة العملاء اليوم",
+      "niyyah_intent": "إجراء اتصال",
+      "expected_model_label": "call_contact",
+      "predicted_model_label": "call_contact",
+      "confidence": 0.9894800186157227,
+      "correct": true
+    },
+    {
+      "index": 467,
+      "text": "لازم أكلم أختي",
+      "niyyah_intent": "إجراء اتصال",
+      "expected_model_label": "call_contact",
+      "predicted_model_label": "emergency",
+      "confidence": 0.7317348718643188,
+      "correct": false
+    },
+    {
+      "index": 468,
+      "text": "اتصل على صديقي",
+      "niyyah_intent": "إجراء اتصال",
+      "expected_model_label": "call_contact",
+      "predicted_model_label": "call_contact",
+      "confidence": 0.9945783615112305,
+      "correct": true
+    },
+    {
+      "index": 469,
+      "text": "اتصل بمديري قبل أن أنسى",
+      "niyyah_intent": "إجراء اتصال",
+      "expected_model_label": "call_contact",
+      "predicted_model_label": "call_contact",
+      "confidence": 0.9917095303535461,
+      "correct": true
+    },
+    {
+      "index": 470,
+      "text": "اتصل بوالدتي",
+      "niyyah_intent": "إجراء اتصال",
+      "expected_model_label": "call_contact",
+      "predicted_model_label": "call_contact",
+      "confidence": 0.9945284724235535,
+      "correct": true
+    },
+    {
+      "index": 471,
+      "text": "أود أن تبدأ مكالمة مع أخي الآن",
+      "niyyah_intent": "إجراء اتصال",
+      "expected_model_label": "call_contact",
+      "predicted_model_label": "emergency",
+      "confidence": 0.5593428611755371,
+      "correct": false
+    },
+    {
+      "index": 472,
+      "text": "من فضلك، اتصل بالطبيب اليوم",
+      "niyyah_intent": "إجراء اتصال",
+      "expected_model_label": "call_contact",
+      "predicted_model_label": "call_contact",
+      "confidence": 0.9902549386024475,
+      "correct": true
+    },
+    {
+      "index": 526,
+      "text": "ممكن تشغل تطبيق نتفلكس دحين؟",
+      "niyyah_intent": "فتح تطبيق",
+      "expected_model_label": "open_app",
+      "predicted_model_label": "read_time",
+      "confidence": 0.3316955864429474,
+      "correct": false
+    },
+    {
+      "index": 527,
+      "text": "لو تقدر تدخلني تطبيق الساعة مرة ضروري",
+      "niyyah_intent": "فتح تطبيق",
+      "expected_model_label": "open_app",
+      "predicted_model_label": "read_time",
+      "confidence": 0.48088622093200684,
+      "correct": false
+    },
+    {
+      "index": 528,
+      "text": "لو تقدر تروح لتطبيق سبوتيفاي مرة ضروري",
+      "niyyah_intent": "فتح تطبيق",
+      "expected_model_label": "open_app",
+      "predicted_model_label": "read_contacts",
+      "confidence": 0.48237377405166626,
+      "correct": false
+    },
+    {
+      "index": 529,
+      "text": "ممكن تروح لتطبيق التقويم مرة ضروري؟",
+      "niyyah_intent": "فتح تطبيق",
+      "expected_model_label": "open_app",
+      "predicted_model_label": "read_time",
+      "confidence": 0.44832944869995117,
+      "correct": false
+    },
+    {
+      "index": 530,
+      "text": "ممكن تروح لتطبيق الصور دحين؟",
+      "niyyah_intent": "فتح تطبيق",
+      "expected_model_label": "open_app",
+      "predicted_model_label": "read_time",
+      "confidence": 0.918524444103241,
+      "correct": false
+    },
+    {
+      "index": 531,
+      "text": "تطبيق إنستغرام مو ظاهر",
+      "niyyah_intent": "فتح تطبيق",
+      "expected_model_label": "open_app",
+      "predicted_model_label": "open_app",
+      "confidence": 0.9069197773933411,
+      "correct": true
+    },
+    {
+      "index": 532,
+      "text": "ممكن تدخلني تطبيق التقويم في أقرب وقت؟",
+      "niyyah_intent": "فتح تطبيق",
+      "expected_model_label": "open_app",
+      "predicted_model_label": "read_time",
+      "confidence": 0.7355233430862427,
+      "correct": false
+    },
+    {
+      "index": 533,
+      "text": "أبغى تشغل تطبيق البريد مرة ضروري",
+      "niyyah_intent": "فتح تطبيق",
+      "expected_model_label": "open_app",
+      "predicted_model_label": "device_control",
+      "confidence": 0.7949615120887756,
+      "correct": false
+    },
+    {
+      "index": 534,
+      "text": "ياليت تدخلني تطبيق الساعة في أقرب وقت",
+      "niyyah_intent": "فتح تطبيق",
+      "expected_model_label": "open_app",
+      "predicted_model_label": "set_alarm",
+      "confidence": 0.9340547323226929,
+      "correct": false
+    },
+    {
+      "index": 535,
+      "text": "تطبيق التقويم عالق دحين",
+      "niyyah_intent": "فتح تطبيق",
+      "expected_model_label": "open_app",
+      "predicted_model_label": "set_alarm",
+      "confidence": 0.7767731547355652,
+      "correct": false
+    },
+    {
+      "index": 536,
+      "text": "ممكن تدخلني تطبيق التقويم مرة ضروري؟",
+      "niyyah_intent": "فتح تطبيق",
+      "expected_model_label": "open_app",
+      "predicted_model_label": "read_missed_calls",
+      "confidence": 0.4170210659503937,
+      "correct": false
+    },
+    {
+      "index": 537,
+      "text": "لو تقدر تفتح تطبيق إنستغرام دحين",
+      "niyyah_intent": "فتح تطبيق",
+      "expected_model_label": "open_app",
+      "predicted_model_label": "open_app",
+      "confidence": 0.976870059967041,
+      "correct": true
+    },
+    {
+      "index": 538,
+      "text": "روح لتطبيق الصور دحين",
+      "niyyah_intent": "فتح تطبيق",
+      "expected_model_label": "open_app",
+      "predicted_model_label": "device_control",
+      "confidence": 0.7413453459739685,
+      "correct": false
+    },
+    {
+      "index": 539,
+      "text": "ترى تطبيق الحاسبة عالق",
+      "niyyah_intent": "فتح تطبيق",
+      "expected_model_label": "open_app",
+      "predicted_model_label": "device_control",
+      "confidence": 0.9908168315887451,
+      "correct": false
+    },
+    {
+      "index": 540,
+      "text": "أبغى تفتح تطبيق واتساب قبل لا أنسى",
+      "niyyah_intent": "فتح تطبيق",
+      "expected_model_label": "open_app",
+      "predicted_model_label": "set_alarm",
+      "confidence": 0.42640718817710876,
+      "correct": false
+    },
+    {
+      "index": 541,
+      "text": "لو تقدر تشغل تطبيق الحاسبة قبل لا أنسى",
+      "niyyah_intent": "فتح تطبيق",
+      "expected_model_label": "open_app",
+      "predicted_model_label": "device_control",
+      "confidence": 0.9925593137741089,
+      "correct": false
+    },
+    {
+      "index": 542,
+      "text": "ياليت تشغل تطبيق الطقس في أقرب وقت",
+      "niyyah_intent": "فتح تطبيق",
+      "expected_model_label": "open_app",
+      "predicted_model_label": "device_control",
+      "confidence": 0.9308335781097412,
+      "correct": false
+    },
+    {
+      "index": 543,
+      "text": "لو تقدر تروح لتطبيق الحاسبة دحين",
+      "niyyah_intent": "فتح تطبيق",
+      "expected_model_label": "open_app",
+      "predicted_model_label": "read_time",
+      "confidence": 0.5307410359382629,
+      "correct": false
+    },
+    {
+      "index": 544,
+      "text": "تطبيق واتساب مو ظاهر",
+      "niyyah_intent": "فتح تطبيق",
+      "expected_model_label": "open_app",
+      "predicted_model_label": "open_app",
+      "confidence": 0.6282620429992676,
+      "correct": true
+    },
+    {
+      "index": 545,
+      "text": "ممكن تشغل تطبيق واتساب قبل لا أنسى؟",
+      "niyyah_intent": "فتح تطبيق",
+      "expected_model_label": "open_app",
+      "predicted_model_label": "device_control",
+      "confidence": 0.3023035228252411,
+      "correct": false
+    },
+    {
+      "index": 546,
+      "text": "روح لتطبيق الحاسبة",
+      "niyyah_intent": "فتح تطبيق",
+      "expected_model_label": "open_app",
+      "predicted_model_label": "device_control",
+      "confidence": 0.9698188304901123,
+      "correct": false
+    },
+    {
+      "index": 547,
+      "text": "ودي تدخلني تطبيق سبوتيفاي هالحين",
+      "niyyah_intent": "فتح تطبيق",
+      "expected_model_label": "open_app",
+      "predicted_model_label": "open_app",
+      "confidence": 0.6602743268013,
+      "correct": true
+    },
+    {
+      "index": 548,
+      "text": "شغل تطبيق الحاسبة",
+      "niyyah_intent": "فتح تطبيق",
+      "expected_model_label": "open_app",
+      "predicted_model_label": "device_control",
+      "confidence": 0.9971081614494324,
+      "correct": false
+    },
+    {
+      "index": 549,
+      "text": "أبيك تروح لتطبيق يوتيوب",
+      "niyyah_intent": "فتح تطبيق",
+      "expected_model_label": "open_app",
+      "predicted_model_label": "open_app",
+      "confidence": 0.5099049210548401,
+      "correct": true
+    },
+    {
+      "index": 550,
+      "text": "روح لتطبيق سبوتيفاي الحين",
+      "niyyah_intent": "فتح تطبيق",
+      "expected_model_label": "open_app",
+      "predicted_model_label": "open_app",
+      "confidence": 0.8323560357093811,
+      "correct": true
+    },
+    {
+      "index": 551,
+      "text": "ياليت تفتح تطبيق إنستغرام",
+      "niyyah_intent": "فتح تطبيق",
+      "expected_model_label": "open_app",
+      "predicted_model_label": "open_app",
+      "confidence": 0.9883002042770386,
+      "correct": true
+    },
+    {
+      "index": 552,
+      "text": "ودي تشغل تطبيق يوتيوب الحين",
+      "niyyah_intent": "فتح تطبيق",
+      "expected_model_label": "open_app",
+      "predicted_model_label": "open_app",
+      "confidence": 0.5097406506538391,
+      "correct": true
+    },
+    {
+      "index": 553,
+      "text": "أبيك تفتح تطبيق البريد",
+      "niyyah_intent": "فتح تطبيق",
+      "expected_model_label": "open_app",
+      "predicted_model_label": "open_app",
+      "confidence": 0.8672524690628052,
+      "correct": true
+    },
+    {
+      "index": 554,
+      "text": "الصراحة تطبيق سبوتيفاي معلق",
+      "niyyah_intent": "فتح تطبيق",
+      "expected_model_label": "open_app",
+      "predicted_model_label": "open_app",
+      "confidence": 0.9493757486343384,
+      "correct": true
+    },
+    {
+      "index": 555,
+      "text": "ياليت تدخلني تطبيق نتفلكس اليوم",
+      "niyyah_intent": "فتح تطبيق",
+      "expected_model_label": "open_app",
+      "predicted_model_label": "set_alarm",
+      "confidence": 0.8112622499465942,
+      "correct": false
+    },
+    {
+      "index": 556,
+      "text": "أبيك تروح لتطبيق البريد",
+      "niyyah_intent": "فتح تطبيق",
+      "expected_model_label": "open_app",
+      "predicted_model_label": "device_control",
+      "confidence": 0.8507214784622192,
+      "correct": false
+    },
+    {
+      "index": 557,
+      "text": "روح لتطبيق إنستغرام هالحين",
+      "niyyah_intent": "فتح تطبيق",
+      "expected_model_label": "open_app",
+      "predicted_model_label": "set_alarm",
+      "confidence": 0.3966541290283203,
+      "correct": false
+    },
+    {
+      "index": 558,
+      "text": "تطبيق نتفلكس مو مفتوح هالحين",
+      "niyyah_intent": "فتح تطبيق",
+      "expected_model_label": "open_app",
+      "predicted_model_label": "open_app",
+      "confidence": 0.8000800609588623,
+      "correct": true
+    },
+    {
+      "index": 559,
+      "text": "ياليت تدخلني تطبيق الصور قبل لا أنسى",
+      "niyyah_intent": "فتح تطبيق",
+      "expected_model_label": "open_app",
+      "predicted_model_label": "device_control",
+      "confidence": 0.8427436351776123,
+      "correct": false
+    },
+    {
+      "index": 560,
+      "text": "الصراحة تطبيق الصور معلق",
+      "niyyah_intent": "فتح تطبيق",
+      "expected_model_label": "open_app",
+      "predicted_model_label": "device_control",
+      "confidence": 0.9893121123313904,
+      "correct": false
+    },
+    {
+      "index": 561,
+      "text": "افتح تطبيق يوتيوب في أقرب وقت",
+      "niyyah_intent": "فتح تطبيق",
+      "expected_model_label": "open_app",
+      "predicted_model_label": "open_app",
+      "confidence": 0.9758179187774658,
+      "correct": true
+    },
+    {
+      "index": 562,
+      "text": "روح لتطبيق الحاسبة في أقرب وقت",
+      "niyyah_intent": "فتح تطبيق",
+      "expected_model_label": "open_app",
+      "predicted_model_label": "set_alarm",
+      "confidence": 0.9543532729148865,
+      "correct": false
+    },
+    {
+      "index": 563,
+      "text": "تطبيق نتفلكس مقفل الحين",
+      "niyyah_intent": "فتح تطبيق",
+      "expected_model_label": "open_app",
+      "predicted_model_label": "open_app",
+      "confidence": 0.9343261122703552,
+      "correct": true
+    },
+    {
+      "index": 564,
+      "text": "ترى تطبيق سبوتيفاي مو ظاهر",
+      "niyyah_intent": "فتح تطبيق",
+      "expected_model_label": "open_app",
+      "predicted_model_label": "open_app",
+      "confidence": 0.5232650637626648,
+      "correct": true
+    },
+    {
+      "index": 565,
+      "text": "ودي تدخلني تطبيق الكاميرا في أقرب وقت",
+      "niyyah_intent": "فتح تطبيق",
+      "expected_model_label": "open_app",
+      "predicted_model_label": "set_alarm",
+      "confidence": 0.5379167199134827,
+      "correct": false
+    },
+    {
+      "index": 566,
+      "text": "ودي تدخلني تطبيق التقويم خلاص الحين",
+      "niyyah_intent": "فتح تطبيق",
+      "expected_model_label": "open_app",
+      "predicted_model_label": "emergency",
+      "confidence": 0.49672967195510864,
+      "correct": false
+    },
+    {
+      "index": 567,
+      "text": "دخلني تطبيق الساعة خلاص",
+      "niyyah_intent": "فتح تطبيق",
+      "expected_model_label": "open_app",
+      "predicted_model_label": "device_control",
+      "confidence": 0.9487290382385254,
+      "correct": false
+    },
+    {
+      "index": 568,
+      "text": "تطبيق الطقس مقفل الحين",
+      "niyyah_intent": "فتح تطبيق",
+      "expected_model_label": "open_app",
+      "predicted_model_label": "device_control",
+      "confidence": 0.980111300945282,
+      "correct": false
+    },
+    {
+      "index": 569,
+      "text": "دخلني تطبيق الحاسبة قبل لا أنسى",
+      "niyyah_intent": "فتح تطبيق",
+      "expected_model_label": "open_app",
+      "predicted_model_label": "device_control",
+      "confidence": 0.9833712577819824,
+      "correct": false
+    },
+    {
+      "index": 570,
+      "text": "ممكن تروح لتطبيق واتساب خلاص الحين؟",
+      "niyyah_intent": "فتح تطبيق",
+      "expected_model_label": "open_app",
+      "predicted_model_label": "read_time",
+      "confidence": 0.6463155150413513,
+      "correct": false
+    },
+    {
+      "index": 571,
+      "text": "ياليتك تروح لتطبيق سبوتيفاي",
+      "niyyah_intent": "فتح تطبيق",
+      "expected_model_label": "open_app",
+      "predicted_model_label": "open_app",
+      "confidence": 0.620039701461792,
+      "correct": true
+    },
+    {
+      "index": 572,
+      "text": "روح لتطبيق نتفلكس في أقرب وقت",
+      "niyyah_intent": "فتح تطبيق",
+      "expected_model_label": "open_app",
+      "predicted_model_label": "set_alarm",
+      "confidence": 0.9159573912620544,
+      "correct": false
+    },
+    {
+      "index": 573,
+      "text": "ودي تدخلني تطبيق نتفلكس في أقرب وقت",
+      "niyyah_intent": "فتح تطبيق",
+      "expected_model_label": "open_app",
+      "predicted_model_label": "set_alarm",
+      "confidence": 0.9016802310943604,
+      "correct": false
+    },
+    {
+      "index": 574,
+      "text": "شغّل تطبيق يوتيوب الآن",
+      "niyyah_intent": "فتح تطبيق",
+      "expected_model_label": "open_app",
+      "predicted_model_label": "open_app",
+      "confidence": 0.9902802109718323,
+      "correct": true
+    },
+    {
+      "index": 575,
+      "text": "أود أن تفتح تطبيق الطقس",
+      "niyyah_intent": "فتح تطبيق",
+      "expected_model_label": "open_app",
+      "predicted_model_label": "device_control",
+      "confidence": 0.9907268285751343,
+      "correct": false
+    },
+    {
+      "index": 576,
+      "text": "افتح تطبيق الساعة الآن",
+      "niyyah_intent": "فتح تطبيق",
+      "expected_model_label": "open_app",
+      "predicted_model_label": "open_app",
+      "confidence": 0.9934060573577881,
+      "correct": true
+    },
+    {
+      "index": 577,
+      "text": "حاليًا تطبيق الطقس غير ظاهر",
+      "niyyah_intent": "فتح تطبيق",
+      "expected_model_label": "open_app",
+      "predicted_model_label": "device_control",
+      "confidence": 0.9956953525543213,
+      "correct": false
+    },
+    {
+      "index": 1103,
+      "text": "أبغى تبلغ فريق العمل برسالة",
+      "niyyah_intent": "إرسال رسالة",
+      "expected_model_label": "send_whatsapp",
+      "predicted_model_label": "send_whatsapp",
+      "confidence": 0.7895545959472656,
+      "correct": true
+    },
+    {
+      "index": 1104,
+      "text": "ياليت ترسل رسالة إلى أختي مرة ضروري",
+      "niyyah_intent": "إرسال رسالة",
+      "expected_model_label": "send_whatsapp",
+      "predicted_model_label": "send_whatsapp",
+      "confidence": 0.8113003373146057,
+      "correct": true
+    },
+    {
+      "index": 1105,
+      "text": "ياليت تبلغ أبوي برسالة في أقرب وقت",
+      "niyyah_intent": "إرسال رسالة",
+      "expected_model_label": "send_whatsapp",
+      "predicted_model_label": "send_whatsapp",
+      "confidence": 0.5507502555847168,
+      "correct": true
+    },
+    {
+      "index": 1106,
+      "text": "ممكن تكتب رسالة إلى المندوب في أقرب وقت؟",
+      "niyyah_intent": "إرسال رسالة",
+      "expected_model_label": "send_whatsapp",
+      "predicted_model_label": "send_voice_message",
+      "confidence": 0.5562055110931396,
+      "correct": false
+    },
+    {
+      "index": 1107,
+      "text": "أبغى تكتب رسالة إلى المندوب في أقرب وقت",
+      "niyyah_intent": "إرسال رسالة",
+      "expected_model_label": "send_whatsapp",
+      "predicted_model_label": "send_voice_message",
+      "confidence": 0.46758460998535156,
+      "correct": false
+    },
+    {
+      "index": 1108,
+      "text": "أبغى تراسل أمي مرة ضروري",
+      "niyyah_intent": "إرسال رسالة",
+      "expected_model_label": "send_whatsapp",
+      "predicted_model_label": "emergency",
+      "confidence": 0.9715377688407898,
+      "correct": false
+    },
+    {
+      "index": 1109,
+      "text": "ممكن تراسل السائق؟",
+      "niyyah_intent": "إرسال رسالة",
+      "expected_model_label": "send_whatsapp",
+      "predicted_model_label": "read_missed_calls",
+      "confidence": 0.6793476343154907,
+      "correct": false
+    },
+    {
+      "index": 1110,
+      "text": "ياليت ترسل رسالة إلى المكتب قبل لا أنسى",
+      "niyyah_intent": "إرسال رسالة",
+      "expected_model_label": "send_whatsapp",
+      "predicted_model_label": "send_voice_message",
+      "confidence": 0.5924267172813416,
+      "correct": false
+    },
+    {
+      "index": 1111,
+      "text": "ممكن تكتب رسالة إلى العميل دحين؟",
+      "niyyah_intent": "إرسال رسالة",
+      "expected_model_label": "send_whatsapp",
+      "predicted_model_label": "send_voice_message",
+      "confidence": 0.822934091091156,
+      "correct": false
+    },
+    {
+      "index": 1112,
+      "text": "أبغى تبلغ أمي برسالة",
+      "niyyah_intent": "إرسال رسالة",
+      "expected_model_label": "send_whatsapp",
+      "predicted_model_label": "send_whatsapp",
+      "confidence": 0.9589345455169678,
+      "correct": true
+    },
+    {
+      "index": 1113,
+      "text": "ممكن تبلغ العميل برسالة مرة ضروري؟",
+      "niyyah_intent": "إرسال رسالة",
+      "expected_model_label": "send_whatsapp",
+      "predicted_model_label": "read_missed_calls",
+      "confidence": 0.6552682518959045,
+      "correct": false
+    },
+    {
+      "index": 1114,
+      "text": "ما رديت على رساله أخوي ارسله دحين",
+      "niyyah_intent": "إرسال رسالة",
+      "expected_model_label": "send_whatsapp",
+      "predicted_model_label": "call_contact",
+      "confidence": 0.7183614373207092,
+      "correct": false
+    },
+    {
+      "index": 1115,
+      "text": "المندوب ما يدري إني بتأخر برسله",
+      "niyyah_intent": "إرسال رسالة",
+      "expected_model_label": "send_whatsapp",
+      "predicted_model_label": "set_alarm",
+      "confidence": 0.6003852486610413,
+      "correct": false
+    },
+    {
+      "index": 1116,
+      "text": "أبغى تراسل صديقي  ضروري",
+      "niyyah_intent": "إرسال رسالة",
+      "expected_model_label": "send_whatsapp",
+      "predicted_model_label": "emergency",
+      "confidence": 0.9661478996276855,
+      "correct": false
+    },
+    {
+      "index": 1117,
+      "text": "لو تقدر تراسل العميل مرة ضروري",
+      "niyyah_intent": "إرسال رسالة",
+      "expected_model_label": "send_whatsapp",
+      "predicted_model_label": "read_missed_calls",
+      "confidence": 0.3313154876232147,
+      "correct": false
+    },
+    {
+      "index": 1118,
+      "text": "أبغى ترسل رسالة إلى المكتب قبل لا أنسى",
+      "niyyah_intent": "إرسال رسالة",
+      "expected_model_label": "send_whatsapp",
+      "predicted_model_label": "send_voice_message",
+      "confidence": 0.49140265583992004,
+      "correct": false
+    },
+    {
+      "index": 1119,
+      "text": "ممكن تكتب رسالة إلى صديقي في أقرب وقت؟",
+      "niyyah_intent": "إرسال رسالة",
+      "expected_model_label": "send_whatsapp",
+      "predicted_model_label": "send_whatsapp",
+      "confidence": 0.502203106880188,
+      "correct": true
+    },
+    {
+      "index": 1120,
+      "text": "أرسل رسالة إلى المكتب، واكتب فيها إن وصولي بيتأخر عن الموعد عشر دقايق",
+      "niyyah_intent": "إرسال رسالة",
+      "expected_model_label": "send_whatsapp",
+      "predicted_model_label": "send_whatsapp",
+      "confidence": 0.8703358769416809,
+      "correct": true
+    },
+    {
+      "index": 1121,
+      "text": "ترى رد أختي على رسالتي ما وصلني الى دحين ارسلها مره ثانيه",
+      "niyyah_intent": "إرسال رسالة",
+      "expected_model_label": "send_whatsapp",
+      "predicted_model_label": "send_whatsapp",
+      "confidence": 0.6093987822532654,
+      "correct": true
+    },
+    {
+      "index": 1122,
+      "text": "راسل فريق العمل هالحين",
+      "niyyah_intent": "إرسال رسالة",
+      "expected_model_label": "send_whatsapp",
+      "predicted_model_label": "call_contact",
+      "confidence": 0.7316612601280212,
+      "correct": false
+    },
+    {
+      "index": 1123,
+      "text": "أخوي ما يدري إني بتأخر هالحين",
+      "niyyah_intent": "إرسال رسالة",
+      "expected_model_label": "send_whatsapp",
+      "predicted_model_label": "set_alarm",
+      "confidence": 0.8980978727340698,
+      "correct": false
+    },
+    {
+      "index": 1124,
+      "text": "بلغ أخوي برسالة اليوم",
+      "niyyah_intent": "إرسال رسالة",
+      "expected_model_label": "send_whatsapp",
+      "predicted_model_label": "call_contact",
+      "confidence": 0.8861793875694275,
+      "correct": false
+    },
+    {
+      "index": 1125,
+      "text": "راسل المكتب اليوم",
+      "niyyah_intent": "إرسال رسالة",
+      "expected_model_label": "send_whatsapp",
+      "predicted_model_label": "call_contact",
+      "confidence": 0.8993505835533142,
+      "correct": false
+    },
+    {
+      "index": 1126,
+      "text": "ياليت ترسل رسالة إلى السائق",
+      "niyyah_intent": "إرسال رسالة",
+      "expected_model_label": "send_whatsapp",
+      "predicted_model_label": "send_voice_message",
+      "confidence": 0.7176409363746643,
+      "correct": false
+    },
+    {
+      "index": 1127,
+      "text": "راسل أختي في أقرب وقت",
+      "niyyah_intent": "إرسال رسالة",
+      "expected_model_label": "send_whatsapp",
+      "predicted_model_label": "set_alarm",
+      "confidence": 0.9589473009109497,
+      "correct": false
+    },
+    {
+      "index": 1128,
+      "text": "بلغ العميل برسالة اليوم",
+      "niyyah_intent": "إرسال رسالة",
+      "expected_model_label": "send_whatsapp",
+      "predicted_model_label": "call_contact",
+      "confidence": 0.9640778303146362,
+      "correct": false
+    },
+    {
+      "index": 1129,
+      "text": "ممكن تكتب رسالة إلى صديقي اليوم؟",
+      "niyyah_intent": "إرسال رسالة",
+      "expected_model_label": "send_whatsapp",
+      "predicted_model_label": "send_voice_message",
+      "confidence": 0.651711106300354,
+      "correct": false
+    },
+    {
+      "index": 1130,
+      "text": "ممكن تبلغ فريق العمل برسالة في أقرب وقت؟",
+      "niyyah_intent": "إرسال رسالة",
+      "expected_model_label": "send_whatsapp",
+      "predicted_model_label": "read_contacts",
+      "confidence": 0.2739986777305603,
+      "correct": false
+    },
+    {
+      "index": 1131,
+      "text": "أبيك تكتب رسالة إلى المكتب الحين",
+      "niyyah_intent": "إرسال رسالة",
+      "expected_model_label": "send_whatsapp",
+      "predicted_model_label": "send_voice_message",
+      "confidence": 0.8323755860328674,
+      "correct": false
+    },
+    {
+      "index": 1132,
+      "text": "الصراحة أمي ما يدري إني بتأخر",
+      "niyyah_intent": "إرسال رسالة",
+      "expected_model_label": "send_whatsapp",
+      "predicted_model_label": "send_whatsapp",
+      "confidence": 0.7587600946426392,
+      "correct": true
+    },
+    {
+      "index": 1133,
+      "text": "أبيك تراسل صديقي قبل لا أنسى",
+      "niyyah_intent": "إرسال رسالة",
+      "expected_model_label": "send_whatsapp",
+      "predicted_model_label": "set_alarm",
+      "confidence": 0.8219725489616394,
+      "correct": false
+    },
+    {
+      "index": 1134,
+      "text": "ممكن ترسل رسالة إلى العميل؟",
+      "niyyah_intent": "إرسال رسالة",
+      "expected_model_label": "send_whatsapp",
+      "predicted_model_label": "send_voice_message",
+      "confidence": 0.8625800013542175,
+      "correct": false
+    },
+    {
+      "index": 1135,
+      "text": "ياليت تبلغ أختي برسالة قبل لا أنسى",
+      "niyyah_intent": "إرسال رسالة",
+      "expected_model_label": "send_whatsapp",
+      "predicted_model_label": "set_alarm",
+      "confidence": 0.4753932058811188,
+      "correct": false
+    },
+    {
+      "index": 1136,
+      "text": "ودي تبلغ صديقي برسالة قبل لا أنسى",
+      "niyyah_intent": "إرسال رسالة",
+      "expected_model_label": "send_whatsapp",
+      "predicted_model_label": "send_whatsapp",
+      "confidence": 0.5049465298652649,
+      "correct": true
+    },
+    {
+      "index": 1137,
+      "text": "ياليت تبلغ مديري برسالة اليوم",
+      "niyyah_intent": "إرسال رسالة",
+      "expected_model_label": "send_whatsapp",
+      "predicted_model_label": "call_contact",
+      "confidence": 0.8294774293899536,
+      "correct": false
+    },
+    {
+      "index": 1138,
+      "text": "راسل أختي اليوم",
+      "niyyah_intent": "إرسال رسالة",
+      "expected_model_label": "send_whatsapp",
+      "predicted_model_label": "call_contact",
+      "confidence": 0.8093976974487305,
+      "correct": false
+    },
+    {
+      "index": 1139,
+      "text": "أبيك تكتب رسالة إلى صديقي الحين",
+      "niyyah_intent": "إرسال رسالة",
+      "expected_model_label": "send_whatsapp",
+      "predicted_model_label": "send_voice_message",
+      "confidence": 0.6664769053459167,
+      "correct": false
+    },
+    {
+      "index": 1140,
+      "text": "ودي تكتب رسالة إلى العميل",
+      "niyyah_intent": "إرسال رسالة",
+      "expected_model_label": "send_whatsapp",
+      "predicted_model_label": "send_voice_message",
+      "confidence": 0.858573853969574,
+      "correct": false
+    },
+    {
+      "index": 1141,
+      "text": "اكتب رسالة إلى المندوب قبل لا أنسى",
+      "niyyah_intent": "إرسال رسالة",
+      "expected_model_label": "send_whatsapp",
+      "predicted_model_label": "send_whatsapp",
+      "confidence": 0.7675217390060425,
+      "correct": true
+    },
+    {
+      "index": 1142,
+      "text": "أرسل رسالة إلى أخوي خلاص الحين",
+      "niyyah_intent": "إرسال رسالة",
+      "expected_model_label": "send_whatsapp",
+      "predicted_model_label": "send_whatsapp",
+      "confidence": 0.9215301871299744,
+      "correct": true
+    },
+    {
+      "index": 1143,
+      "text": "ودي تكتب رسالة إلى صديقي قبل لا أنسى",
+      "niyyah_intent": "إرسال رسالة",
+      "expected_model_label": "send_whatsapp",
+      "predicted_model_label": "send_whatsapp",
+      "confidence": 0.5298946499824524,
+      "correct": true
+    },
+    {
+      "index": 1144,
+      "text": "اكتب رسالة إلى مديري خلاص",
+      "niyyah_intent": "إرسال رسالة",
+      "expected_model_label": "send_whatsapp",
+      "predicted_model_label": "send_whatsapp",
+      "confidence": 0.9819496273994446,
+      "correct": true
+    },
+    {
+      "index": 1145,
+      "text": "لو سمحت راسل فريق العمل خلاص الحين",
+      "niyyah_intent": "إرسال رسالة",
+      "expected_model_label": "send_whatsapp",
+      "predicted_model_label": "call_contact",
+      "confidence": 0.2499064803123474,
+      "correct": false
+    },
+    {
+      "index": 1146,
+      "text": "رد العميل ما وصلني اليوم",
+      "niyyah_intent": "إرسال رسالة",
+      "expected_model_label": "send_whatsapp",
+      "predicted_model_label": "call_contact",
+      "confidence": 0.9725939035415649,
+      "correct": false
+    },
+    {
+      "index": 1147,
+      "text": "ياليتك ترسل رسالة إلى المندوب خلاص الحين",
+      "niyyah_intent": "إرسال رسالة",
+      "expected_model_label": "send_whatsapp",
+      "predicted_model_label": "send_whatsapp",
+      "confidence": 0.5621463656425476,
+      "correct": true
+    },
+    {
+      "index": 1148,
+      "text": "لو سمحت أرسل رسالة إلى مديري اليوم",
+      "niyyah_intent": "إرسال رسالة",
+      "expected_model_label": "send_whatsapp",
+      "predicted_model_label": "send_whatsapp",
+      "confidence": 0.8541436791419983,
+      "correct": true
+    },
+    {
+      "index": 1149,
+      "text": "ياليتك تكتب رسالة إلى الطبيب قبل لا أنسى",
+      "niyyah_intent": "إرسال رسالة",
+      "expected_model_label": "send_whatsapp",
+      "predicted_model_label": "send_whatsapp",
+      "confidence": 0.7926979660987854,
+      "correct": true
+    },
+    {
+      "index": 1150,
+      "text": "ممكن تراسل أبوي قبل لا أنسى؟",
+      "niyyah_intent": "إرسال رسالة",
+      "expected_model_label": "send_whatsapp",
+      "predicted_model_label": "read_missed_calls",
+      "confidence": 0.49023693799972534,
+      "correct": false
+    },
+    {
+      "index": 1151,
+      "text": "اكتب رسالة إلى المندوب",
+      "niyyah_intent": "إرسال رسالة",
+      "expected_model_label": "send_whatsapp",
+      "predicted_model_label": "send_voice_message",
+      "confidence": 0.8229023218154907,
+      "correct": false
+    },
+    {
+      "index": 1152,
+      "text": "أود أن تكتب رسالة إلى أخي اليوم",
+      "niyyah_intent": "إرسال رسالة",
+      "expected_model_label": "send_whatsapp",
+      "predicted_model_label": "send_whatsapp",
+      "confidence": 0.8197214603424072,
+      "correct": true
+    },
+    {
+      "index": 1153,
+      "text": "اكتب رسالة إلى صديقي في أقرب وقت",
+      "niyyah_intent": "إرسال رسالة",
+      "expected_model_label": "send_whatsapp",
+      "predicted_model_label": "send_whatsapp",
+      "confidence": 0.862846314907074,
+      "correct": true
+    },
+    {
+      "index": 1154,
+      "text": "أرسل رسالة إلى المندوب",
+      "niyyah_intent": "إرسال رسالة",
+      "expected_model_label": "send_whatsapp",
+      "predicted_model_label": "send_voice_message",
+      "confidence": 0.6983144283294678,
+      "correct": false
+    },
+    {
+      "index": 1155,
+      "text": "لو تقدر تسوي منبه الصباح ضروري",
+      "niyyah_intent": "ضبط منبّه",
+      "expected_model_label": "set_alarm",
+      "predicted_model_label": "set_alarm",
+      "confidence": 0.9865376949310303,
+      "correct": true
+    },
+    {
+      "index": 1156,
+      "text": "ياليت تحط منبه الاختبار مرة ضروري",
+      "niyyah_intent": "ضبط منبّه",
+      "expected_model_label": "set_alarm",
+      "predicted_model_label": "set_alarm",
+      "confidence": 0.990572988986969,
+      "correct": true
+    },
+    {
+      "index": 1157,
+      "text": "اضبط منبه الجامعة مرة ضروري",
+      "niyyah_intent": "ضبط منبّه",
+      "expected_model_label": "set_alarm",
+      "predicted_model_label": "set_alarm",
+      "confidence": 0.9914368987083435,
+      "correct": true
+    },
+    {
+      "index": 1158,
+      "text": "ياليت تضبط منبه الفجر دحين",
+      "niyyah_intent": "ضبط منبّه",
+      "expected_model_label": "set_alarm",
+      "predicted_model_label": "set_alarm",
+      "confidence": 0.9903175830841064,
+      "correct": true
+    },
+    {
+      "index": 1159,
+      "text": "سوي منبه الاختبار",
+      "niyyah_intent": "ضبط منبّه",
+      "expected_model_label": "set_alarm",
+      "predicted_model_label": "set_alarm",
+      "confidence": 0.9911780953407288,
+      "correct": true
+    },
+    {
+      "index": 1160,
+      "text": "نبهني وقت التمرين قبل لا أنسى",
+      "niyyah_intent": "ضبط منبّه",
+      "expected_model_label": "set_alarm",
+      "predicted_model_label": "set_alarm",
+      "confidence": 0.9909678101539612,
+      "correct": true
+    },
+    {
+      "index": 1161,
+      "text": "ممكن تضبط منبه موعد الرحلة في أقرب وقت؟",
+      "niyyah_intent": "ضبط منبّه",
+      "expected_model_label": "set_alarm",
+      "predicted_model_label": "set_alarm",
+      "confidence": 0.9408046007156372,
+      "correct": true
+    },
+    {
+      "index": 1162,
+      "text": "لو تقدر تحط منبه الفجر في أقرب وقت",
+      "niyyah_intent": "ضبط منبّه",
+      "expected_model_label": "set_alarm",
+      "predicted_model_label": "set_alarm",
+      "confidence": 0.9866855144500732,
+      "correct": true
+    },
+    {
+      "index": 1163,
+      "text": "من جد نومي ثقيل وموعد المستشفى بدري الصباح",
+      "niyyah_intent": "ضبط منبّه",
+      "expected_model_label": "set_alarm",
+      "predicted_model_label": "set_alarm",
+      "confidence": 0.977787971496582,
+      "correct": true
+    },
+    {
+      "index": 1164,
+      "text": "ياليت تنبهني وقت موعد الطبيب",
+      "niyyah_intent": "ضبط منبّه",
+      "expected_model_label": "set_alarm",
+      "predicted_model_label": "set_alarm",
+      "confidence": 0.9884819984436035,
+      "correct": true
+    },
+    {
+      "index": 1165,
+      "text": "أبغى تسوي منبه التمرين دحين",
+      "niyyah_intent": "ضبط منبّه",
+      "expected_model_label": "set_alarm",
+      "predicted_model_label": "set_alarm",
+      "confidence": 0.9901796579360962,
+      "correct": true
+    },
+    {
+      "index": 1166,
+      "text": "لو تقدر تسوي منبه الدوام في أقرب وقت",
+      "niyyah_intent": "ضبط منبّه",
+      "expected_model_label": "set_alarm",
+      "predicted_model_label": "set_alarm",
+      "confidence": 0.9855035543441772,
+      "correct": true
+    },
+    {
+      "index": 1167,
+      "text": "ياليت تضبط منبه الاختبار دحين",
+      "niyyah_intent": "ضبط منبّه",
+      "expected_model_label": "set_alarm",
+      "predicted_model_label": "set_alarm",
+      "confidence": 0.9902917742729187,
+      "correct": true
+    },
+    {
+      "index": 1168,
+      "text": "أبغى تنبهني وقت الاجتماع",
+      "niyyah_intent": "ضبط منبّه",
+      "expected_model_label": "set_alarm",
+      "predicted_model_label": "set_alarm",
+      "confidence": 0.9904959201812744,
+      "correct": true
+    },
+    {
+      "index": 1169,
+      "text": "ترى الدوام بدري وأنا بنام",
+      "niyyah_intent": "ضبط منبّه",
+      "expected_model_label": "set_alarm",
+      "predicted_model_label": "set_alarm",
+      "confidence": 0.9846251010894775,
+      "correct": true
+    },
+    {
+      "index": 1170,
+      "text": "ممكن تسوي منبه القيلولة؟",
+      "niyyah_intent": "ضبط منبّه",
+      "expected_model_label": "set_alarm",
+      "predicted_model_label": "set_alarm",
+      "confidence": 0.9173130989074707,
+      "correct": true
+    },
+    {
+      "index": 1171,
+      "text": "أبغى تضبط منبه المحاضرة قبل لا أنسى",
+      "niyyah_intent": "ضبط منبّه",
+      "expected_model_label": "set_alarm",
+      "predicted_model_label": "set_alarm",
+      "confidence": 0.990449845790863,
+      "correct": true
+    },
+    {
+      "index": 1172,
+      "text": "نومي ثقيل والمحاضرة بدري",
+      "niyyah_intent": "ضبط منبّه",
+      "expected_model_label": "set_alarm",
+      "predicted_model_label": "set_alarm",
+      "confidence": 0.9802659153938293,
+      "correct": true
+    },
+    {
+      "index": 1173,
+      "text": "ياليت تنبهني وقت الصباح",
+      "niyyah_intent": "ضبط منبّه",
+      "expected_model_label": "set_alarm",
+      "predicted_model_label": "set_alarm",
+      "confidence": 0.9907615780830383,
+      "correct": true
+    },
+    {
+      "index": 1174,
+      "text": "ودي تحط منبه التمرين الحين",
+      "niyyah_intent": "ضبط منبّه",
+      "expected_model_label": "set_alarm",
+      "predicted_model_label": "set_alarm",
+      "confidence": 0.9907976388931274,
+      "correct": true
+    },
+    {
+      "index": 1175,
+      "text": "ودي تسوي منبه العمل اليوم",
+      "niyyah_intent": "ضبط منبّه",
+      "expected_model_label": "set_alarm",
+      "predicted_model_label": "set_alarm",
+      "confidence": 0.9905902147293091,
+      "correct": true
+    },
+    {
+      "index": 1176,
+      "text": "سوي منبه الاختبار اليوم",
+      "niyyah_intent": "ضبط منبّه",
+      "expected_model_label": "set_alarm",
+      "predicted_model_label": "set_alarm",
+      "confidence": 0.9912887811660767,
+      "correct": true
+    },
+    {
+      "index": 1177,
+      "text": "اضبط منبه موعد الطبيب اليوم",
+      "niyyah_intent": "ضبط منبّه",
+      "expected_model_label": "set_alarm",
+      "predicted_model_label": "set_alarm",
+      "confidence": 0.9914406538009644,
+      "correct": true
+    },
+    {
+      "index": 1178,
+      "text": "نبهني وقت الاختبار اليوم",
+      "niyyah_intent": "ضبط منبّه",
+      "expected_model_label": "set_alarm",
+      "predicted_model_label": "set_alarm",
+      "confidence": 0.9914761185646057,
+      "correct": true
+    },
+    {
+      "index": 1179,
+      "text": "ياليت تسوي منبه الدوام الحين",
+      "niyyah_intent": "ضبط منبّه",
+      "expected_model_label": "set_alarm",
+      "predicted_model_label": "set_alarm",
+      "confidence": 0.9902443885803223,
+      "correct": true
+    },
+    {
+      "index": 1180,
+      "text": "نومي ثقيل والدوام بدري",
+      "niyyah_intent": "ضبط منبّه",
+      "expected_model_label": "set_alarm",
+      "predicted_model_label": "set_alarm",
+      "confidence": 0.9664888381958008,
+      "correct": true
+    },
+    {
+      "index": 1181,
+      "text": "اضبط منبه الدوام الحين",
+      "niyyah_intent": "ضبط منبّه",
+      "expected_model_label": "set_alarm",
+      "predicted_model_label": "set_alarm",
+      "confidence": 0.9915687441825867,
+      "correct": true
+    },
+    {
+      "index": 1182,
+      "text": "حط منبه المحاضرة الحين",
+      "niyyah_intent": "ضبط منبّه",
+      "expected_model_label": "set_alarm",
+      "predicted_model_label": "set_alarm",
+      "confidence": 0.9915590286254883,
+      "correct": true
+    },
+    {
+      "index": 1183,
+      "text": "وقت الجامعة قريب من صلاة  الفجر الحين",
+      "niyyah_intent": "ضبط منبّه",
+      "expected_model_label": "set_alarm",
+      "predicted_model_label": "set_alarm",
+      "confidence": 0.9138475656509399,
+      "correct": true
+    },
+    {
+      "index": 1184,
+      "text": "ياليت تحط منبه موعد الرحلة",
+      "niyyah_intent": "ضبط منبّه",
+      "expected_model_label": "set_alarm",
+      "predicted_model_label": "set_alarm",
+      "confidence": 0.9905140399932861,
+      "correct": true
+    },
+    {
+      "index": 1185,
+      "text": "وقت موعد الرحلة قريب من الفجر هالحين",
+      "niyyah_intent": "ضبط منبّه",
+      "expected_model_label": "set_alarm",
+      "predicted_model_label": "set_alarm",
+      "confidence": 0.766531765460968,
+      "correct": true
+    },
+    {
+      "index": 1186,
+      "text": "ودي تحط منبه الصباح في أقرب وقت",
+      "niyyah_intent": "ضبط منبّه",
+      "expected_model_label": "set_alarm",
+      "predicted_model_label": "set_alarm",
+      "confidence": 0.9904398918151855,
+      "correct": true
+    },
+    {
+      "index": 1187,
+      "text": "ممكن تضبط منبه الاختبار؟",
+      "niyyah_intent": "ضبط منبّه",
+      "expected_model_label": "set_alarm",
+      "predicted_model_label": "set_alarm",
+      "confidence": 0.9367263913154602,
+      "correct": true
+    },
+    {
+      "index": 1188,
+      "text": "ودي تسوي منبه التمرين في أقرب وقت",
+      "niyyah_intent": "ضبط منبّه",
+      "expected_model_label": "set_alarm",
+      "predicted_model_label": "set_alarm",
+      "confidence": 0.9898092746734619,
+      "correct": true
+    },
+    {
+      "index": 1189,
+      "text": "أبيك تذكرني وقت المحاضرة",
+      "niyyah_intent": "ضبط منبّه",
+      "expected_model_label": "set_alarm",
+      "predicted_model_label": "set_alarm",
+      "confidence": 0.968393862247467,
+      "correct": true
+    },
+    {
+      "index": 1190,
+      "text": "بنام بدري عندي دوام الصباح",
+      "niyyah_intent": "ضبط منبّه",
+      "expected_model_label": "set_alarm",
+      "predicted_model_label": "set_alarm",
+      "confidence": 0.9879522919654846,
+      "correct": true
+    },
+    {
+      "index": 1191,
+      "text": "أبيك تضبط منبه المحاضرة هالحين",
+      "niyyah_intent": "ضبط منبّه",
+      "expected_model_label": "set_alarm",
+      "predicted_model_label": "set_alarm",
+      "confidence": 0.9910082221031189,
+      "correct": true
+    },
+    {
+      "index": 1192,
+      "text": "حط منبه الفجر في أقرب وقت",
+      "niyyah_intent": "ضبط منبّه",
+      "expected_model_label": "set_alarm",
+      "predicted_model_label": "set_alarm",
+      "confidence": 0.9911558628082275,
+      "correct": true
+    },
+    {
+      "index": 1193,
+      "text": "أبيك تنبهني وقت الدوام الحين",
+      "niyyah_intent": "ضبط منبّه",
+      "expected_model_label": "set_alarm",
+      "predicted_model_label": "set_alarm",
+      "confidence": 0.9896390438079834,
+      "correct": true
+    },
+    {
+      "index": 1194,
+      "text": "ترى وقت الاختبار قريب من الفجر",
+      "niyyah_intent": "ضبط منبّه",
+      "expected_model_label": "set_alarm",
+      "predicted_model_label": "set_alarm",
+      "confidence": 0.9621917605400085,
+      "correct": true
+    },
+    {
+      "index": 1195,
+      "text": "ودي تسوي منبه الدوام خلاص الحين",
+      "niyyah_intent": "ضبط منبّه",
+      "expected_model_label": "set_alarm",
+      "predicted_model_label": "set_alarm",
+      "confidence": 0.9891157746315002,
+      "correct": true
+    },
+    {
+      "index": 1196,
+      "text": "ودي تضبط منبه القيلولة اليوم",
+      "niyyah_intent": "ضبط منبّه",
+      "expected_model_label": "set_alarm",
+      "predicted_model_label": "set_alarm",
+      "confidence": 0.9908317923545837,
+      "correct": true
+    },
+    {
+      "index": 1197,
+      "text": "ياليتك تنبهني وقت العمل",
+      "niyyah_intent": "ضبط منبّه",
+      "expected_model_label": "set_alarm",
+      "predicted_model_label": "set_alarm",
+      "confidence": 0.9899774789810181,
+      "correct": true
+    },
+    {
+      "index": 1198,
+      "text": "ياليتك تنبهني وقت العمل",
+      "niyyah_intent": "ضبط منبّه",
+      "expected_model_label": "set_alarm",
+      "predicted_model_label": "set_alarm",
+      "confidence": 0.9899774789810181,
+      "correct": true
+    },
+    {
+      "index": 1199,
+      "text": "الدوام بدري وأنا بنام",
+      "niyyah_intent": "ضبط منبّه",
+      "expected_model_label": "set_alarm",
+      "predicted_model_label": "set_alarm",
+      "confidence": 0.9866721630096436,
+      "correct": true
+    },
+    {
+      "index": 1200,
+      "text": "ودي تسوي منبه الاجتماع قبل لا أنسى",
+      "niyyah_intent": "ضبط منبّه",
+      "expected_model_label": "set_alarm",
+      "predicted_model_label": "set_alarm",
+      "confidence": 0.9896863102912903,
+      "correct": true
+    },
+    {
+      "index": 1201,
+      "text": "ودي تضبط منبه الاجتماع في أقرب وقت",
+      "niyyah_intent": "ضبط منبّه",
+      "expected_model_label": "set_alarm",
+      "predicted_model_label": "set_alarm",
+      "confidence": 0.9894524812698364,
+      "correct": true
+    },
+    {
+      "index": 1202,
+      "text": "نبهني وقت الاجتماع خلاص الحين",
+      "niyyah_intent": "ضبط منبّه",
+      "expected_model_label": "set_alarm",
+      "predicted_model_label": "set_alarm",
+      "confidence": 0.990475594997406,
+      "correct": true
+    },
+    {
+      "index": 1203,
+      "text": "ترى نومي ثقيل وموعد الرحلة بدري",
+      "niyyah_intent": "ضبط منبّه",
+      "expected_model_label": "set_alarm",
+      "predicted_model_label": "set_alarm",
+      "confidence": 0.9769561886787415,
+      "correct": true
+    },
+    {
+      "index": 1204,
+      "text": "وقت العمل مبكر وسأنام الآن",
+      "niyyah_intent": "ضبط منبّه",
+      "expected_model_label": "set_alarm",
+      "predicted_model_label": "set_alarm",
+      "confidence": 0.9658185243606567,
+      "correct": true
+    },
+    {
+      "index": 1205,
+      "text": "في الواقع وقت التمرين قريب من الفجر",
+      "niyyah_intent": "ضبط منبّه",
+      "expected_model_label": "set_alarm",
+      "predicted_model_label": "set_alarm",
+      "confidence": 0.5940533876419067,
+      "correct": true
+    },
+    {
+      "index": 1206,
+      "text": "في الواقع وقت الدوام مبكر وسأنام الآن",
+      "niyyah_intent": "ضبط منبّه",
+      "expected_model_label": "set_alarm",
+      "predicted_model_label": "set_alarm",
+      "confidence": 0.8965510725975037,
+      "correct": true
+    },
+    {
+      "index": 1207,
+      "text": "فعّل منبّهًا من أجل الاختبار قبل أن أنسى",
+      "niyyah_intent": "ضبط منبّه",
+      "expected_model_label": "set_alarm",
+      "predicted_model_label": "set_alarm",
+      "confidence": 0.9903139472007751,
+      "correct": true
+    }
+  ],
+  "mapping_used": {
+    "إجراء اتصال": "call_contact",
+    "الاستعلام عن الوقت": "read_time",
+    "ضبط منبّه": "set_alarm",
+    "فتح تطبيق": "open_app",
+    "إرسال رسالة": "send_whatsapp"
+  }
+}

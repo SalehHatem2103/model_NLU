@@ -1,0 +1,191 @@
+======================================================================
+SANAD NLU Router Evaluation Report
+======================================================================
+
+Total utterances:  500
+Correct:           454
+Incorrect:         46
+Accuracy:          0.9080 (90.80%)
+Macro-F1:          0.8418
+Weighted-F1:       0.9079
+Misclassified:     46
+
+----------------------------------------------------------------------
+Per-Intent Precision / Recall / F1 / Support
+----------------------------------------------------------------------
+Intent                        Precision     Recall         F1    Support
+----------------------------------------------------------------------
+CALL_CONTACT                     0.9355     0.8923     0.9134         65
+CANCEL_APPOINTMENT               1.0000     1.0000     1.0000         32
+CONFIRM_SOS                      1.0000     0.6774     0.8077         31
+CREATE_APPOINTMENT               0.9189     1.0000     0.9577         34
+CREATE_MEDICATION_REMINDER       1.0000     0.9730     0.9863         37
+GET_APPOINTMENTS                 0.9706     0.9706     0.9706         34
+GET_MEDICATION_SCHEDULE          0.9677     0.9375     0.9524         32
+MANAGE_MEDICATION                1.0000     0.9032     0.9492         31
+OUT_OF_SCOPE                     0.8167     0.9800     0.8909        100
+SEND_MESSAGE                     0.8788     0.8286     0.8529         35
+SOS                              0.8462     0.7971     0.8209         69
+UNCLEAR                          0.0000     0.0000     0.0000          0
+
+----------------------------------------------------------------------
+Confusion Matrix (rows=expected, cols=predicted)
+----------------------------------------------------------------------
+Expected \ Predicted         CALL_CONTACT     CANCEL_APPOINTMENT CONFIRM_SOS      CREATE_APPOINTMENT CREATE_MEDICATION_REMINDER GET_APPOINTMENTS GET_MEDICATION_SCHEDULE MANAGE_MEDICATION OUT_OF_SCOPE     SEND_MESSAGE     SOS              UNCLEAR         
+----------------------------------------------------------------------
+CALL_CONTACT                 58               0                0                0                0                0                0                0                4                1                2                0               
+CANCEL_APPOINTMENT           0                32               0                0                0                0                0                0                0                0                0                0               
+CONFIRM_SOS                  0                0                21               0                0                0                0                0                2                0                8                0               
+CREATE_APPOINTMENT           0                0                0                34               0                0                0                0                0                0                0                0               
+CREATE_MEDICATION_REMINDER   0                0                0                1                36               0                0                0                0                0                0                0               
+GET_APPOINTMENTS             0                0                0                0                0                33               0                0                1                0                0                0               
+GET_MEDICATION_SCHEDULE      0                0                0                0                0                0                30               0                2                0                0                0               
+MANAGE_MEDICATION            0                0                0                0                0                0                0                28               0                3                0                0               
+OUT_OF_SCOPE                 0                0                0                0                0                1                1                0                98               0                0                0               
+SEND_MESSAGE                 3                0                0                2                0                0                0                0                0                29               0                1               
+SOS                          1                0                0                0                0                0                0                0                13               0                55               0               
+UNCLEAR                      0                0                0                0                0                0                0                0                0                0                0                0               
+
+----------------------------------------------------------------------
+Misclassified Utterances (Expected vs Predicted)
+----------------------------------------------------------------------
+  [NLU-0031] A_Calls_Messages       Expected=CALL_CONTACT             Predicted=SOS                      Source=rule         Conf=N/A
+       Utterance: اتصل بالإسعاف
+       Detail: call+ambulance
+  [NLU-0044] A_Calls_Messages       Expected=SEND_MESSAGE             Predicted=UNCLEAR                  Source=massive      Conf=0.26
+       Utterance: ابعت لحبيبتي رسالة غرام
+       Detail: calendar_set conf=0.26 tokens=4
+  [NLU-0048] A_Calls_Messages       Expected=SEND_MESSAGE             Predicted=CALL_CONTACT             Source=kandil7      Conf=0.89
+       Utterance: اتصل بالدكتور وابعته رسالة
+       Detail: call_contact
+  [NLU-0049] A_Calls_Messages       Expected=SEND_MESSAGE             Predicted=CREATE_APPOINTMENT       Source=rule         Conf=N/A
+       Utterance: ابعت للعيادة رسالة حجز
+       Detail: appointment+create-verb
+  [NLU-0053] A_Calls_Messages       Expected=SEND_MESSAGE             Predicted=CALL_CONTACT             Source=kandil7      Conf=0.99
+       Utterance: كلم جاري أبو محمد واتساب
+       Detail: call-verb
+  [NLU-0056] A_Calls_Messages       Expected=SEND_MESSAGE             Predicted=CALL_CONTACT             Source=kandil7      Conf=0.99
+       Utterance: كلم صديقي العزيز على التليجرام
+       Detail: call-verb
+  [NLU-0057] A_Calls_Messages       Expected=CALL_CONTACT             Predicted=OUT_OF_SCOPE             Source=massive      Conf=1.00
+       Utterance: حط لي مكالمة لماما
+       Detail: calendar_set non-medical
+  [NLU-0058] A_Calls_Messages       Expected=CALL_CONTACT             Predicted=SEND_MESSAGE             Source=kandil7      Conf=0.82
+       Utterance: عايز أكلم بابا على التليفون
+       Detail: send_whatsapp
+  [NLU-0059] A_Calls_Messages       Expected=CALL_CONTACT             Predicted=OUT_OF_SCOPE             Source=none         Conf=N/A
+       Utterance: هات لي دكتور العيون على الخط
+       Detail: kandil7=read_contacts massive=play_audiobook
+  [NLU-0063] A_Calls_Messages       Expected=CALL_CONTACT             Predicted=OUT_OF_SCOPE             Source=none         Conf=N/A
+       Utterance: عايز أتكلم مع الصيدلي
+       Detail: kandil7=emergency massive=general_quirky
+  [NLU-0064] A_Calls_Messages       Expected=CALL_CONTACT             Predicted=SOS                      Source=rule         Conf=N/A
+       Utterance: اتصل بالإسعاف بسرعة
+       Detail: call+ambulance
+  [NLU-0066] A_Calls_Messages       Expected=CALL_CONTACT             Predicted=OUT_OF_SCOPE             Source=none         Conf=N/A
+       Utterance: هات لي طبيب الأسنان
+       Detail: kandil7=read_contacts massive=general_quirky
+  [NLU-0075] A_Calls_Messages       Expected=SEND_MESSAGE             Predicted=CREATE_APPOINTMENT       Source=massive      Conf=0.98
+       Utterance: اكتب رسالة للدكتور أحمد أرجاء الموعد
+       Detail: calendar_set
+  [NLU-0103] B_Appointments         Expected=GET_APPOINTMENTS         Predicted=OUT_OF_SCOPE             Source=rule         Conf=N/A
+       Utterance: اشوف قائمة مواعيدي
+       Detail: non-medical-exclude
+  [NLU-0204] C_Medication           Expected=CREATE_MEDICATION_REMINDER Predicted=CREATE_APPOINTMENT       Source=massive      Conf=0.98
+       Utterance: حط منبه ميعاد الدواء كل ست ساعات
+       Detail: calendar_set
+  [NLU-0219] C_Medication           Expected=GET_MEDICATION_SCHEDULE  Predicted=OUT_OF_SCOPE             Source=none         Conf=N/A
+       Utterance: ديلي خطة العلاج
+       Detail: kandil7=emergency massive=lists_createoradd
+  [NLU-0224] C_Medication           Expected=MANAGE_MEDICATION        Predicted=SEND_MESSAGE             Source=kandil7      Conf=0.99
+       Utterance: سجل دواء السكر الجديد
+       Detail: send_voice_message
+  [NLU-0228] C_Medication           Expected=MANAGE_MEDICATION        Predicted=SEND_MESSAGE             Source=kandil7      Conf=0.99
+       Utterance: سجل دواء جديد للقلب
+       Detail: send_voice_message
+  [NLU-0244] C_Medication           Expected=GET_MEDICATION_SCHEDULE  Predicted=OUT_OF_SCOPE             Source=none         Conf=N/A
+       Utterance: ديلي جدول العلاج
+       Detail: kandil7=set_alarm massive=general_quirky
+  [NLU-0246] C_Medication           Expected=MANAGE_MEDICATION        Predicted=SEND_MESSAGE             Source=kandil7      Conf=0.98
+       Utterance: سجل دواء جديد في القائمة
+       Detail: send_voice_message
+  [NLU-0305] D_Emergency_SOS        Expected=SOS                      Predicted=OUT_OF_SCOPE             Source=none         Conf=N/A
+       Utterance: الشرطة
+       Detail: kandil7=emergency massive=transport_traffic
+  [NLU-0306] D_Emergency_SOS        Expected=SOS                      Predicted=OUT_OF_SCOPE             Source=none         Conf=N/A
+       Utterance: مطافي
+       Detail: kandil7=emergency massive=transport_query
+  [NLU-0311] D_Emergency_SOS        Expected=SOS                      Predicted=OUT_OF_SCOPE             Source=none         Conf=N/A
+       Utterance: حريق
+       Detail: kandil7=emergency massive=iot_hue_lightoff
+  [NLU-0312] D_Emergency_SOS        Expected=SOS                      Predicted=OUT_OF_SCOPE             Source=none         Conf=N/A
+       Utterance: اتحرقت
+       Detail: kandil7=emergency massive=iot_hue_lightoff
+  [NLU-0315] D_Emergency_SOS        Expected=SOS                      Predicted=OUT_OF_SCOPE             Source=none         Conf=N/A
+       Utterance: في لص في البيت
+       Detail: kandil7=emergency massive=iot_hue_lightoff
+  [NLU-0335] D_Emergency_SOS        Expected=SOS                      Predicted=OUT_OF_SCOPE             Source=none         Conf=N/A
+       Utterance: في سرقة في الشقة
+       Detail: kandil7=emergency massive=general_quirky
+  [NLU-0336] D_Emergency_SOS        Expected=SOS                      Predicted=OUT_OF_SCOPE             Source=none         Conf=N/A
+       Utterance: سرقوني
+       Detail: kandil7=emergency massive=general_quirky
+  [NLU-0337] D_Emergency_SOS        Expected=SOS                      Predicted=OUT_OF_SCOPE             Source=none         Conf=N/A
+       Utterance: حرامي في البيت
+       Detail: kandil7=emergency massive=iot_cleaning
+  [NLU-0342] D_Emergency_SOS        Expected=SOS                      Predicted=OUT_OF_SCOPE             Source=none         Conf=N/A
+       Utterance: مش عارف أتكلم
+       Detail: kandil7=emergency massive=audio_volume_mute
+  [NLU-0348] D_Emergency_SOS        Expected=SOS                      Predicted=OUT_OF_SCOPE             Source=none         Conf=N/A
+       Utterance: إطفاء الحريق فورًا
+       Detail: kandil7=device_control massive=iot_hue_lightoff
+  [NLU-0351] D_Emergency_SOS        Expected=SOS                      Predicted=OUT_OF_SCOPE             Source=none         Conf=N/A
+       Utterance: البيت بيحترق
+       Detail: kandil7=emergency massive=iot_hue_lighton
+  [NLU-0357] D_Emergency_SOS        Expected=SOS                      Predicted=CALL_CONTACT             Source=kandil7      Conf=0.99
+       Utterance: اتصل بالشرطة فورًا
+       Detail: call-verb
+  [NLU-0358] D_Emergency_SOS        Expected=SOS                      Predicted=OUT_OF_SCOPE             Source=none         Conf=N/A
+       Utterance: البيت عليه نار
+       Detail: kandil7=emergency massive=iot_hue_lighton
+  [NLU-0361] D_Emergency_SOS        Expected=SOS                      Predicted=OUT_OF_SCOPE             Source=none         Conf=N/A
+       Utterance: هناك سارق في البيت
+       Detail: kandil7=emergency massive=email_querycontact
+  [NLU-0368] D_Emergency_SOS        Expected=CONFIRM_SOS              Predicted=SOS                      Source=gate         Conf=N/A
+       Utterance: دوخة
+       Detail: strong-keyword
+  [NLU-0369] D_Emergency_SOS        Expected=CONFIRM_SOS              Predicted=SOS                      Source=gate         Conf=N/A
+       Utterance: محموم
+       Detail: strong-keyword
+  [NLU-0370] D_Emergency_SOS        Expected=CONFIRM_SOS              Predicted=SOS                      Source=gate         Conf=N/A
+       Utterance: بوقع
+       Detail: strong-keyword
+  [NLU-0375] D_Emergency_SOS        Expected=CONFIRM_SOS              Predicted=SOS                      Source=gate         Conf=N/A
+       Utterance: دوخة شديدة
+       Detail: strong-keyword
+  [NLU-0376] D_Emergency_SOS        Expected=CONFIRM_SOS              Predicted=SOS                      Source=gate         Conf=N/A
+       Utterance: سخنتي عالية
+       Detail: strong-keyword
+  [NLU-0377] D_Emergency_SOS        Expected=CONFIRM_SOS              Predicted=OUT_OF_SCOPE             Source=none         Conf=N/A
+       Utterance: حساسي بالدوار
+       Detail: kandil7=emergency massive=audio_volume_down
+  [NLU-0382] D_Emergency_SOS        Expected=CONFIRM_SOS              Predicted=SOS                      Source=gate         Conf=N/A
+       Utterance: أنا عايز حد يساعدني
+       Detail: strong-keyword
+  [NLU-0383] D_Emergency_SOS        Expected=CONFIRM_SOS              Predicted=OUT_OF_SCOPE             Source=none         Conf=N/A
+       Utterance: مش عارف أكمل اليوم
+       Detail: kandil7=emergency massive=general_quirky
+  [NLU-0384] D_Emergency_SOS        Expected=CONFIRM_SOS              Predicted=SOS                      Source=gate         Conf=N/A
+       Utterance: احس بالدوخة والغثيان
+       Detail: strong-keyword
+  [NLU-0385] D_Emergency_SOS        Expected=CONFIRM_SOS              Predicted=SOS                      Source=gate         Conf=N/A
+       Utterance: سخنتي مرتفعة
+       Detail: strong-keyword
+  [NLU-0445] E_Out_Of_Scope         Expected=OUT_OF_SCOPE             Predicted=GET_APPOINTMENTS         Source=rule         Conf=N/A
+       Utterance: ديلي مواعيد الأعياد
+       Detail: appointment-keyword
+  [NLU-0487] E_Out_Of_Scope         Expected=OUT_OF_SCOPE             Predicted=GET_MEDICATION_SCHEDULE  Source=rule         Conf=N/A
+       Utterance: منين أجيب دواء دون وصفة؟
+       Detail: medication-keyword
+
+======================================================================

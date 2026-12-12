@@ -1,0 +1,53 @@
+{
+  "mcnemar_test": {
+    "contingency_table": [
+      [
+        40,
+        75
+      ],
+      [
+        6,
+        37
+      ]
+    ],
+    "table_labels": {
+      "rows": [
+        "Kandil7_correct",
+        "Kandil7_incorrect"
+      ],
+      "cols": [
+        "MASSIVE_correct",
+        "MASSIVE_incorrect"
+      ]
+    },
+    "test_statistic": 57.08641975308642,
+    "p_value": 2.91096598559025e-16,
+    "method": "exact binomial",
+    "interpretation": "McNemar's test compares paired binary outcomes. Null hypothesis: both models have the same error rate. p = 0.0000. Significant difference (reject null)"
+  },
+  "bootstrap_ci": {
+    "kandil7_accuracy_ci_95": [
+      0.6582278481012658,
+      0.7911392405063291
+    ],
+    "massive_accuracy_ci_95": [
+      0.22151898734177214,
+      0.36075949367088606
+    ],
+    "kandil7_macro_f1_ci_95": [
+      0.7014614392388642,
+      0.821680035650624
+    ],
+    "massive_macro_f1_ci_95": [
+      0.33176772865578985,
+      0.4780812709303275
+    ],
+    "n_bootstrap": 1000,
+    "note": "Bootstrap CIs computed with 1000 resamples, seed=42"
+  },
+  "effect_size": {
+    "accuracy_diff": 0.43670886075949367,
+    "macro_f1_diff": 0.3604242990224222,
+    "weighted_f1_diff": 0.3609523162397002
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "kandil7": {
+    "model": "kandil7",
+    "num_samples": 158,
+    "accuracy": 0.7278481012658228,
+    "macro_precision": 0.9303482587064676,
+    "macro_recall": 0.7254475084663764,
+    "macro_f1": 0.7682785141548027,
+    "weighted_precision": 0.9299074249008125,
+    "weighted_recall": 0.7278481012658228,
+    "weighted_f1": 0.7698860635210628,
+    "per_class": {
+      "SEND_MESSAGE": {
+        "precision": 1.0,
+        "recall": 0.34615384615384615,
+        "f1": 0.5142857142857142,
+        "support": 52
+      },
+      "QUERY_TIME": {
+        "precision": 1.0,
+        "recall": 0.8301886792452831,
+        "f1": 0.9072164948453608,
+        "support": 53
+      },
+      "SET_ALARM": {
+        "precision": 0.7910447761194029,
+        "recall": 1.0,
+        "f1": 0.8833333333333333,
+        "support": 53
+      }
+    },
+    "confusion_matrix": {
+      "labels": [
+        "SEND_MESSAGE",
+        "QUERY_TIME",
+        "SET_ALARM"
+      ],
+      "matrix": [
+        [
+          18,
+          0,
+          5
+        ],
+        [
+          0,
+          44,
+          9
+        ],
+        [
+          0,
+          0,
+          53
+        ]
+      ]
+    },
+    "out_of_shared_predictions": 29,
+    "correct_predictions": 115,
+    "incorrect_predictions": 43
+  },
+  "massive": {
+    "model": "massive",
+    "num_samples": 158,
+    "accuracy": 0.2911392405063291,
+    "macro_precision": 1.0,
+    "macro_recall": 0.2901548137397194,
+    "macro_f1": 0.40785421513238057,
+    "weighted_precision": 1.0,
+    "weighted_recall": 0.2911392405063291,
+    "weighted_f1": 0.4089337472813626,
+    "per_class": {
+      "SEND_MESSAGE": {
+        "precision": 1.0,
+        "recall": 0.1346153846153846,
+        "f1": 0.23728813559322035,
+        "support": 52
+      },
+      "QUERY_TIME": {
+        "precision": 1.0,
+        "recall": 0.1320754716981132,
+        "f1": 0.23333333333333334,
+        "support": 53
+      },
+      "SET_ALARM": {
+        "precision": 1.0,
+        "recall": 0.6037735849056604,
+        "f1": 0.7529411764705882,
+        "support": 53
+      }
+    },
+    "confusion_matrix": {
+      "labels": [
+        "SEND_MESSAGE",
+        "QUERY_TIME",
+        "SET_ALARM"
+      ],
+      "matrix": [
+        [
+          7,
+          0,
+          0
+        ],
+        [
+          0,
+          7,
+          0
+        ],
+        [
+          0,
+          0,
+          32
+        ]
+      ]
+    },
+    "out_of_shared_predictions": 112,
+    "correct_predictions": 46,
+    "incorrect_predictions": 112
+  },
+  "shared_intents": [
+    "إرسال رسالة",
+    "الاستعلام عن الوقت",
+    "ضبط منبّه"
+  ],
+  "total_shared_samples": 158,
+  "samples_per_intent": {
+    "إرسال رسالة": 52,
+    "الاستعلام عن الوقت": 53,
+    "ضبط منبّه": 53
+  }
+}

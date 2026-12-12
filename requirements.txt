@@ -1,0 +1,49 @@
+# SANAD NLU - Requirements
+# ==========================
+# Core ML/NLP
+torch==2.14.0+cu126
+transformers==5.26.0
+accelerate==0.34.0
+safetensors==0.8.0
+
+# Data processing
+pandas==3.1.0
+pyarrow==26.0.1
+numpy==2.5.4
+scikit-learn==1.9.1
+scipy==1.18.1
+
+# Datasets
+datasets==3.5.0
+
+# Audio processing (ASR)
+librosa==1.0.1
+soundfile==0.14.0
+jiwer==4.0.0
+
+# TTS (Text-to-Speech)
+edge-tts==6.1.9  # Cloud-based, high quality Arabic TTS
+torchaudio==2.14.0+cu126  # For MMS-TTS/Silero
+
+# Optional: Silero TTS (offline)
+# omegaconf==2.3.0
+
+# Optional: Coqui TTS (offline, needs Python <3.15)
+# coqui-tts
+
+# Optional: pyttsx3 (system TTS, offline)
+pyttsx3==2.98
+
+# Utilities
+tqdm==4.70.1
+pyyaml==6.0.4
+regex==2026.9.29
+rich==15.0.0
+
+# Arabic text processing
+arabic-reshaper==3.1.0
+python-bidi==0.6.12
+
+# For development/testing
+pytest==8.3.0
+ipykernel==7.4.0

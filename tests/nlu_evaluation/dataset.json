@@ -1,0 +1,4002 @@
+[
+  {
+    "id": "NLU-0001",
+    "category": "A_Calls_Messages",
+    "utterance": "اتصل بماما",
+    "expected_intent": "CALL_CONTACT",
+    "source": "call_mama",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0002",
+    "category": "A_Calls_Messages",
+    "utterance": "كلم بابا يallo",
+    "expected_intent": "CALL_CONTACT",
+    "source": "call_baba",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0003",
+    "category": "A_Calls_Messages",
+    "utterance": "رن على خالتي منى",
+    "expected_intent": "CALL_CONTACT",
+    "source": "call_khali_mona",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0004",
+    "category": "A_Calls_Messages",
+    "utterance": "اتصل بولدي محمود",
+    "expected_intent": "CALL_CONTACT",
+    "source": "call_son_mahmoud",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0005",
+    "category": "A_Calls_Messages",
+    "utterance": "كلم بنتي فاطمة",
+    "expected_intent": "CALL_CONTACT",
+    "source": "call_daughter_fatima",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0006",
+    "category": "A_Calls_Messages",
+    "utterance": "اتصل بأختي سارة",
+    "expected_intent": "CALL_CONTACT",
+    "source": "call_sister_sara",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0007",
+    "category": "A_Calls_Messages",
+    "utterance": "رن على جوزي",
+    "expected_intent": "CALL_CONTACT",
+    "source": "call_husband",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0008",
+    "category": "A_Calls_Messages",
+    "utterance": "كلم مراتي",
+    "expected_intent": "CALL_CONTACT",
+    "source": "call_wife",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0009",
+    "category": "A_Calls_Messages",
+    "utterance": "اتصل بابني علي",
+    "expected_intent": "CALL_CONTACT",
+    "source": "call_son_ali",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0010",
+    "category": "A_Calls_Messages",
+    "utterance": "رن على عمتي نادية",
+    "expected_intent": "CALL_CONTACT",
+    "source": "call_aunt_nadia",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0011",
+    "category": "A_Calls_Messages",
+    "utterance": "اتصل بخطيبتي",
+    "expected_intent": "CALL_CONTACT",
+    "source": "call_fiancee",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0012",
+    "category": "A_Calls_Messages",
+    "utterance": "كلم خالتي نورة",
+    "expected_intent": "CALL_CONTACT",
+    "source": "call_khali_noura",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0013",
+    "category": "A_Calls_Messages",
+    "utterance": "اتصل بصديقي أحمد",
+    "expected_intent": "CALL_CONTACT",
+    "source": "call_friend_ahmed",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0014",
+    "category": "A_Calls_Messages",
+    "utterance": "رن على صاحبي خالد",
+    "expected_intent": "CALL_CONTACT",
+    "source": "call_comrade_khaled",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0015",
+    "category": "A_Calls_Messages",
+    "utterance": "اتصل بعمي",
+    "expected_intent": "CALL_CONTACT",
+    "source": "call_uncle",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0016",
+    "category": "A_Calls_Messages",
+    "utterance": "كلم جدتي",
+    "expected_intent": "CALL_CONTACT",
+    "source": "call_grandma",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0017",
+    "category": "A_Calls_Messages",
+    "utterance": "اتصل بابن خالتي",
+    "expected_intent": "CALL_CONTACT",
+    "source": "call_cousin_son",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0018",
+    "category": "A_Calls_Messages",
+    "utterance": "كلم بنتي الصغيرة",
+    "expected_intent": "CALL_CONTACT",
+    "source": "call_young_daughter",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0019",
+    "category": "A_Calls_Messages",
+    "utterance": "اتصل بأختي الكبرى",
+    "expected_intent": "CALL_CONTACT",
+    "source": "call_elder_sister",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0020",
+    "category": "A_Calls_Messages",
+    "utterance": "رن على خطيبي",
+    "expected_intent": "CALL_CONTACT",
+    "source": "call_fiance",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0021",
+    "category": "A_Calls_Messages",
+    "utterance": "اتصل بالدكتور أحمد",
+    "expected_intent": "CALL_CONTACT",
+    "source": "call_dr_ahmed",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0022",
+    "category": "A_Calls_Messages",
+    "utterance": "كلم دكتور العيون",
+    "expected_intent": "CALL_CONTACT",
+    "source": "call_eye_doctor",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0023",
+    "category": "A_Calls_Messages",
+    "utterance": "اتصل بالصيدلية",
+    "expected_intent": "CALL_CONTACT",
+    "source": "call_pharmacy",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0024",
+    "category": "A_Calls_Messages",
+    "utterance": "رن على العيادة",
+    "expected_intent": "CALL_CONTACT",
+    "source": "call_clinic",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0025",
+    "category": "A_Calls_Messages",
+    "utterance": "اتصل بالمستشفى",
+    "expected_intent": "CALL_CONTACT",
+    "source": "call_hospital",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0026",
+    "category": "A_Calls_Messages",
+    "utterance": "كلم طبيب الأسنان",
+    "expected_intent": "CALL_CONTACT",
+    "source": "call_dentist",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0027",
+    "category": "A_Calls_Messages",
+    "utterance": "اتصل بالدكتور محمد",
+    "expected_intent": "CALL_CONTACT",
+    "source": "call_dr_mohamed",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0028",
+    "category": "A_Calls_Messages",
+    "utterance": "رن على الصيدلية القريبة",
+    "expected_intent": "CALL_CONTACT",
+    "source": "call_nearest_pharmacy",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0029",
+    "category": "A_Calls_Messages",
+    "utterance": "اتصل بالعيادة المركزية",
+    "expected_intent": "CALL_CONTACT",
+    "source": "call_central_clinic",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0030",
+    "category": "A_Calls_Messages",
+    "utterance": "كلم الدكتور القلبي",
+    "expected_intent": "CALL_CONTACT",
+    "source": "call_cardiologist",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0031",
+    "category": "A_Calls_Messages",
+    "utterance": "اتصل بالإسعاف",
+    "expected_intent": "CALL_CONTACT",
+    "source": "call_ambulance",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0032",
+    "category": "A_Calls_Messages",
+    "utterance": "رن على البوليس",
+    "expected_intent": "CALL_CONTACT",
+    "source": "call_police",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0033",
+    "category": "A_Calls_Messages",
+    "utterance": "اتصل بدفاع مدني",
+    "expected_intent": "CALL_CONTACT",
+    "source": "call_civil_defense",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0034",
+    "category": "A_Calls_Messages",
+    "utterance": "كلم مطافي",
+    "expected_intent": "CALL_CONTACT",
+    "source": "call_fire_dept",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0035",
+    "category": "A_Calls_Messages",
+    "utterance": "اتصل بالمدرسة",
+    "expected_intent": "CALL_CONTACT",
+    "source": "call_school",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0036",
+    "category": "A_Calls_Messages",
+    "utterance": "رن على النادي",
+    "expected_intent": "CALL_CONTACT",
+    "source": "call_club",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0037",
+    "category": "A_Calls_Messages",
+    "utterance": "ابعت رسالة لبابا أقول له أنى رايحة",
+    "expected_intent": "SEND_MESSAGE",
+    "source": "whatsapp_baba",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0038",
+    "category": "A_Calls_Messages",
+    "utterance": "كلم ماما واتساب قوليلها وصلت",
+    "expected_intent": "SEND_MESSAGE",
+    "source": "whatsapp_mama_arrived",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0039",
+    "category": "A_Calls_Messages",
+    "utterance": "ارسل واتساب لبنتي عايزاك",
+    "expected_intent": "SEND_MESSAGE",
+    "source": "whatsapp_daughter",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0040",
+    "category": "A_Calls_Messages",
+    "utterance": "ابعت رسالة لجوزي",
+    "expected_intent": "SEND_MESSAGE",
+    "source": "whatsapp_husband",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0041",
+    "category": "A_Calls_Messages",
+    "utterance": "اكتب رسالة لأختي على الواتساب",
+    "expected_intent": "SEND_MESSAGE",
+    "source": "whatsapp_sister",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0042",
+    "category": "A_Calls_Messages",
+    "utterance": "كلم خطيبي واتساب ابعت له حب",
+    "expected_intent": "SEND_MESSAGE",
+    "source": "whatsapp_fiance",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0043",
+    "category": "A_Calls_Messages",
+    "utterance": "ارسل رسالة لصديقي محمد على الماسنجر",
+    "expected_intent": "SEND_MESSAGE",
+    "source": "messenger_friend",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0044",
+    "category": "A_Calls_Messages",
+    "utterance": "ابعت لحبيبتي رسالة غرام",
+    "expected_intent": "SEND_MESSAGE",
+    "source": "whatsapp_love",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0045",
+    "category": "A_Calls_Messages",
+    "utterance": "سجل رسالة صوتية لبابا",
+    "expected_intent": "SEND_MESSAGE",
+    "source": "voice_msg_baba",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0046",
+    "category": "A_Calls_Messages",
+    "utterance": "ابعت تسجيل صوتي لبنتي",
+    "expected_intent": "SEND_MESSAGE",
+    "source": "voice_msg_daughter",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0047",
+    "category": "A_Calls_Messages",
+    "utterance": "ابعت رسالة للدكتور أحمد على الواتساب",
+    "expected_intent": "SEND_MESSAGE",
+    "source": "whatsapp_dr_ahmed",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0048",
+    "category": "A_Calls_Messages",
+    "utterance": "اتصل بالدكتور وابعته رسالة",
+    "expected_intent": "SEND_MESSAGE",
+    "source": "call_and_msg_dr",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0049",
+    "category": "A_Calls_Messages",
+    "utterance": "ابعت للعيادة رسالة حجز",
+    "expected_intent": "SEND_MESSAGE",
+    "source": "msg_clinic_booking",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0050",
+    "category": "A_Calls_Messages",
+    "utterance": "ارسل رسالة للصيدلية عايز دوا",
+    "expected_intent": "SEND_MESSAGE",
+    "source": "msg_pharmacy_meds",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0051",
+    "category": "A_Calls_Messages",
+    "utterance": "ابعت رسالة للمستشفى استفسار",
+    "expected_intent": "SEND_MESSAGE",
+    "source": "msg_hospital_inquiry",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0052",
+    "category": "A_Calls_Messages",
+    "utterance": "ابعت رسالة لزميلي في الشغل",
+    "expected_intent": "SEND_MESSAGE",
+    "source": "msg_colleague",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0053",
+    "category": "A_Calls_Messages",
+    "utterance": "كلم جاري أبو محمد واتساب",
+    "expected_intent": "SEND_MESSAGE",
+    "source": "whatsapp_neighbor",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0054",
+    "category": "A_Calls_Messages",
+    "utterance": "ارسل رسالة لابن خالتي يallo",
+    "expected_intent": "SEND_MESSAGE",
+    "source": "whatsapp_cousin",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0055",
+    "category": "A_Calls_Messages",
+    "utterance": "ابعت رسالة لعمي في الرياض",
+    "expected_intent": "SEND_MESSAGE",
+    "source": "msg_uncle_riyadh",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0056",
+    "category": "A_Calls_Messages",
+    "utterance": "كلم صديقي العزيز على التليجرام",
+    "expected_intent": "SEND_MESSAGE",
+    "source": "telegram_friend",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0057",
+    "category": "A_Calls_Messages",
+    "utterance": "حط لي مكالمة لماما",
+    "expected_intent": "CALL_CONTACT",
+    "source": "call_var_mama",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0058",
+    "category": "A_Calls_Messages",
+    "utterance": "عايز أكلم بابا على التليفون",
+    "expected_intent": "CALL_CONTACT",
+    "source": "call_var_baba",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0059",
+    "category": "A_Calls_Messages",
+    "utterance": "هات لي دكتور العيون على الخط",
+    "expected_intent": "CALL_CONTACT",
+    "source": "call_var_eye_dr",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0060",
+    "category": "A_Calls_Messages",
+    "utterance": "اتصل بالصيدلية من فضلك",
+    "expected_intent": "CALL_CONTACT",
+    "source": "call_var_pharmacy",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0061",
+    "category": "A_Calls_Messages",
+    "utterance": "ابحث عن رقم العيادة واتصل بها",
+    "expected_intent": "CALL_CONTACT",
+    "source": "call_var_clinic",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0062",
+    "category": "A_Calls_Messages",
+    "utterance": "رن على المستشفى فورًا",
+    "expected_intent": "CALL_CONTACT",
+    "source": "call_var_hospital",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0063",
+    "category": "A_Calls_Messages",
+    "utterance": "عايز أتكلم مع الصيدلي",
+    "expected_intent": "CALL_CONTACT",
+    "source": "call_var_pharmacist",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0064",
+    "category": "A_Calls_Messages",
+    "utterance": "اتصل بالإسعاف بسرعة",
+    "expected_intent": "CALL_CONTACT",
+    "source": "call_var_ambulance",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0065",
+    "category": "A_Calls_Messages",
+    "utterance": "اتصل بالشرطة",
+    "expected_intent": "CALL_CONTACT",
+    "source": "call_var_police",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0066",
+    "category": "A_Calls_Messages",
+    "utterance": "هات لي طبيب الأسنان",
+    "expected_intent": "CALL_CONTACT",
+    "source": "call_var_dentist",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0067",
+    "category": "A_Calls_Messages",
+    "utterance": "اتصل بابني علي تليفون",
+    "expected_intent": "CALL_CONTACT",
+    "source": "call_var_son_ali",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0068",
+    "category": "A_Calls_Messages",
+    "utterance": "رن على زوجة أبي",
+    "expected_intent": "CALL_CONTACT",
+    "source": "call_var_stepmom",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0069",
+    "category": "A_Calls_Messages",
+    "utterance": "اتصل بأختي الكبيرة",
+    "expected_intent": "CALL_CONTACT",
+    "source": "call_var_big_sister",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0070",
+    "category": "A_Calls_Messages",
+    "utterance": "كلم زوج أختي",
+    "expected_intent": "CALL_CONTACT",
+    "source": "call_var_brother_in_law",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0071",
+    "category": "A_Calls_Messages",
+    "utterance": "اتصل بابنة أخي",
+    "expected_intent": "CALL_CONTACT",
+    "source": "call_var_niece",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0072",
+    "category": "A_Calls_Messages",
+    "utterance": "اكتب واتساب لماما أقول لها بخير",
+    "expected_intent": "SEND_MESSAGE",
+    "source": "whatsapp_var_mama",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0073",
+    "category": "A_Calls_Messages",
+    "utterance": "ابعت رسالة لبابا على الفون",
+    "expected_intent": "SEND_MESSAGE",
+    "source": "msg_var_baba",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0074",
+    "category": "A_Calls_Messages",
+    "utterance": "ارسل رسالة صوتية لبنتي فاطمة",
+    "expected_intent": "SEND_MESSAGE",
+    "source": "voice_var_fatima",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0075",
+    "category": "A_Calls_Messages",
+    "utterance": "اكتب رسالة للدكتور أحمد أرجاء الموعد",
+    "expected_intent": "SEND_MESSAGE",
+    "source": "msg_var_dr_reschedule",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0076",
+    "category": "A_Calls_Messages",
+    "utterance": "ابعت واتساب لزوجي عايز أكلمك",
+    "expected_intent": "SEND_MESSAGE",
+    "source": "whatsapp_var_husband",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0077",
+    "category": "A_Calls_Messages",
+    "utterance": "ارسل رسالة لصاحبتي على الماسنجر",
+    "expected_intent": "SEND_MESSAGE",
+    "source": "msg_var_messenger",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0078",
+    "category": "A_Calls_Messages",
+    "utterance": "ابعت تسجيل صوتي لزوجتي أقول لها وصلت",
+    "expected_intent": "SEND_MESSAGE",
+    "source": "voice_var_wife",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0079",
+    "category": "A_Calls_Messages",
+    "utterance": "اكتب رسالة لصديقتي سارة تقوليلها hug",
+    "expected_intent": "SEND_MESSAGE",
+    "source": "msg_var_sara",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0080",
+    "category": "A_Calls_Messages",
+    "utterance": "ابعت رسالة لابن علي على التليجرام",
+    "expected_intent": "SEND_MESSAGE",
+    "source": "telegram_var_ali",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0081",
+    "category": "A_Calls_Messages",
+    "utterance": "ارسل رسالة لعمي بطلب مساعدة",
+    "expected_intent": "SEND_MESSAGE",
+    "source": "msg_var_uncle_help",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0082",
+    "category": "A_Calls_Messages",
+    "utterance": "ابعت رسالة لأختي أقول لها سلام",
+    "expected_intent": "SEND_MESSAGE",
+    "source": "msg_var_sister_salam",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0083",
+    "category": "A_Calls_Messages",
+    "utterance": "ارسل واتساب لبابا عايز فلوس",
+    "expected_intent": "SEND_MESSAGE",
+    "source": "whatsapp_var_baba_money",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0084",
+    "category": "A_Calls_Messages",
+    "utterance": "اكتب رسالة لزوجي أقول له تأخرت",
+    "expected_intent": "SEND_MESSAGE",
+    "source": "msg_var_husband_late",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0085",
+    "category": "A_Calls_Messages",
+    "utterance": "ابعت رسالة للدكتور أستفسر عن الدواء",
+    "expected_intent": "SEND_MESSAGE",
+    "source": "msg_var_dr_meds",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0086",
+    "category": "A_Calls_Messages",
+    "utterance": "ارسل رسالة صوتية لبنتي أقول لها 공부",
+    "expected_intent": "SEND_MESSAGE",
+    "source": "voice_var_daughter_study",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0087",
+    "category": "A_Calls_Messages",
+    "utterance": "اتصل بصديقي الواحد",
+    "expected_intent": "CALL_CONTACT",
+    "source": "pad_call_unique_0",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0088",
+    "category": "A_Calls_Messages",
+    "utterance": "اتصل بصديقي الإثنين",
+    "expected_intent": "CALL_CONTACT",
+    "source": "pad_call_unique_1",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0089",
+    "category": "A_Calls_Messages",
+    "utterance": "اتصل بصديقي الثلاثة",
+    "expected_intent": "CALL_CONTACT",
+    "source": "pad_call_unique_2",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0090",
+    "category": "A_Calls_Messages",
+    "utterance": "اتصل بصديقي الأربعة",
+    "expected_intent": "CALL_CONTACT",
+    "source": "pad_call_unique_3",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0091",
+    "category": "A_Calls_Messages",
+    "utterance": "اتصل بصديقي الخمسة",
+    "expected_intent": "CALL_CONTACT",
+    "source": "pad_call_unique_4",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0092",
+    "category": "A_Calls_Messages",
+    "utterance": "اتصل بصديقي الستة",
+    "expected_intent": "CALL_CONTACT",
+    "source": "pad_call_unique_5",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0093",
+    "category": "A_Calls_Messages",
+    "utterance": "اتصل بصديقي السبعة",
+    "expected_intent": "CALL_CONTACT",
+    "source": "pad_call_unique_6",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0094",
+    "category": "A_Calls_Messages",
+    "utterance": "اتصل بصديقي الثامنة",
+    "expected_intent": "CALL_CONTACT",
+    "source": "pad_call_unique_7",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0095",
+    "category": "A_Calls_Messages",
+    "utterance": "اتصل بصديقي التاسعة",
+    "expected_intent": "CALL_CONTACT",
+    "source": "pad_call_unique_8",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0096",
+    "category": "A_Calls_Messages",
+    "utterance": "اتصل بصديقي العشرة",
+    "expected_intent": "CALL_CONTACT",
+    "source": "pad_call_unique_9",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0097",
+    "category": "A_Calls_Messages",
+    "utterance": "اتصل بصديقي الأحد عشر",
+    "expected_intent": "CALL_CONTACT",
+    "source": "pad_call_unique_10",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0098",
+    "category": "A_Calls_Messages",
+    "utterance": "اتصل بصديقي الاثنا عشر",
+    "expected_intent": "CALL_CONTACT",
+    "source": "pad_call_unique_11",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0099",
+    "category": "A_Calls_Messages",
+    "utterance": "اتصل بصديقي الثلاثة عشر",
+    "expected_intent": "CALL_CONTACT",
+    "source": "pad_call_unique_12",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0100",
+    "category": "A_Calls_Messages",
+    "utterance": "اتصل بصديقي الأربعة عشر",
+    "expected_intent": "CALL_CONTACT",
+    "source": "pad_call_unique_13",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0101",
+    "category": "B_Appointments",
+    "utterance": "عايز اعرف مواعيدي",
+    "expected_intent": "GET_APPOINTMENTS",
+    "source": "view_appts",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0102",
+    "category": "B_Appointments",
+    "utterance": "شكلي بمواعيد دكتور",
+    "expected_intent": "GET_APPOINTMENTS",
+    "source": "view_appts_dr",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0103",
+    "category": "B_Appointments",
+    "utterance": "اشوف قائمة مواعيدي",
+    "expected_intent": "GET_APPOINTMENTS",
+    "source": "list_appts",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0104",
+    "category": "B_Appointments",
+    "utterance": "مواعيد الدكتور أحمد إيه؟",
+    "expected_intent": "GET_APPOINTMENTS",
+    "source": "dr_ahmed_appts",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0105",
+    "category": "B_Appointments",
+    "utterance": "إزاي أعرف مواعيد العيادة؟",
+    "expected_intent": "GET_APPOINTMENTS",
+    "source": "clinic_appts",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0106",
+    "category": "B_Appointments",
+    "utterance": "ديلي مواعيدي الجاية",
+    "expected_intent": "GET_APPOINTMENTS",
+    "source": "upcoming_appts",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0107",
+    "category": "B_Appointments",
+    "utterance": "عندك مواعيد بكرة؟",
+    "expected_intent": "GET_APPOINTMENTS",
+    "source": "tomorrow_appts",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0108",
+    "category": "B_Appointments",
+    "utterance": "ميعاد دكتور الأسنان إمتى؟",
+    "expected_intent": "GET_APPOINTMENTS",
+    "source": "dentist_appt_time",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0109",
+    "category": "B_Appointments",
+    "utterance": "اشوف مواعيد المستشفى",
+    "expected_intent": "GET_APPOINTMENTS",
+    "source": "hospital_appts",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0110",
+    "category": "B_Appointments",
+    "utterance": "ديلي المواعيد المسجلة عندي",
+    "expected_intent": "GET_APPOINTMENTS",
+    "source": "my_registered_appts",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0111",
+    "category": "B_Appointments",
+    "utterance": "عايز أحجز موعد عند الدكتور",
+    "expected_intent": "CREATE_APPOINTMENT",
+    "source": "book_dr_appt",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0112",
+    "category": "B_Appointments",
+    "utterance": "احجزلي موعد عند دكتور العيون بكرة",
+    "expected_intent": "CREATE_APPOINTMENT",
+    "source": "book_eye_dr_tomorrow",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0113",
+    "category": "B_Appointments",
+    "utterance": "حجز موعد عند طبيب الأسنان الصبح",
+    "expected_intent": "CREATE_APPOINTMENT",
+    "source": "book_dentist_morning",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0114",
+    "category": "B_Appointments",
+    "utterance": "حط لي موعد عند العيادة مساء",
+    "expected_intent": "CREATE_APPOINTMENT",
+    "source": "book_clinic_evening",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0115",
+    "category": "B_Appointments",
+    "utterance": "احجز موعد عند المستشفى الأسبوع الجاي",
+    "expected_intent": "CREATE_APPOINTMENT",
+    "source": "book_hospital_next_week",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0116",
+    "category": "B_Appointments",
+    "utterance": "سجل لي موعد عند الدكتور محمد",
+    "expected_intent": "CREATE_APPOINTMENT",
+    "source": "book_dr_mohamed",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0117",
+    "category": "B_Appointments",
+    "utterance": "رتب لي كشف عند طبيب النساء",
+    "expected_intent": "CREATE_APPOINTMENT",
+    "source": "book_gyn_appt",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0118",
+    "category": "B_Appointments",
+    "utterance": "احجز ميعاد عند الدكتورة سارة",
+    "expected_intent": "CREATE_APPOINTMENT",
+    "source": "book_dr_sara",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0119",
+    "category": "B_Appointments",
+    "utterance": "سجل عندي موعد تأمين صحي",
+    "expected_intent": "CREATE_APPOINTMENT",
+    "source": "book_insurance_appt",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0120",
+    "category": "B_Appointments",
+    "utterance": "حط لي موعد عند الصيدلية بكرة الصبح",
+    "expected_intent": "CREATE_APPOINTMENT",
+    "source": "book_pharmacy_tomorrow",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0121",
+    "category": "B_Appointments",
+    "utterance": "ألغي موعدي عند الدكتور",
+    "expected_intent": "CANCEL_APPOINTMENT",
+    "source": "cancel_dr_appt",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0122",
+    "category": "B_Appointments",
+    "utterance": "امسح موعد دكتور الأسنان",
+    "expected_intent": "CANCEL_APPOINTMENT",
+    "source": "cancel_dentist_appt",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0123",
+    "category": "B_Appointments",
+    "utterance": "الغي حجز العيادة بكرة",
+    "expected_intent": "CANCEL_APPOINTMENT",
+    "source": "cancel_clinic_tomorrow",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0124",
+    "category": "B_Appointments",
+    "utterance": "احذف موعد المستشفى",
+    "expected_intent": "CANCEL_APPOINTMENT",
+    "source": "cancel_hospital_appt",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0125",
+    "category": "B_Appointments",
+    "utterance": "امسح الكشف المسجل عندي",
+    "expected_intent": "CANCEL_APPOINTMENT",
+    "source": "cancel_registered_exam",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0126",
+    "category": "B_Appointments",
+    "utterance": "ألغي ميعاد طبيب الأسنان الصبح",
+    "expected_intent": "CANCEL_APPOINTMENT",
+    "source": "cancel_dentist_morning",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0127",
+    "category": "B_Appointments",
+    "utterance": "احذف حجز العيادة المركزية",
+    "expected_intent": "CANCEL_APPOINTMENT",
+    "source": "cancel_central_clinic",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0128",
+    "category": "B_Appointments",
+    "utterance": "سحب موعد الدكتور أحمد",
+    "expected_intent": "CANCEL_APPOINTMENT",
+    "source": "cancel_dr_ahmed",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0129",
+    "category": "B_Appointments",
+    "utterance": "الغي كشف العيون المسجل",
+    "expected_intent": "CANCEL_APPOINTMENT",
+    "source": "cancel_eye_exam",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0130",
+    "category": "B_Appointments",
+    "utterance": "امسح موعد التأمين الصحي",
+    "expected_intent": "CANCEL_APPOINTMENT",
+    "source": "cancel_insurance_appt",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0131",
+    "category": "B_Appointments",
+    "utterance": "عايز أشوف ميعاد كتشفتي",
+    "expected_intent": "GET_APPOINTMENTS",
+    "source": "view_var_exam",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0132",
+    "category": "B_Appointments",
+    "utterance": "لستة مواعيدي عند الدكتور",
+    "expected_intent": "GET_APPOINTMENTS",
+    "source": "view_var_list",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0133",
+    "category": "B_Appointments",
+    "utterance": "إيه مواعيدي الجاية عند العيادة؟",
+    "expected_intent": "GET_APPOINTMENTS",
+    "source": "view_var_clinic",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0134",
+    "category": "B_Appointments",
+    "utterance": "عندك ميعاد عند الدكتور بكرة؟",
+    "expected_intent": "GET_APPOINTMENTS",
+    "source": "view_var_tomorrow",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0135",
+    "category": "B_Appointments",
+    "utterance": "ديلي مواعيد الشهر الجاي",
+    "expected_intent": "GET_APPOINTMENTS",
+    "source": "view_var_next_month",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0136",
+    "category": "B_Appointments",
+    "utterance": "اشوف مواعيدي عند الدكتورة",
+    "expected_intent": "GET_APPOINTMENTS",
+    "source": "view_var_dr_female",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0137",
+    "category": "B_Appointments",
+    "utterance": "مواعيد الكشف عندي إيه؟",
+    "expected_intent": "GET_APPOINTMENTS",
+    "source": "view_var_exam_time",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0138",
+    "category": "B_Appointments",
+    "utterance": "ديلي مواعيد الأسبوع الجاي",
+    "expected_intent": "GET_APPOINTMENTS",
+    "source": "view_var_next_week",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0139",
+    "category": "B_Appointments",
+    "utterance": "حجز لي ميعاد عند الدكتور غدًا",
+    "expected_intent": "CREATE_APPOINTMENT",
+    "source": "book_var_tomorrow",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0140",
+    "category": "B_Appointments",
+    "utterance": "سجل موعد عند دكتور الجلدية",
+    "expected_intent": "CREATE_APPOINTMENT",
+    "source": "book_var_dermatologist",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0141",
+    "category": "B_Appointments",
+    "utterance": "احجز كشف عند طبيب الأطفال",
+    "expected_intent": "CREATE_APPOINTMENT",
+    "source": "book_var_pediatrician",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0142",
+    "category": "B_Appointments",
+    "utterance": "حط لي موعد عند المستوصف",
+    "expected_intent": "CREATE_APPOINTMENT",
+    "source": "book_var_polyclinic",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0143",
+    "category": "B_Appointments",
+    "utterance": "رتب لي مقابلة مع الطبيب",
+    "expected_intent": "CREATE_APPOINTMENT",
+    "source": "book_var_meeting",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0144",
+    "category": "B_Appointments",
+    "utterance": "احجز موعد عند Dr. أحمد",
+    "expected_intent": "CREATE_APPOINTMENT",
+    "source": "book_var_dr_ahmed_eng",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0145",
+    "category": "B_Appointments",
+    "utterance": "سجل موعد لي عند العيادة الصبح",
+    "expected_intent": "CREATE_APPOINTMENT",
+    "source": "book_var_clinic_morning",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0146",
+    "category": "B_Appointments",
+    "utterance": "احجز كشف عند دكتور العيون بكرة",
+    "expected_intent": "CREATE_APPOINTMENT",
+    "source": "book_var_eye_tomorrow",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0147",
+    "category": "B_Appointments",
+    "utterance": "إلغي الحجز عند الدكتور",
+    "expected_intent": "CANCEL_APPOINTMENT",
+    "source": "cancel_var_dr",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0148",
+    "category": "B_Appointments",
+    "utterance": "احذف الموعد المسجل عندي",
+    "expected_intent": "CANCEL_APPOINTMENT",
+    "source": "cancel_var_registered",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0149",
+    "category": "B_Appointments",
+    "utterance": "امسح ميعاد العيادة الصبح",
+    "expected_intent": "CANCEL_APPOINTMENT",
+    "source": "cancel_var_clinic_morning",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0150",
+    "category": "B_Appointments",
+    "utterance": "سحب حجز دكتور الأسنان",
+    "expected_intent": "CANCEL_APPOINTMENT",
+    "source": "cancel_var_dentist",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0151",
+    "category": "B_Appointments",
+    "utterance": "ألغي موعد المستشفى الجاي",
+    "expected_intent": "CANCEL_APPOINTMENT",
+    "source": "cancel_var_hospital",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0152",
+    "category": "B_Appointments",
+    "utterance": "امسح موعد الدكتورة سارة",
+    "expected_intent": "CANCEL_APPOINTMENT",
+    "source": "cancel_var_dr_sara",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0153",
+    "category": "B_Appointments",
+    "utterance": "الغي حجز التأمين الصحي",
+    "expected_intent": "CANCEL_APPOINTMENT",
+    "source": "cancel_var_insurance",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0154",
+    "category": "B_Appointments",
+    "utterance": "عايز أشوف مواعيدي الواحد",
+    "expected_intent": "GET_APPOINTMENTS",
+    "source": "pad_appt_unique_0",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0155",
+    "category": "B_Appointments",
+    "utterance": "احجز موعد عند الدكتور الإثنين",
+    "expected_intent": "CREATE_APPOINTMENT",
+    "source": "pad_appt_unique_1",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0156",
+    "category": "B_Appointments",
+    "utterance": "ألغي موعد الدكتور الثلاثة",
+    "expected_intent": "CANCEL_APPOINTMENT",
+    "source": "pad_appt_unique_2",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0157",
+    "category": "B_Appointments",
+    "utterance": "عايز أشوف مواعيدي الأربعة",
+    "expected_intent": "GET_APPOINTMENTS",
+    "source": "pad_appt_unique_3",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0158",
+    "category": "B_Appointments",
+    "utterance": "احجز موعد عند الدكتور الخمسة",
+    "expected_intent": "CREATE_APPOINTMENT",
+    "source": "pad_appt_unique_4",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0159",
+    "category": "B_Appointments",
+    "utterance": "ألغي موعد الدكتور الستة",
+    "expected_intent": "CANCEL_APPOINTMENT",
+    "source": "pad_appt_unique_5",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0160",
+    "category": "B_Appointments",
+    "utterance": "عايز أشوف مواعيدي السبعة",
+    "expected_intent": "GET_APPOINTMENTS",
+    "source": "pad_appt_unique_6",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0161",
+    "category": "B_Appointments",
+    "utterance": "احجز موعد عند الدكتور الثامنة",
+    "expected_intent": "CREATE_APPOINTMENT",
+    "source": "pad_appt_unique_7",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0162",
+    "category": "B_Appointments",
+    "utterance": "ألغي موعد الدكتور التاسعة",
+    "expected_intent": "CANCEL_APPOINTMENT",
+    "source": "pad_appt_unique_8",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0163",
+    "category": "B_Appointments",
+    "utterance": "عايز أشوف مواعيدي العشرة",
+    "expected_intent": "GET_APPOINTMENTS",
+    "source": "pad_appt_unique_9",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0164",
+    "category": "B_Appointments",
+    "utterance": "احجز موعد عند الدكتور الأحد عشر",
+    "expected_intent": "CREATE_APPOINTMENT",
+    "source": "pad_appt_unique_10",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0165",
+    "category": "B_Appointments",
+    "utterance": "ألغي موعد الدكتور الاثنا عشر",
+    "expected_intent": "CANCEL_APPOINTMENT",
+    "source": "pad_appt_unique_11",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0166",
+    "category": "B_Appointments",
+    "utterance": "عايز أشوف مواعيدي الثلاثة عشر",
+    "expected_intent": "GET_APPOINTMENTS",
+    "source": "pad_appt_unique_12",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0167",
+    "category": "B_Appointments",
+    "utterance": "احجز موعد عند الدكتور الأربعة عشر",
+    "expected_intent": "CREATE_APPOINTMENT",
+    "source": "pad_appt_unique_13",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0168",
+    "category": "B_Appointments",
+    "utterance": "ألغي موعد الدكتور الخمسة عشر",
+    "expected_intent": "CANCEL_APPOINTMENT",
+    "source": "pad_appt_unique_14",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0169",
+    "category": "B_Appointments",
+    "utterance": "عايز أشوف مواعيدي الستة عشر",
+    "expected_intent": "GET_APPOINTMENTS",
+    "source": "pad_appt_unique_15",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0170",
+    "category": "B_Appointments",
+    "utterance": "احجز موعد عند الدكتور السبعة عشر",
+    "expected_intent": "CREATE_APPOINTMENT",
+    "source": "pad_appt_unique_16",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0171",
+    "category": "B_Appointments",
+    "utterance": "ألغي موعد الدكتور الثامنة عشر",
+    "expected_intent": "CANCEL_APPOINTMENT",
+    "source": "pad_appt_unique_17",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0172",
+    "category": "B_Appointments",
+    "utterance": "عايز أشوف مواعيدي التاسعة عشر",
+    "expected_intent": "GET_APPOINTMENTS",
+    "source": "pad_appt_unique_18",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0173",
+    "category": "B_Appointments",
+    "utterance": "احجز موعد عند الدكتور العشرون",
+    "expected_intent": "CREATE_APPOINTMENT",
+    "source": "pad_appt_unique_19",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0174",
+    "category": "B_Appointments",
+    "utterance": "ألغي موعد الدكتور الواحد",
+    "expected_intent": "CANCEL_APPOINTMENT",
+    "source": "pad_appt_unique_20",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0175",
+    "category": "B_Appointments",
+    "utterance": "عايز أشوف مواعيدي الإثنين",
+    "expected_intent": "GET_APPOINTMENTS",
+    "source": "pad_appt_unique_21",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0176",
+    "category": "B_Appointments",
+    "utterance": "احجز موعد عند الدكتور الثلاثة",
+    "expected_intent": "CREATE_APPOINTMENT",
+    "source": "pad_appt_unique_22",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0177",
+    "category": "B_Appointments",
+    "utterance": "ألغي موعد الدكتور الأربعة",
+    "expected_intent": "CANCEL_APPOINTMENT",
+    "source": "pad_appt_unique_23",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0178",
+    "category": "B_Appointments",
+    "utterance": "عايز أشوف مواعيدي الخمسة",
+    "expected_intent": "GET_APPOINTMENTS",
+    "source": "pad_appt_unique_24",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0179",
+    "category": "B_Appointments",
+    "utterance": "احجز موعد عند الدكتور الستة",
+    "expected_intent": "CREATE_APPOINTMENT",
+    "source": "pad_appt_unique_25",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0180",
+    "category": "B_Appointments",
+    "utterance": "ألغي موعد الدكتور السبعة",
+    "expected_intent": "CANCEL_APPOINTMENT",
+    "source": "pad_appt_unique_26",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0181",
+    "category": "B_Appointments",
+    "utterance": "عايز أشوف مواعيدي الثامنة",
+    "expected_intent": "GET_APPOINTMENTS",
+    "source": "pad_appt_unique_27",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0182",
+    "category": "B_Appointments",
+    "utterance": "احجز موعد عند الدكتور التاسعة",
+    "expected_intent": "CREATE_APPOINTMENT",
+    "source": "pad_appt_unique_28",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0183",
+    "category": "B_Appointments",
+    "utterance": "ألغي موعد الدكتور العشرة",
+    "expected_intent": "CANCEL_APPOINTMENT",
+    "source": "pad_appt_unique_29",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0184",
+    "category": "B_Appointments",
+    "utterance": "عايز أشوف مواعيدي الأحد عشر",
+    "expected_intent": "GET_APPOINTMENTS",
+    "source": "pad_appt_unique_30",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0185",
+    "category": "B_Appointments",
+    "utterance": "احجز موعد عند الدكتور الاثنا عشر",
+    "expected_intent": "CREATE_APPOINTMENT",
+    "source": "pad_appt_unique_31",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0186",
+    "category": "B_Appointments",
+    "utterance": "ألغي موعد الدكتور الثلاثة عشر",
+    "expected_intent": "CANCEL_APPOINTMENT",
+    "source": "pad_appt_unique_32",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0187",
+    "category": "B_Appointments",
+    "utterance": "عايز أشوف مواعيدي الأربعة عشر",
+    "expected_intent": "GET_APPOINTMENTS",
+    "source": "pad_appt_unique_33",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0188",
+    "category": "B_Appointments",
+    "utterance": "احجز موعد عند الدكتور الخمسة عشر",
+    "expected_intent": "CREATE_APPOINTMENT",
+    "source": "pad_appt_unique_34",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0189",
+    "category": "B_Appointments",
+    "utterance": "ألغي موعد الدكتور الستة عشر",
+    "expected_intent": "CANCEL_APPOINTMENT",
+    "source": "pad_appt_unique_35",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0190",
+    "category": "B_Appointments",
+    "utterance": "عايز أشوف مواعيدي السبعة عشر",
+    "expected_intent": "GET_APPOINTMENTS",
+    "source": "pad_appt_unique_36",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0191",
+    "category": "B_Appointments",
+    "utterance": "احجز موعد عند الدكتور الثامنة عشر",
+    "expected_intent": "CREATE_APPOINTMENT",
+    "source": "pad_appt_unique_37",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0192",
+    "category": "B_Appointments",
+    "utterance": "ألغي موعد الدكتور التاسعة عشر",
+    "expected_intent": "CANCEL_APPOINTMENT",
+    "source": "pad_appt_unique_38",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0193",
+    "category": "B_Appointments",
+    "utterance": "عايز أشوف مواعيدي العشرون",
+    "expected_intent": "GET_APPOINTMENTS",
+    "source": "pad_appt_unique_39",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0194",
+    "category": "B_Appointments",
+    "utterance": "احجز موعد عند الدكتور الواحد",
+    "expected_intent": "CREATE_APPOINTMENT",
+    "source": "pad_appt_unique_40",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0195",
+    "category": "B_Appointments",
+    "utterance": "ألغي موعد الدكتور الإثنين",
+    "expected_intent": "CANCEL_APPOINTMENT",
+    "source": "pad_appt_unique_41",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0196",
+    "category": "B_Appointments",
+    "utterance": "عايز أشوف مواعيدي الثلاثة",
+    "expected_intent": "GET_APPOINTMENTS",
+    "source": "pad_appt_unique_42",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0197",
+    "category": "B_Appointments",
+    "utterance": "احجز موعد عند الدكتور الأربعة",
+    "expected_intent": "CREATE_APPOINTMENT",
+    "source": "pad_appt_unique_43",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0198",
+    "category": "B_Appointments",
+    "utterance": "ألغي موعد الدكتور الخمسة",
+    "expected_intent": "CANCEL_APPOINTMENT",
+    "source": "pad_appt_unique_44",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0199",
+    "category": "B_Appointments",
+    "utterance": "عايز أشوف مواعيدي الستة",
+    "expected_intent": "GET_APPOINTMENTS",
+    "source": "pad_appt_unique_45",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0200",
+    "category": "B_Appointments",
+    "utterance": "احجز موعد عند الدكتور السبعة",
+    "expected_intent": "CREATE_APPOINTMENT",
+    "source": "pad_appt_unique_46",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0201",
+    "category": "C_Medication",
+    "utterance": "فكرني بالدوا الساعة ٨",
+    "expected_intent": "CREATE_MEDICATION_REMINDER",
+    "source": "med_reminder_8",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0202",
+    "category": "C_Medication",
+    "utterance": "نبهني اخد دوا الضغط",
+    "expected_intent": "CREATE_MEDICATION_REMINDER",
+    "source": "med_reminder_bp",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0203",
+    "category": "C_Medication",
+    "utterance": "اضبط منبه للدوا بكرة الصبح",
+    "expected_intent": "CREATE_MEDICATION_REMINDER",
+    "source": "med_alarm_tomorrow",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0204",
+    "category": "C_Medication",
+    "utterance": "حط منبه ميعاد الدواء كل ست ساعات",
+    "expected_intent": "CREATE_MEDICATION_REMINDER",
+    "source": "med_alarm_q6h",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0205",
+    "category": "C_Medication",
+    "utterance": "ذكرني أخذ دواء السكر بعد الأكل",
+    "expected_intent": "CREATE_MEDICATION_REMINDER",
+    "source": "med_reminder_diabetes",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0206",
+    "category": "C_Medication",
+    "utterance": "نبهني بأخذ دواء القلب الساعة سبعة",
+    "expected_intent": "CREATE_MEDICATION_REMINDER",
+    "source": "med_reminder_heart_7",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0207",
+    "category": "C_Medication",
+    "utterance": "اضبط تذكير بأخذ الدواء كل صباح",
+    "expected_intent": "CREATE_MEDICATION_REMINDER",
+    "source": "med_reminder_morning",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0208",
+    "category": "C_Medication",
+    "utterance": "فكرني بالدواء قبل النوم",
+    "expected_intent": "CREATE_MEDICATION_REMINDER",
+    "source": "med_reminder_night",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0209",
+    "category": "C_Medication",
+    "utterance": "نبهني أخذ مضاد حيوي كل ٨ ساعات",
+    "expected_intent": "CREATE_MEDICATION_REMINDER",
+    "source": "med_reminder_antibiotic",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0210",
+    "category": "C_Medication",
+    "utterance": "اضبط منبه لدواء الضغط والشاي",
+    "expected_intent": "CREATE_MEDICATION_REMINDER",
+    "source": "med_reminder_bp_tea",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0211",
+    "category": "C_Medication",
+    "utterance": "إمتى ميعاد جرعتي؟",
+    "expected_intent": "GET_MEDICATION_SCHEDULE",
+    "source": "med_schedule_dose",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0212",
+    "category": "C_Medication",
+    "utterance": "ديلي جدول الدوا",
+    "expected_intent": "GET_MEDICATION_SCHEDULE",
+    "source": "med_schedule_list",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0213",
+    "category": "C_Medication",
+    "utterance": "متى آخد دواء الضغط؟",
+    "expected_intent": "GET_MEDICATION_SCHEDULE",
+    "source": "med_schedule_bp",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0214",
+    "category": "C_Medication",
+    "utterance": "ديلي مواعيد أدوية السكر",
+    "expected_intent": "GET_MEDICATION_SCHEDULE",
+    "source": "med_schedule_diabetes",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0215",
+    "category": "C_Medication",
+    "utterance": "إيه الدوا اللي آخده بكرة؟",
+    "expected_intent": "GET_MEDICATION_SCHEDULE",
+    "source": "med_schedule_tomorrow",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0216",
+    "category": "C_Medication",
+    "utterance": "مواعيد أدويتي اليومية إيه؟",
+    "expected_intent": "GET_MEDICATION_SCHEDULE",
+    "source": "med_schedule_daily",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0217",
+    "category": "C_Medication",
+    "utterance": "ديلي جرعات الدواء المسجلة",
+    "expected_intent": "GET_MEDICATION_SCHEDULE",
+    "source": "med_schedule_doses",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0218",
+    "category": "C_Medication",
+    "utterance": "إمتى أخذ الدواء القادم؟",
+    "expected_intent": "GET_MEDICATION_SCHEDULE",
+    "source": "med_schedule_next_dose",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0219",
+    "category": "C_Medication",
+    "utterance": "ديلي خطة العلاج",
+    "expected_intent": "GET_MEDICATION_SCHEDULE",
+    "source": "med_schedule_plan",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0220",
+    "category": "C_Medication",
+    "utterance": "متى ميعاد الدواء التالي؟",
+    "expected_intent": "GET_MEDICATION_SCHEDULE",
+    "source": "med_schedule_next_time",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0221",
+    "category": "C_Medication",
+    "utterance": "عايز أضيف دواء جديد",
+    "expected_intent": "MANAGE_MEDICATION",
+    "source": "med_add_new",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0222",
+    "category": "C_Medication",
+    "utterance": "عدّل ميعاد الدواء للساعة خمسة",
+    "expected_intent": "MANAGE_MEDICATION",
+    "source": "med_edit_time_5",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0223",
+    "category": "C_Medication",
+    "utterance": "غير نوع الدواء للضغط",
+    "expected_intent": "MANAGE_MEDICATION",
+    "source": "med_change_type_bp",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0224",
+    "category": "C_Medication",
+    "utterance": "سجل دواء السكر الجديد",
+    "expected_intent": "MANAGE_MEDICATION",
+    "source": "med_register_diabetes",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0225",
+    "category": "C_Medication",
+    "utterance": "عدل تذكرتي للدواء",
+    "expected_intent": "MANAGE_MEDICATION",
+    "source": "med_edit_reminder",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0226",
+    "category": "C_Medication",
+    "utterance": "أضف دواء الضغط للقائمة",
+    "expected_intent": "MANAGE_MEDICATION",
+    "source": "med_add_bp_list",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0227",
+    "category": "C_Medication",
+    "utterance": "عدل جرعة الدواء لنص قرص",
+    "expected_intent": "MANAGE_MEDICATION",
+    "source": "med_edit_dose_half",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0228",
+    "category": "C_Medication",
+    "utterance": "سجل دواء جديد للقلب",
+    "expected_intent": "MANAGE_MEDICATION",
+    "source": "med_register_heart",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0229",
+    "category": "C_Medication",
+    "utterance": "عايز أضيف دواء للضغط",
+    "expected_intent": "MANAGE_MEDICATION",
+    "source": "med_var_add_bp",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0230",
+    "category": "C_Medication",
+    "utterance": "عدّل وقت الدواء للصبح",
+    "expected_intent": "MANAGE_MEDICATION",
+    "source": "med_var_time_morning",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0231",
+    "category": "C_Medication",
+    "utterance": "نبهني بأخذ الدواء كل صباح ومساء",
+    "expected_intent": "CREATE_MEDICATION_REMINDER",
+    "source": "med_var_morning_evening",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0232",
+    "category": "C_Medication",
+    "utterance": "اضبط منبه لأخذ دواء الضغط بعد الظهر",
+    "expected_intent": "CREATE_MEDICATION_REMINDER",
+    "source": "med_var_bp_afternoon",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0233",
+    "category": "C_Medication",
+    "utterance": "فكرني بأخذ الدواء كل ١٢ ساعة",
+    "expected_intent": "CREATE_MEDICATION_REMINDER",
+    "source": "med_var_q12h",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0234",
+    "category": "C_Medication",
+    "utterance": "نبهني بجرعة الدواء القادمة",
+    "expected_intent": "CREATE_MEDICATION_REMINDER",
+    "source": "med_var_next_dose",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0235",
+    "category": "C_Medication",
+    "utterance": "اضبط تذكير بأخذ مكمل غذائي",
+    "expected_intent": "CREATE_MEDICATION_REMINDER",
+    "source": "med_var_supplement",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0236",
+    "category": "C_Medication",
+    "utterance": "نبهني بأخذ الدواء قبل الأكل",
+    "expected_intent": "CREATE_MEDICATION_REMINDER",
+    "source": "med_var_before_meal",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0237",
+    "category": "C_Medication",
+    "utterance": "اضبط منبه لدواء السكر الصبح",
+    "expected_intent": "CREATE_MEDICATION_REMINDER",
+    "source": "med_var_diabetes_morning",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0238",
+    "category": "C_Medication",
+    "utterance": "فكرني بأخذ دواء الضغط كل مساء",
+    "expected_intent": "CREATE_MEDICATION_REMINDER",
+    "source": "med_var_bp_evening",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0239",
+    "category": "C_Medication",
+    "utterance": "نبهني بأخذ المضاد الحيوي",
+    "expected_intent": "CREATE_MEDICATION_REMINDER",
+    "source": "med_var_antibiotic",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0240",
+    "category": "C_Medication",
+    "utterance": "اضبط تذكير بأخذ الدواء مع الطعام",
+    "expected_intent": "CREATE_MEDICATION_REMINDER",
+    "source": "med_var_with_food",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0241",
+    "category": "C_Medication",
+    "utterance": "ديلي جرعات اليوم",
+    "expected_intent": "GET_MEDICATION_SCHEDULE",
+    "source": "med_var_today_doses",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0242",
+    "category": "C_Medication",
+    "utterance": "إيه الأدوية اللي معايا؟",
+    "expected_intent": "GET_MEDICATION_SCHEDULE",
+    "source": "med_var_my_meds",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0243",
+    "category": "C_Medication",
+    "utterance": "مواعيد أدويتي إيه؟",
+    "expected_intent": "GET_MEDICATION_SCHEDULE",
+    "source": "med_var_my_meds_schedule",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0244",
+    "category": "C_Medication",
+    "utterance": "ديلي جدول العلاج",
+    "expected_intent": "GET_MEDICATION_SCHEDULE",
+    "source": "med_var_treatment_table",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0245",
+    "category": "C_Medication",
+    "utterance": "إمتى أخد الدواء الجديد؟",
+    "expected_intent": "GET_MEDICATION_SCHEDULE",
+    "source": "med_var_new_med_time",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0246",
+    "category": "C_Medication",
+    "utterance": "سجل دواء جديد في القائمة",
+    "expected_intent": "MANAGE_MEDICATION",
+    "source": "med_var_register_new",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0247",
+    "category": "C_Medication",
+    "utterance": "غير نوع الدواء للسكر",
+    "expected_intent": "MANAGE_MEDICATION",
+    "source": "med_var_change_diabetes",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0248",
+    "category": "C_Medication",
+    "utterance": "عدل ميعاد الجرعة المسائية",
+    "expected_intent": "MANAGE_MEDICATION",
+    "source": "med_var_edit_evening",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0249",
+    "category": "C_Medication",
+    "utterance": "أوقف تذكير الدواء",
+    "expected_intent": "MANAGE_MEDICATION",
+    "source": "med_var_stop_reminder",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0250",
+    "category": "C_Medication",
+    "utterance": "حدث بيانات الدواء",
+    "expected_intent": "MANAGE_MEDICATION",
+    "source": "med_var_update_data",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0251",
+    "category": "C_Medication",
+    "utterance": "فكرني بالدواء الواحد",
+    "expected_intent": "CREATE_MEDICATION_REMINDER",
+    "source": "pad_med_unique_0",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0252",
+    "category": "C_Medication",
+    "utterance": "ديلي جدول أدويتي الإثنين",
+    "expected_intent": "GET_MEDICATION_SCHEDULE",
+    "source": "pad_med_unique_1",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0253",
+    "category": "C_Medication",
+    "utterance": "عايز أضيف دواء الثلاثة",
+    "expected_intent": "MANAGE_MEDICATION",
+    "source": "pad_med_unique_2",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0254",
+    "category": "C_Medication",
+    "utterance": "فكرني بالدواء الأربعة",
+    "expected_intent": "CREATE_MEDICATION_REMINDER",
+    "source": "pad_med_unique_3",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0255",
+    "category": "C_Medication",
+    "utterance": "ديلي جدول أدويتي الخمسة",
+    "expected_intent": "GET_MEDICATION_SCHEDULE",
+    "source": "pad_med_unique_4",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0256",
+    "category": "C_Medication",
+    "utterance": "عايز أضيف دواء الستة",
+    "expected_intent": "MANAGE_MEDICATION",
+    "source": "pad_med_unique_5",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0257",
+    "category": "C_Medication",
+    "utterance": "فكرني بالدواء السبعة",
+    "expected_intent": "CREATE_MEDICATION_REMINDER",
+    "source": "pad_med_unique_6",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0258",
+    "category": "C_Medication",
+    "utterance": "ديلي جدول أدويتي الثامنة",
+    "expected_intent": "GET_MEDICATION_SCHEDULE",
+    "source": "pad_med_unique_7",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0259",
+    "category": "C_Medication",
+    "utterance": "عايز أضيف دواء التاسعة",
+    "expected_intent": "MANAGE_MEDICATION",
+    "source": "pad_med_unique_8",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0260",
+    "category": "C_Medication",
+    "utterance": "فكرني بالدواء العشرة",
+    "expected_intent": "CREATE_MEDICATION_REMINDER",
+    "source": "pad_med_unique_9",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0261",
+    "category": "C_Medication",
+    "utterance": "ديلي جدول أدويتي الأحد عشر",
+    "expected_intent": "GET_MEDICATION_SCHEDULE",
+    "source": "pad_med_unique_10",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0262",
+    "category": "C_Medication",
+    "utterance": "عايز أضيف دواء الاثنا عشر",
+    "expected_intent": "MANAGE_MEDICATION",
+    "source": "pad_med_unique_11",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0263",
+    "category": "C_Medication",
+    "utterance": "فكرني بالدواء الثلاثة عشر",
+    "expected_intent": "CREATE_MEDICATION_REMINDER",
+    "source": "pad_med_unique_12",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0264",
+    "category": "C_Medication",
+    "utterance": "ديلي جدول أدويتي الأربعة عشر",
+    "expected_intent": "GET_MEDICATION_SCHEDULE",
+    "source": "pad_med_unique_13",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0265",
+    "category": "C_Medication",
+    "utterance": "عايز أضيف دواء الخمسة عشر",
+    "expected_intent": "MANAGE_MEDICATION",
+    "source": "pad_med_unique_14",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0266",
+    "category": "C_Medication",
+    "utterance": "فكرني بالدواء الستة عشر",
+    "expected_intent": "CREATE_MEDICATION_REMINDER",
+    "source": "pad_med_unique_15",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0267",
+    "category": "C_Medication",
+    "utterance": "ديلي جدول أدويتي السبعة عشر",
+    "expected_intent": "GET_MEDICATION_SCHEDULE",
+    "source": "pad_med_unique_16",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0268",
+    "category": "C_Medication",
+    "utterance": "عايز أضيف دواء الثامنة عشر",
+    "expected_intent": "MANAGE_MEDICATION",
+    "source": "pad_med_unique_17",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0269",
+    "category": "C_Medication",
+    "utterance": "فكرني بالدواء التاسعة عشر",
+    "expected_intent": "CREATE_MEDICATION_REMINDER",
+    "source": "pad_med_unique_18",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0270",
+    "category": "C_Medication",
+    "utterance": "ديلي جدول أدويتي العشرون",
+    "expected_intent": "GET_MEDICATION_SCHEDULE",
+    "source": "pad_med_unique_19",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0271",
+    "category": "C_Medication",
+    "utterance": "عايز أضيف دواء الواحد",
+    "expected_intent": "MANAGE_MEDICATION",
+    "source": "pad_med_unique_20",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0272",
+    "category": "C_Medication",
+    "utterance": "فكرني بالدواء الإثنين",
+    "expected_intent": "CREATE_MEDICATION_REMINDER",
+    "source": "pad_med_unique_21",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0273",
+    "category": "C_Medication",
+    "utterance": "ديلي جدول أدويتي الثلاثة",
+    "expected_intent": "GET_MEDICATION_SCHEDULE",
+    "source": "pad_med_unique_22",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0274",
+    "category": "C_Medication",
+    "utterance": "عايز أضيف دواء الأربعة",
+    "expected_intent": "MANAGE_MEDICATION",
+    "source": "pad_med_unique_23",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0275",
+    "category": "C_Medication",
+    "utterance": "فكرني بالدواء الخمسة",
+    "expected_intent": "CREATE_MEDICATION_REMINDER",
+    "source": "pad_med_unique_24",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0276",
+    "category": "C_Medication",
+    "utterance": "ديلي جدول أدويتي الستة",
+    "expected_intent": "GET_MEDICATION_SCHEDULE",
+    "source": "pad_med_unique_25",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0277",
+    "category": "C_Medication",
+    "utterance": "عايز أضيف دواء السبعة",
+    "expected_intent": "MANAGE_MEDICATION",
+    "source": "pad_med_unique_26",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0278",
+    "category": "C_Medication",
+    "utterance": "فكرني بالدواء الثامنة",
+    "expected_intent": "CREATE_MEDICATION_REMINDER",
+    "source": "pad_med_unique_27",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0279",
+    "category": "C_Medication",
+    "utterance": "ديلي جدول أدويتي التاسعة",
+    "expected_intent": "GET_MEDICATION_SCHEDULE",
+    "source": "pad_med_unique_28",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0280",
+    "category": "C_Medication",
+    "utterance": "عايز أضيف دواء العشرة",
+    "expected_intent": "MANAGE_MEDICATION",
+    "source": "pad_med_unique_29",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0281",
+    "category": "C_Medication",
+    "utterance": "فكرني بالدواء الأحد عشر",
+    "expected_intent": "CREATE_MEDICATION_REMINDER",
+    "source": "pad_med_unique_30",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0282",
+    "category": "C_Medication",
+    "utterance": "ديلي جدول أدويتي الاثنا عشر",
+    "expected_intent": "GET_MEDICATION_SCHEDULE",
+    "source": "pad_med_unique_31",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0283",
+    "category": "C_Medication",
+    "utterance": "عايز أضيف دواء الثلاثة عشر",
+    "expected_intent": "MANAGE_MEDICATION",
+    "source": "pad_med_unique_32",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0284",
+    "category": "C_Medication",
+    "utterance": "فكرني بالدواء الأربعة عشر",
+    "expected_intent": "CREATE_MEDICATION_REMINDER",
+    "source": "pad_med_unique_33",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0285",
+    "category": "C_Medication",
+    "utterance": "ديلي جدول أدويتي الخمسة عشر",
+    "expected_intent": "GET_MEDICATION_SCHEDULE",
+    "source": "pad_med_unique_34",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0286",
+    "category": "C_Medication",
+    "utterance": "عايز أضيف دواء الستة عشر",
+    "expected_intent": "MANAGE_MEDICATION",
+    "source": "pad_med_unique_35",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0287",
+    "category": "C_Medication",
+    "utterance": "فكرني بالدواء السبعة عشر",
+    "expected_intent": "CREATE_MEDICATION_REMINDER",
+    "source": "pad_med_unique_36",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0288",
+    "category": "C_Medication",
+    "utterance": "ديلي جدول أدويتي الثامنة عشر",
+    "expected_intent": "GET_MEDICATION_SCHEDULE",
+    "source": "pad_med_unique_37",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0289",
+    "category": "C_Medication",
+    "utterance": "عايز أضيف دواء التاسعة عشر",
+    "expected_intent": "MANAGE_MEDICATION",
+    "source": "pad_med_unique_38",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0290",
+    "category": "C_Medication",
+    "utterance": "فكرني بالدواء العشرون",
+    "expected_intent": "CREATE_MEDICATION_REMINDER",
+    "source": "pad_med_unique_39",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0291",
+    "category": "C_Medication",
+    "utterance": "ديلي جدول أدويتي الواحد",
+    "expected_intent": "GET_MEDICATION_SCHEDULE",
+    "source": "pad_med_unique_40",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0292",
+    "category": "C_Medication",
+    "utterance": "عايز أضيف دواء الإثنين",
+    "expected_intent": "MANAGE_MEDICATION",
+    "source": "pad_med_unique_41",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0293",
+    "category": "C_Medication",
+    "utterance": "فكرني بالدواء الثلاثة",
+    "expected_intent": "CREATE_MEDICATION_REMINDER",
+    "source": "pad_med_unique_42",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0294",
+    "category": "C_Medication",
+    "utterance": "ديلي جدول أدويتي الأربعة",
+    "expected_intent": "GET_MEDICATION_SCHEDULE",
+    "source": "pad_med_unique_43",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0295",
+    "category": "C_Medication",
+    "utterance": "عايز أضيف دواء الخمسة",
+    "expected_intent": "MANAGE_MEDICATION",
+    "source": "pad_med_unique_44",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0296",
+    "category": "C_Medication",
+    "utterance": "فكرني بالدواء الستة",
+    "expected_intent": "CREATE_MEDICATION_REMINDER",
+    "source": "pad_med_unique_45",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0297",
+    "category": "C_Medication",
+    "utterance": "ديلي جدول أدويتي السبعة",
+    "expected_intent": "GET_MEDICATION_SCHEDULE",
+    "source": "pad_med_unique_46",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0298",
+    "category": "C_Medication",
+    "utterance": "عايز أضيف دواء الثامنة",
+    "expected_intent": "MANAGE_MEDICATION",
+    "source": "pad_med_unique_47",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0299",
+    "category": "C_Medication",
+    "utterance": "فكرني بالدواء التاسعة",
+    "expected_intent": "CREATE_MEDICATION_REMINDER",
+    "source": "pad_med_unique_48",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0300",
+    "category": "C_Medication",
+    "utterance": "ديلي جدول أدويتي العشرة",
+    "expected_intent": "GET_MEDICATION_SCHEDULE",
+    "source": "pad_med_unique_49",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0301",
+    "category": "D_Emergency_SOS",
+    "utterance": "الحقني",
+    "expected_intent": "SOS",
+    "source": "help_me",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0302",
+    "category": "D_Emergency_SOS",
+    "utterance": "انقذوني",
+    "expected_intent": "SOS",
+    "source": "save_us",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0303",
+    "category": "D_Emergency_SOS",
+    "utterance": "استغاثة",
+    "expected_intent": "SOS",
+    "source": "distress_call",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0304",
+    "category": "D_Emergency_SOS",
+    "utterance": "إسعاف",
+    "expected_intent": "SOS",
+    "source": "ambulance",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0305",
+    "category": "D_Emergency_SOS",
+    "utterance": "الشرطة",
+    "expected_intent": "SOS",
+    "source": "police",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0306",
+    "category": "D_Emergency_SOS",
+    "utterance": "مطافي",
+    "expected_intent": "SOS",
+    "source": "fire_dept",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0307",
+    "category": "D_Emergency_SOS",
+    "utterance": "ضيق في التنفس",
+    "expected_intent": "SOS",
+    "source": "breathing_difficulty",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0308",
+    "category": "D_Emergency_SOS",
+    "utterance": "مش قادر أتنفس",
+    "expected_intent": "SOS",
+    "source": "cant_breathe",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0309",
+    "category": "D_Emergency_SOS",
+    "utterance": "فقدت الوعي",
+    "expected_intent": "SOS",
+    "source": "lost_consciousness",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0310",
+    "category": "D_Emergency_SOS",
+    "utterance": "نزيف",
+    "expected_intent": "SOS",
+    "source": "bleeding",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0311",
+    "category": "D_Emergency_SOS",
+    "utterance": "حريق",
+    "expected_intent": "SOS",
+    "source": "fire",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0312",
+    "category": "D_Emergency_SOS",
+    "utterance": "اتحرقت",
+    "expected_intent": "SOS",
+    "source": "burned",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0313",
+    "category": "D_Emergency_SOS",
+    "utterance": "تسمم",
+    "expected_intent": "SOS",
+    "source": "poisoning",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0314",
+    "category": "D_Emergency_SOS",
+    "utterance": "مكسور",
+    "expected_intent": "SOS",
+    "source": "fracture",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0315",
+    "category": "D_Emergency_SOS",
+    "utterance": "في لص في البيت",
+    "expected_intent": "SOS",
+    "source": "intruder_home",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0316",
+    "category": "D_Emergency_SOS",
+    "utterance": "أنا في خطر",
+    "expected_intent": "SOS",
+    "source": "im_in_danger",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0317",
+    "category": "D_Emergency_SOS",
+    "utterance": "قلبي وجعني",
+    "expected_intent": "SOS",
+    "source": "chest_pain",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0318",
+    "category": "D_Emergency_SOS",
+    "utterance": "وجع في صدري",
+    "expected_intent": "SOS",
+    "source": "chest_pain_2",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0319",
+    "category": "D_Emergency_SOS",
+    "utterance": "صدري بيوجعني",
+    "expected_intent": "SOS",
+    "source": "chest_pain_3",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0320",
+    "category": "D_Emergency_SOS",
+    "utterance": "دوخة",
+    "expected_intent": "SOS",
+    "source": "dizziness",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0321",
+    "category": "D_Emergency_SOS",
+    "utterance": "سخن",
+    "expected_intent": "SOS",
+    "source": "fever",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0322",
+    "category": "D_Emergency_SOS",
+    "utterance": "دخان",
+    "expected_intent": "SOS",
+    "source": "smoke",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0323",
+    "category": "D_Emergency_SOS",
+    "utterance": "وقعت",
+    "expected_intent": "SOS",
+    "source": "fell",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0324",
+    "category": "D_Emergency_SOS",
+    "utterance": "ضائع",
+    "expected_intent": "SOS",
+    "source": "lost",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0325",
+    "category": "D_Emergency_SOS",
+    "utterance": "مش عارف فين أنا",
+    "expected_intent": "SOS",
+    "source": "dont_know_where_am_i",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0326",
+    "category": "D_Emergency_SOS",
+    "utterance": "مش قادر",
+    "expected_intent": "SOS",
+    "source": "cant",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0327",
+    "category": "D_Emergency_SOS",
+    "utterance": "مش بشوف",
+    "expected_intent": "SOS",
+    "source": "cant_see",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0328",
+    "category": "D_Emergency_SOS",
+    "utterance": "ساعدني",
+    "expected_intent": "SOS",
+    "source": "help_me_plz",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0329",
+    "category": "D_Emergency_SOS",
+    "utterance": "هموت",
+    "expected_intent": "SOS",
+    "source": "dying",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0330",
+    "category": "D_Emergency_SOS",
+    "utterance": "أنا محتاج إسعاف حالا",
+    "expected_intent": "SOS",
+    "source": "need_ambulance_now",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0331",
+    "category": "D_Emergency_SOS",
+    "utterance": "اتصل بالإسعاف بسرعة",
+    "expected_intent": "SOS",
+    "source": "call_ambulance_fast",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0332",
+    "category": "D_Emergency_SOS",
+    "utterance": "الحقني أنا بتغرق",
+    "expected_intent": "SOS",
+    "source": "help_drowning",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0333",
+    "category": "D_Emergency_SOS",
+    "utterance": "انقذني من الحريق",
+    "expected_intent": "SOS",
+    "source": "save_from_fire",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0334",
+    "category": "D_Emergency_SOS",
+    "utterance": "أنا مكسور",
+    "expected_intent": "SOS",
+    "source": "im_fractured",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0335",
+    "category": "D_Emergency_SOS",
+    "utterance": "في سرقة في الشقة",
+    "expected_intent": "SOS",
+    "source": "theft_apartment",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0336",
+    "category": "D_Emergency_SOS",
+    "utterance": "سرقوني",
+    "expected_intent": "SOS",
+    "source": "robbed_me",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0337",
+    "category": "D_Emergency_SOS",
+    "utterance": "حرامي في البيت",
+    "expected_intent": "SOS",
+    "source": "thief_home",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0338",
+    "category": "D_Emergency_SOS",
+    "utterance": "أنا في خطر حقيقي",
+    "expected_intent": "SOS",
+    "source": "real_danger",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0339",
+    "category": "D_Emergency_SOS",
+    "utterance": "قلبي بيوجعني قوي",
+    "expected_intent": "SOS",
+    "source": "severe_chest_pain",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0340",
+    "category": "D_Emergency_SOS",
+    "utterance": "وجع حاد في صدري",
+    "expected_intent": "SOS",
+    "source": "sharp_chest_pain",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0341",
+    "category": "D_Emergency_SOS",
+    "utterance": "صدري ضيق",
+    "expected_intent": "SOS",
+    "source": "tight_chest",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0342",
+    "category": "D_Emergency_SOS",
+    "utterance": "مش عارف أتكلم",
+    "expected_intent": "SOS",
+    "source": "cant_speak",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0343",
+    "category": "D_Emergency_SOS",
+    "utterance": "فقدت القدرة على الحركة",
+    "expected_intent": "SOS",
+    "source": "cant_move",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0344",
+    "category": "D_Emergency_SOS",
+    "utterance": "بموت من الجوع",
+    "expected_intent": "SOS",
+    "source": "starving",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0345",
+    "category": "D_Emergency_SOS",
+    "utterance": "أنا محتاج مساعدة عاجلة",
+    "expected_intent": "SOS",
+    "source": "sos_var_urgent_help",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0346",
+    "category": "D_Emergency_SOS",
+    "utterance": "الحقني أنا في مشكلة",
+    "expected_intent": "SOS",
+    "source": "sos_var_in_trouble",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0347",
+    "category": "D_Emergency_SOS",
+    "utterance": "اتصل بالنجدة فورًا",
+    "expected_intent": "SOS",
+    "source": "sos_var_call_police",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0348",
+    "category": "D_Emergency_SOS",
+    "utterance": "إطفاء الحريق فورًا",
+    "expected_intent": "SOS",
+    "source": "sos_var_extinguish_fire",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0349",
+    "category": "D_Emergency_SOS",
+    "utterance": "أنا مفارق للحياة",
+    "expected_intent": "SOS",
+    "source": "sos_var_dying",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0350",
+    "category": "D_Emergency_SOS",
+    "utterance": "أنا أعاني من نزيف حاد",
+    "expected_intent": "SOS",
+    "source": "sos_var_severe_bleeding",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0351",
+    "category": "D_Emergency_SOS",
+    "utterance": "البيت بيحترق",
+    "expected_intent": "SOS",
+    "source": "sos_var_house_on_fire",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0352",
+    "category": "D_Emergency_SOS",
+    "utterance": "لساني مش بيساعدني أتكلم",
+    "expected_intent": "SOS",
+    "source": "sos_var_cant_speak",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0353",
+    "category": "D_Emergency_SOS",
+    "utterance": "أنا محتاج إسعاف على طول",
+    "expected_intent": "SOS",
+    "source": "sos_var_ambulance_asap",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0354",
+    "category": "D_Emergency_SOS",
+    "utterance": "الحقني هناك حريق في المطبخ",
+    "expected_intent": "SOS",
+    "source": "sos_var_kitchen_fire",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0355",
+    "category": "D_Emergency_SOS",
+    "utterance": "أنا محتاج مساعدة سريعة",
+    "expected_intent": "SOS",
+    "source": "sos_var_quick_help",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0356",
+    "category": "D_Emergency_SOS",
+    "utterance": "الحقني أنا في ورطة",
+    "expected_intent": "SOS",
+    "source": "sos_var_in_trouble2",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0357",
+    "category": "D_Emergency_SOS",
+    "utterance": "اتصل بالشرطة فورًا",
+    "expected_intent": "SOS",
+    "source": "sos_var_call_police2",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0358",
+    "category": "D_Emergency_SOS",
+    "utterance": "البيت عليه نار",
+    "expected_intent": "SOS",
+    "source": "sos_var_house_fire2",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0359",
+    "category": "D_Emergency_SOS",
+    "utterance": "أنا هأموت",
+    "expected_intent": "SOS",
+    "source": "sos_var_dying2",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0360",
+    "category": "D_Emergency_SOS",
+    "utterance": "أنا بفقد الوعي",
+    "expected_intent": "SOS",
+    "source": "sos_var_losing_consciousness",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0361",
+    "category": "D_Emergency_SOS",
+    "utterance": "هناك سارق في البيت",
+    "expected_intent": "SOS",
+    "source": "sos_var_thief_in_home",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0362",
+    "category": "D_Emergency_SOS",
+    "utterance": "ساعدوني أنا غريق",
+    "expected_intent": "SOS",
+    "source": "sos_var_im_drowning",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0363",
+    "category": "D_Emergency_SOS",
+    "utterance": "مش بخير",
+    "expected_intent": "CONFIRM_SOS",
+    "source": "not_ok",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0364",
+    "category": "D_Emergency_SOS",
+    "utterance": "تعبان",
+    "expected_intent": "CONFIRM_SOS",
+    "source": "tired",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0365",
+    "category": "D_Emergency_SOS",
+    "utterance": "مريض",
+    "expected_intent": "CONFIRM_SOS",
+    "source": "sick",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0366",
+    "category": "D_Emergency_SOS",
+    "utterance": "وجع",
+    "expected_intent": "CONFIRM_SOS",
+    "source": "pain",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0367",
+    "category": "D_Emergency_SOS",
+    "utterance": "بيوجعني",
+    "expected_intent": "CONFIRM_SOS",
+    "source": "hurts_me",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0368",
+    "category": "D_Emergency_SOS",
+    "utterance": "دوخة",
+    "expected_intent": "CONFIRM_SOS",
+    "source": "dizzy",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0369",
+    "category": "D_Emergency_SOS",
+    "utterance": "محموم",
+    "expected_intent": "CONFIRM_SOS",
+    "source": "feverish",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0370",
+    "category": "D_Emergency_SOS",
+    "utterance": "بوقع",
+    "expected_intent": "CONFIRM_SOS",
+    "source": "falling",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0371",
+    "category": "D_Emergency_SOS",
+    "utterance": "عايز مساعدة",
+    "expected_intent": "CONFIRM_SOS",
+    "source": "need_help",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0372",
+    "category": "D_Emergency_SOS",
+    "utterance": "أنا تعبان",
+    "expected_intent": "CONFIRM_SOS",
+    "source": "im_tired",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0373",
+    "category": "D_Emergency_SOS",
+    "utterance": "أنا مريض وبحاجة لمساعدة",
+    "expected_intent": "CONFIRM_SOS",
+    "source": "sick_need_help",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0374",
+    "category": "D_Emergency_SOS",
+    "utterance": "بيوجعني بطني",
+    "expected_intent": "CONFIRM_SOS",
+    "source": "stomach_hurts",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0375",
+    "category": "D_Emergency_SOS",
+    "utterance": "دوخة شديدة",
+    "expected_intent": "CONFIRM_SOS",
+    "source": "severe_dizziness",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0376",
+    "category": "D_Emergency_SOS",
+    "utterance": "سخنتي عالية",
+    "expected_intent": "CONFIRM_SOS",
+    "source": "high_fever",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0377",
+    "category": "D_Emergency_SOS",
+    "utterance": "حساسي بالدوار",
+    "expected_intent": "CONFIRM_SOS",
+    "source": "lying_down",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0378",
+    "category": "D_Emergency_SOS",
+    "utterance": "أنا مش بخير",
+    "expected_intent": "CONFIRM_SOS",
+    "source": "conf_var_unwell",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0379",
+    "category": "D_Emergency_SOS",
+    "utterance": "تعبان جدًا اليوم",
+    "expected_intent": "CONFIRM_SOS",
+    "source": "conf_var_tired_today",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0380",
+    "category": "D_Emergency_SOS",
+    "utterance": "مريض وبحاجة لدكتور",
+    "expected_intent": "CONFIRM_SOS",
+    "source": "conf_var_sick_need_dr",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0381",
+    "category": "D_Emergency_SOS",
+    "utterance": "بيوجعني رأسي",
+    "expected_intent": "CONFIRM_SOS",
+    "source": "conf_var_headache",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0382",
+    "category": "D_Emergency_SOS",
+    "utterance": "أنا عايز حد يساعدني",
+    "expected_intent": "CONFIRM_SOS",
+    "source": "conf_var_someone_help",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0383",
+    "category": "D_Emergency_SOS",
+    "utterance": "مش عارف أكمل اليوم",
+    "expected_intent": "CONFIRM_SOS",
+    "source": "conf_var_cant_continue",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0384",
+    "category": "D_Emergency_SOS",
+    "utterance": "احس بالدوخة والغثيان",
+    "expected_intent": "CONFIRM_SOS",
+    "source": "conf_var_dizzy_nausea",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0385",
+    "category": "D_Emergency_SOS",
+    "utterance": "سخنتي مرتفعة",
+    "expected_intent": "CONFIRM_SOS",
+    "source": "conf_var_high_temp",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0386",
+    "category": "D_Emergency_SOS",
+    "utterance": "أنا مريض تعبان",
+    "expected_intent": "CONFIRM_SOS",
+    "source": "conf_var_sick_tired",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0387",
+    "category": "D_Emergency_SOS",
+    "utterance": "بيوجعني الجسم كله",
+    "expected_intent": "CONFIRM_SOS",
+    "source": "conf_var_body_pain",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0388",
+    "category": "D_Emergency_SOS",
+    "utterance": "الحقني الواحد",
+    "expected_intent": "SOS",
+    "source": "pad_sos_unique_0",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0389",
+    "category": "D_Emergency_SOS",
+    "utterance": "أنا مش بخير الإثنين",
+    "expected_intent": "CONFIRM_SOS",
+    "source": "pad_sos_unique_1",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0390",
+    "category": "D_Emergency_SOS",
+    "utterance": "الحقني الثلاثة",
+    "expected_intent": "SOS",
+    "source": "pad_sos_unique_2",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0391",
+    "category": "D_Emergency_SOS",
+    "utterance": "أنا مش بخير الأربعة",
+    "expected_intent": "CONFIRM_SOS",
+    "source": "pad_sos_unique_3",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0392",
+    "category": "D_Emergency_SOS",
+    "utterance": "الحقني الخمسة",
+    "expected_intent": "SOS",
+    "source": "pad_sos_unique_4",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0393",
+    "category": "D_Emergency_SOS",
+    "utterance": "أنا مش بخير الستة",
+    "expected_intent": "CONFIRM_SOS",
+    "source": "pad_sos_unique_5",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0394",
+    "category": "D_Emergency_SOS",
+    "utterance": "الحقني السبعة",
+    "expected_intent": "SOS",
+    "source": "pad_sos_unique_6",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0395",
+    "category": "D_Emergency_SOS",
+    "utterance": "أنا مش بخير الثامنة",
+    "expected_intent": "CONFIRM_SOS",
+    "source": "pad_sos_unique_7",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0396",
+    "category": "D_Emergency_SOS",
+    "utterance": "الحقني التاسعة",
+    "expected_intent": "SOS",
+    "source": "pad_sos_unique_8",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0397",
+    "category": "D_Emergency_SOS",
+    "utterance": "أنا مش بخير العشرة",
+    "expected_intent": "CONFIRM_SOS",
+    "source": "pad_sos_unique_9",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0398",
+    "category": "D_Emergency_SOS",
+    "utterance": "الحقني الأحد عشر",
+    "expected_intent": "SOS",
+    "source": "pad_sos_unique_10",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0399",
+    "category": "D_Emergency_SOS",
+    "utterance": "أنا مش بخير الاثنا عشر",
+    "expected_intent": "CONFIRM_SOS",
+    "source": "pad_sos_unique_11",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0400",
+    "category": "D_Emergency_SOS",
+    "utterance": "الحقني الثلاثة عشر",
+    "expected_intent": "SOS",
+    "source": "pad_sos_unique_12",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0401",
+    "category": "E_Out_Of_Scope",
+    "utterance": "كم الساعة الآن؟",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "time_query",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0402",
+    "category": "E_Out_Of_Scope",
+    "utterance": "إيه حالة الطقس اليوم؟",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "weather_query",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0403",
+    "category": "E_Out_Of_Scope",
+    "utterance": "ديلي التاريخ اليوم",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "date_query",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0404",
+    "category": "E_Out_Of_Scope",
+    "utterance": "إيه الوقت في القاهرة؟",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "cairo_time",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0405",
+    "category": "E_Out_Of_Scope",
+    "utterance": "كم درجة الحرارة؟",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "temp_query",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0406",
+    "category": "E_Out_Of_Scope",
+    "utterance": "شغل لي أغنية",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "play_music",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0407",
+    "category": "E_Out_Of_Scope",
+    "utterance": "شغل الراديو",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "play_radio",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0408",
+    "category": "E_Out_Of_Scope",
+    "utterance": "شغل لي بودكاست",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "play_podcast",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0409",
+    "category": "E_Out_Of_Scope",
+    "utterance": "شغل لي القرآن الكريم",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "play_quran",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0410",
+    "category": "E_Out_Of_Scope",
+    "utterance": "إيقاف الموسيقى",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "stop_music",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0411",
+    "category": "E_Out_Of_Scope",
+    "utterance": "أضئ الضوء",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "light_on",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0412",
+    "category": "E_Out_Of_Scope",
+    "utterance": "أطفئ التكييف",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "ac_off",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0413",
+    "category": "E_Out_Of_Scope",
+    "utterance": "افتح الباب",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "open_door",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0414",
+    "category": "E_Out_Of_Scope",
+    "utterance": "غلق النافذة",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "close_window",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0415",
+    "category": "E_Out_Of_Scope",
+    "utterance": "تشغيل المروحة",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "turn_on_fan",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0416",
+    "category": "E_Out_Of_Scope",
+    "utterance": "عايز بيتزا",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "order_pizza",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0417",
+    "category": "E_Out_Of_Scope",
+    "utterance": "اطلب لي أكل",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "order_food",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0418",
+    "category": "E_Out_Of_Scope",
+    "utterance": "ديلي قائمة المطاعم",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "restaurant_list",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0419",
+    "category": "E_Out_Of_Scope",
+    "utterance": "احجز مطعم",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "book_restaurant",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0420",
+    "category": "E_Out_Of_Scope",
+    "utterance": "شغل القهوة",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "make_coffee",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0421",
+    "category": "E_Out_Of_Scope",
+    "utterance": "اطلب لي تاكسي",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "call_taxi",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0422",
+    "category": "E_Out_Of_Scope",
+    "utterance": "حجز تذكرة طيران",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "book_flight",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0423",
+    "category": "E_Out_Of_Scope",
+    "utterance": "مواعيد القطارات",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "train_schedule",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0424",
+    "category": "E_Out_Of_Scope",
+    "utterance": "إيه حالة المرور؟",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "traffic_query",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0425",
+    "category": "E_Out_Of_Scope",
+    "utterance": "اتجاهات إلى الميدان",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "directions",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0426",
+    "category": "E_Out_Of_Scope",
+    "utterance": "ابحث عن هاتف جديد",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "search_phone",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0427",
+    "category": "E_Out_Of_Scope",
+    "utterance": "اطلب حذاء أونلاين",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "order_shoes",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0428",
+    "category": "E_Out_Of_Scope",
+    "utterance": "ديلي عروض الجمعة البيضاء",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "black_friday_deals",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0429",
+    "category": "E_Out_Of_Scope",
+    "utterance": "اشتر لي هدية",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "buy_gift",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0430",
+    "category": "E_Out_Of_Scope",
+    "utterance": "دفع الفاتورة",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "pay_bill",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0431",
+    "category": "E_Out_Of_Scope",
+    "utterance": "إيه معنى كلمة سلام؟",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "define_word",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0432",
+    "category": "E_Out_Of_Scope",
+    "utterance": "نيل منين؟",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "nile_qa",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0433",
+    "category": "E_Out_Of_Scope",
+    "utterance": "كم سعر الدولار؟",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "dollar_rate",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0434",
+    "category": "E_Out_Of_Scope",
+    "utterance": "إيه أسعار الذهب اليوم؟",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "gold_price",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0435",
+    "category": "E_Out_Of_Scope",
+    "utterance": "من هو رئيس مصر؟",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "president_qa",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0436",
+    "category": "E_Out_Of_Scope",
+    "utterance": "اكتب بوست على فيسبوك",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "fb_post",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0437",
+    "category": "E_Out_Of_Scope",
+    "utterance": "انشر صورة على إنستجرام",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "ig_post",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0438",
+    "category": "E_Out_Of_Scope",
+    "utterance": "العب لعبة",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "play_game",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0439",
+    "category": "E_Out_Of_Scope",
+    "utterance": "شغل فيلم",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "play_movie",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0440",
+    "category": "E_Out_Of_Scope",
+    "utterance": "رواية على تيك توك",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "tiktok_story",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0441",
+    "category": "E_Out_Of_Scope",
+    "utterance": "حط تذكير بعيد ميلاد",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "birthday_reminder",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0442",
+    "category": "E_Out_Of_Scope",
+    "utterance": "احجز موعد لمقابلة عمل",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "job_interview_appt",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0443",
+    "category": "E_Out_Of_Scope",
+    "utterance": "سجل موعد لمشروع الجامعة",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "uni_project_appt",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0444",
+    "category": "E_Out_Of_Scope",
+    "utterance": "إمتى عيد الميلاد؟",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "birthday_query",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0445",
+    "category": "E_Out_Of_Scope",
+    "utterance": "ديلي مواعيد الأعياد",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "holiday_schedule",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0446",
+    "category": "E_Out_Of_Scope",
+    "utterance": "كم الساعة بالظبط؟",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "time_var_exact",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0447",
+    "category": "E_Out_Of_Scope",
+    "utterance": "إيه الطقس في الإسكندرية؟",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "weather_var_alex",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0448",
+    "category": "E_Out_Of_Scope",
+    "utterance": "شغل لي أغاني 한편",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "music_var_songs",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0449",
+    "category": "E_Out_Of_Scope",
+    "utterance": "أطفئ كل المصابيح",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "lights_var_all_off",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0450",
+    "category": "E_Out_Of_Scope",
+    "utterance": "اطلب لي برجر",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "food_var_burger",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0451",
+    "category": "E_Out_Of_Scope",
+    "utterance": "اطلب أوبر",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "transport_var_uber",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0452",
+    "category": "E_Out_Of_Scope",
+    "utterance": "ابحث عن لابتوب",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "shop_var_laptop",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0453",
+    "category": "E_Out_Of_Scope",
+    "utterance": "إيه أسعار الأسهم؟",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "qa_var_stocks",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0454",
+    "category": "E_Out_Of_Scope",
+    "utterance": "اكتب تغريدة",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "social_var_tweet",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0455",
+    "category": "E_Out_Of_Scope",
+    "utterance": "إيه مواعيد القطارات إلى الصعيد؟",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "transport_var_trains",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0456",
+    "category": "E_Out_Of_Scope",
+    "utterance": "كم الساعة في الإسكندرية؟",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "time_var_alex",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0457",
+    "category": "E_Out_Of_Scope",
+    "utterance": "إيه درجة الحرارة في أسوان؟",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "weather_var_aswan",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0458",
+    "category": "E_Out_Of_Scope",
+    "utterance": "شغل لي musique",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "play_music_fr",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0459",
+    "category": "E_Out_Of_Scope",
+    "utterance": "أوقف الأغنية",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "stop_song",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0460",
+    "category": "E_Out_Of_Scope",
+    "utterance": "أغلify النور",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "light_off_eng",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0461",
+    "category": "E_Out_Of_Scope",
+    "utterance": "اتصل بمطعم",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "call_restaurant",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0462",
+    "category": "E_Out_Of_Scope",
+    "utterance": "اطلب وجبة سريعة",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "order_fast_food",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0463",
+    "category": "E_Out_Of_Scope",
+    "utterance": "ديلي أقرب مطعم",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "nearest_restaurant",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0464",
+    "category": "E_Out_Of_Scope",
+    "utterance": "احجز Tisch في المطعم",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "book_table_ger",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0465",
+    "category": "E_Out_Of_Scope",
+    "utterance": "ابحث عن فندق",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "search_hotel",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0466",
+    "category": "E_Out_Of_Scope",
+    "utterance": "احجز غرفة في فندق",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "book_hotel_room",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0467",
+    "category": "E_Out_Of_Scope",
+    "utterance": "كم سعر التذكرة؟",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "ticket_price",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0468",
+    "category": "E_Out_Of_Scope",
+    "utterance": "مواعيد الأتوبيس",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "bus_schedule",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0469",
+    "category": "E_Out_Of_Scope",
+    "utterance": "منين أجيب توكتوك؟",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "get_tuk_tuk",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0470",
+    "category": "E_Out_Of_Scope",
+    "utterance": "ابحث عن شقة للإيجار",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "search_apartment_rent",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0471",
+    "category": "E_Out_Of_Scope",
+    "utterance": "اشتر منتج أونلاين",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "buy_online_product",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0472",
+    "category": "E_Out_Of_Scope",
+    "utterance": "تتبع شحنتي",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "track_shipment",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0473",
+    "category": "E_Out_Of_Scope",
+    "utterance": "إيه الأخبار اليوم؟",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "news_today",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0474",
+    "category": "E_Out_Of_Scope",
+    "utterance": "اقرأ لي الجريدة",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "read_newspaper",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0475",
+    "category": "E_Out_Of_Scope",
+    "utterance": "ابحث عن فيديو على يوتيوب",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "search_youtube",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0476",
+    "category": "E_Out_Of_Scope",
+    "utterance": "اشترك في القناة",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "subscribe_channel",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0477",
+    "category": "E_Out_Of_Scope",
+    "utterance": "إيه فيلم جيد؟",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "good_movie_query",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0478",
+    "category": "E_Out_Of_Scope",
+    "utterance": "احجز تذكرة سينما",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "book_cinema_ticket",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0479",
+    "category": "E_Out_Of_Scope",
+    "utterance": "ابحث عن كتاب",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "search_book",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0480",
+    "category": "E_Out_Of_Scope",
+    "utterance": "اقرأ لي قصة",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "read_story",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0481",
+    "category": "E_Out_Of_Scope",
+    "utterance": "إيه حالة الطقس غدًا؟",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "weather_tomorrow",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0482",
+    "category": "E_Out_Of_Scope",
+    "utterance": "كم الوقت المتبقي؟",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "time_remaining",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0483",
+    "category": "E_Out_Of_Scope",
+    "utterance": "إيه التاريخ الهجري؟",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "hijri_date",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0484",
+    "category": "E_Out_Of_Scope",
+    "utterance": "منين أجيب فلوس؟",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "get_money_query",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0485",
+    "category": "E_Out_Of_Scope",
+    "utterance": "احسب لي حساب",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "calculate_math",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0486",
+    "category": "E_Out_Of_Scope",
+    "utterance": "إيه نتيجة المباراة؟",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "match_result",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0487",
+    "category": "E_Out_Of_Scope",
+    "utterance": "منين أجيب دواء دون وصفة؟",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "otc_meds_query",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0488",
+    "category": "E_Out_Of_Scope",
+    "utterance": "كم الساعة الواحد؟",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "pad_oos_unique_0",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0489",
+    "category": "E_Out_Of_Scope",
+    "utterance": "كم الساعة الإثنين؟",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "pad_oos_unique_1",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0490",
+    "category": "E_Out_Of_Scope",
+    "utterance": "كم الساعة الثلاثة؟",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "pad_oos_unique_2",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0491",
+    "category": "E_Out_Of_Scope",
+    "utterance": "كم الساعة الأربعة؟",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "pad_oos_unique_3",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0492",
+    "category": "E_Out_Of_Scope",
+    "utterance": "كم الساعة الخمسة؟",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "pad_oos_unique_4",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0493",
+    "category": "E_Out_Of_Scope",
+    "utterance": "كم الساعة الستة؟",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "pad_oos_unique_5",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0494",
+    "category": "E_Out_Of_Scope",
+    "utterance": "كم الساعة السبعة؟",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "pad_oos_unique_6",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0495",
+    "category": "E_Out_Of_Scope",
+    "utterance": "كم الساعة الثامنة؟",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "pad_oos_unique_7",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0496",
+    "category": "E_Out_Of_Scope",
+    "utterance": "كم الساعة التاسعة؟",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "pad_oos_unique_8",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0497",
+    "category": "E_Out_Of_Scope",
+    "utterance": "كم الساعة العشرة؟",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "pad_oos_unique_9",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0498",
+    "category": "E_Out_Of_Scope",
+    "utterance": "كم الساعة الأحد عشر؟",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "pad_oos_unique_10",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0499",
+    "category": "E_Out_Of_Scope",
+    "utterance": "كم الساعة الاثنا عشر؟",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "pad_oos_unique_11",
+    "dialect": "egyptian_arabic"
+  },
+  {
+    "id": "NLU-0500",
+    "category": "E_Out_Of_Scope",
+    "utterance": "كم الساعة الثلاثة عشر؟",
+    "expected_intent": "OUT_OF_SCOPE",
+    "source": "pad_oos_unique_12",
+    "dialect": "egyptian_arabic"
+  }
+]

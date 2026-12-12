@@ -1,0 +1,790 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SANAD NLU Router & Response Templates Test</title>
+    <style>
+        * { box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #f5f7fa;
+            color: #123B6D;
+            margin: 0;
+            padding: 20px;
+            direction: rtl;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 12px;
+            padding: 30px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        h1 {
+            text-align: center;
+            color: #123B6D;
+            margin-bottom: 30px;
+            font-size: 24px;
+        }
+        .tabs {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 10px;
+        }
+        .tab-btn {
+            background: none;
+            border: none;
+            color: #666;
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+            font-weight: 600;
+            border-radius: 8px;
+            width: auto;
+            margin: 0;
+        }
+        .tab-btn:hover {
+            background: #f0f4f8;
+            color: #123B6D;
+        }
+        .tab-btn.active {
+            background: #123B6D;
+            color: white;
+        }
+        .tab-panel {
+            display: none;
+        }
+        .tab-panel.active {
+            display: block;
+        }
+        .input-group {
+            margin-bottom: 20px;
+        }
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: #2563A6;
+        }
+        select {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid #D4A63F;
+            border-radius: 8px;
+            font-size: 16px;
+            font-family: 'Segoe UI', Tahoma, 'Arial', sans-serif;
+            direction: rtl;
+            background: white;
+        }
+        select:focus {
+            outline: none;
+            border-color: #123B6D;
+        }
+        textarea {
+            width: 100%;
+            min-height: 100px;
+            padding: 12px;
+            border: 2px solid #D4A63F;
+            border-radius: 8px;
+            font-size: 18px;
+            font-family: 'Segoe UI', Tahoma, 'Arial', sans-serif;
+            resize: vertical;
+            direction: rtl;
+        }
+        textarea:focus {
+            outline: none;
+            border-color: #123B6D;
+        }
+        button {
+            background: #123B6D;
+            color: white;
+            border: none;
+            padding: 12px 30px;
+            font-size: 16px;
+            border-radius: 8px;
+            cursor: pointer;
+            width: 100%;
+            margin-top: 10px;
+            font-weight: 600;
+        }
+        button:hover {
+            background: #2563A6;
+        }
+        button:disabled {
+            background: #999;
+            cursor: not-allowed;
+        }
+        .btn-secondary {
+            background: #2563A6;
+        }
+        .btn-secondary:hover {
+            background: #1e4a8c;
+        }
+        .result {
+            margin-top: 30px;
+            padding: 20px;
+            border-radius: 8px;
+            display: none;
+        }
+        .result.show { display: block; }
+        .result.sos { background: #ffe6e6; border-left: 5px solid #d32f2f; }
+        .result.confirm-sos { background: #fff3e0; border-left: 5px solid #f57c00; }
+        .result.call-contact { background: #e8f5e9; border-left: 5px solid #388e3c; }
+        .result.send-message { background: #e3f2fd; border-left: 5px solid #1976d2; }
+        .result.appointment { background: #f3e5f5; border-left: 5px solid #7b1fa2; }
+        .result.medication { background: #e0f2f1; border-left: 5px solid #00897b; }
+        .result.out-of-scope { background: #f5f5f5; border-left: 5px solid #757575; }
+        .result.other { background: #fafafa; border-left: 5px solid #9e9e9e; }
+        .result-label {
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+        .intent-name {
+            font-size: 28px;
+            font-weight: 800;
+            margin: 8px 0;
+        }
+        .detail-row {
+            font-size: 15px;
+            margin: 4px 0;
+            color: #555;
+        }
+        .detail-row strong { color: #123B6D; }
+        .example-phrases {
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid #eee;
+        }
+        .example-phrases h3 {
+            color: #2563A6;
+            font-size: 16px;
+            margin-bottom: 12px;
+        }
+        .example-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+        .example-btn {
+            background: #f0f4f8;
+            border: 1px solid #d4a63f;
+            color: #123B6D;
+            padding: 6px 12px;
+            border-radius: 20px;
+            font-size: 14px;
+            cursor: pointer;
+            text-align: right;
+        }
+        .example-btn:hover {
+            background: #ffeaa7;
+        }
+        .status {
+            text-align: center;
+            color: #666;
+            font-size: 14px;
+            margin-top: 10px;
+        }
+
+        /* Response Templates specific styles */
+        .field-group {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+        .field {
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+        }
+        .field label {
+            margin-bottom: 5px;
+            font-size: 14px;
+        }
+        .field input, .field textarea {
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            font-size: 14px;
+            direction: rtl;
+        }
+        .field input:focus, .field textarea:focus {
+            outline: none;
+            border-color: #123B6D;
+        }
+        .scenario-btn {
+            background: #f0f4f8;
+            border: 1px solid #d4a63f;
+            color: #123B6D;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 13px;
+            cursor: pointer;
+            margin: 5px;
+            text-align: right;
+        }
+        .scenario-btn:hover {
+            background: #ffeaa7;
+        }
+        .template-output {
+            background: #f8f9fa;
+            border: 2px solid #D4A63F;
+            border-radius: 8px;
+            padding: 20px;
+            margin-top: 20px;
+            direction: rtl;
+            font-size: 18px;
+            line-height: 1.6;
+            white-space: pre-wrap;
+        }
+        .template-output.error {
+            background: #ffe6e6;
+            border-color: #d32f2f;
+            color: #d32f2f;
+        }
+        .data-display {
+            background: #f0f4f8;
+            border-radius: 8px;
+            padding: 15px;
+            margin-top: 15px;
+            font-size: 13px;
+            font-family: monospace;
+            white-space: pre-wrap;
+            max-height: 300px;
+            overflow-y: auto;
+        }
+        .intent-category {
+            font-weight: bold;
+            color: #2563A6;
+            margin: 15px 0 5px 0;
+            padding-right: 10px;
+            border-right: 3px solid #D4A63F;
+        }
+        .scenarios-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>SANAD — NLU Router & Response Templates Test</h1>
+
+        <div class="tabs">
+            <button class="tab-btn active" onclick="showTab('nlu')">اختبار NLU Router</button>
+            <button class="tab-btn" onclick="showTab('templates')">اختبار Response Templates</button>
+        </div>
+
+        <!-- NLU Router Tab -->
+        <div id="tab-nlu" class="tab-panel active">
+            <div class="input-group">
+                <label for="utterance">أدخل الجملة بالعربية (اللهجة المصرية):</label>
+                <textarea id="utterance" placeholder="مثال: فكرني بالدواء الساعة 8"></textarea>
+                <button onclick="testUtterance()">اختبار الجملة</button>
+            </div>
+
+            <div id="result" class="result">
+                <div class="result-label">النتيجة:</div>
+                <div id="intent-name" class="intent-name">—</div>
+                <div class="detail-row"><strong>المصدر:</strong> <span id="source">—</span></div>
+                <div class="detail-row"><strong>الثقة:</strong> <span id="conf">—</span></div>
+                <div class="detail-row"><strong>التفاصيل:</strong> <span id="detail">—</span></div>
+            </div>
+
+            <div class="example-phrases">
+                <h3>جرب هذه الجمل:</h3>
+                <div class="example-list">
+                    <span class="example-btn" onclick="setText('فكرني بالدواء الساعة 8')">فكرني بالدواء الساعة 8</span>
+                    <span class="example-btn" onclick="setText('اتصل بالإسعاف')">اتصل بالإسعاف</span>
+                    <span class="example-btn" onclick="setText('الحقني')">الحقني</span>
+                    <span class="example-btn" onclick="setText('عايز احجز عند الدكتور')">عايز احجز عند الدكتور</span>
+                    <span class="example-btn" onclick="setText('ألغي موعدي عند الدكتور')">ألغي مواعدي عند الدكتور</span>
+                    <span class="example-btn" onclick="setText('ابعت رسالة للدكتور أحمد')">ابعت رسالة للدكتور أحمد</span>
+                    <span class="example-btn" onclick="setText('أنا تعبان')">أنا تعبان</span>
+                    <span class="example-btn" onclick="setText('افتح اليوتيوب')">افتح اليوتيوب</span>
+                    <span class="example-btn" onclick="setText('ضيق في التنفس')">ضيق في التنفس</span>
+                    <span class="example-btn" onclick="setText('جرعة الدواء')">جرعة الدواء</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Response Templates Tab -->
+        <div id="tab-templates" class="tab-panel">
+            <div class="input-group">
+                <label for="template-intent">اختر الـ Intent:</label>
+                <select id="template-intent" onchange="updateFields()"></select>
+            </div>
+
+            <div class="input-group">
+                <label>اختر سيناريو الاختبار:</label>
+                <div id="scenarios" class="scenarios-list"></div>
+            </div>
+
+            <div class="input-group">
+                <label>بيانات المحاكاة (Backend Result):</label>
+                <div id="fields" class="field-group"></div>
+            </div>
+
+            <button onclick="generateResponse()">توليد الرد</button>
+
+            <div id="template-result" class="result">
+                <div class="result-label">الرد المولّد:</div>
+                <div id="template-output" class="template-output">—</div>
+                <div id="template-data" class="data-display" style="display: none;"></div>
+            </div>
+
+            <div class="example-phrases">
+                <h3>جميع الـ Intents المدعومة:</h3>
+                <div id="all-intents-list" class="example-list"></div>
+            </div>
+        </div>
+
+        <div class="status">SANAD NLU Router & Response Templates — Test Interface</div>
+    </div>
+
+    <script>
+        // Tab switching
+        function showTab(tabName) {
+            document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+            document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+            document.getElementById('tab-' + tabName).classList.add('active');
+            event.target.classList.add('active');
+        }
+
+        // NLU Router functions
+        function setText(text) {
+            document.getElementById('utterance').value = text;
+        }
+
+        async function testUtterance() {
+            const text = document.getElementById('utterance').value.trim();
+            if (!text) {
+                alert('الرجاء إدخال جملة');
+                return;
+            }
+
+            const btn = document.querySelector('#tab-nlu button');
+            btn.disabled = true;
+            btn.textContent = 'جارٍ المعالجة...';
+
+            const resultDiv = document.getElementById('result');
+            resultDiv.classList.remove('show');
+
+            try {
+                const response = await fetch('/test', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ text: text })
+                });
+                const data = await response.json();
+
+                document.getElementById('intent-name').textContent = data.intent;
+                document.getElementById('source').textContent = data.source;
+                document.getElementById('conf').textContent = data.conf !== null ? data.conf : '—';
+                document.getElementById('detail').textContent = data.detail;
+
+                const intent = data.intent || '';
+                let className = 'result other';
+                if (intent === 'SOS') className = 'result sos';
+                else if (intent === 'CONFIRM_SOS') className = 'result confirm-sos';
+                else if (intent === 'CALL_CONTACT') className = 'result call-contact';
+                else if (intent === 'SEND_MESSAGE') className = 'result send-message';
+                else if (intent === 'CREATE_APPOINTMENT' || intent === 'GET_APPOINTMENTS' || intent === 'CANCEL_APPOINTMENT') className = 'result appointment';
+                else if (intent === 'GET_MEDICATIONS' || intent === 'GET_MEDICATION_SCHEDULE' || intent === 'CREATE_MEDICATION_REMINDER' || intent === 'UPDATE_MEDICATION_STATUS' || intent === 'MANAGE_MEDICATION') className = 'result medication';
+                else if (intent === 'OUT_OF_SCOPE') className = 'result out-of-scope';
+
+                resultDiv.className = className;
+                resultDiv.classList.add('show');
+            } catch (err) {
+                alert('خطأ: ' + err.message);
+            } finally {
+                btn.disabled = false;
+                btn.textContent = 'اختبار الجملة';
+            }
+        }
+
+        // Response Templates data
+        const INTENT_CATEGORIES = {
+            'medication': ['GET_MEDICATIONS', 'GET_MEDICATION_SCHEDULE', 'CREATE_MEDICATION_REMINDER', 'UPDATE_MEDICATION_STATUS', 'MANAGE_MEDICATION'],
+            'appointment': ['CREATE_APPOINTMENT', 'GET_APPOINTMENTS', 'CANCEL_APPOINTMENT'],
+            'communication': ['CALL_CONTACT', 'SEND_MESSAGE'],
+            'emergency': ['SOS', 'CONFIRM_SOS'],
+            'system': ['UNCLEAR', 'OUT_OF_SCOPE']
+        };
+
+        const INTENT_ARABIC = {
+            'GET_MEDICATIONS': 'عرض الأدوية',
+            'GET_MEDICATION_SCHEDULE': 'جدول مواعيد الأدوية',
+            'CREATE_MEDICATION_REMINDER': 'إنشاء تذكير دواء',
+            'UPDATE_MEDICATION_STATUS': 'تحديث حالة الدواء',
+            'MANAGE_MEDICATION': 'إدارة الأدوية (قديم)',
+            'CREATE_APPOINTMENT': 'حجز موعد',
+            'GET_APPOINTMENTS': 'عرض المواعيد',
+            'CANCEL_APPOINTMENT': 'إلغاء موعد',
+            'CALL_CONTACT': 'إجراء مكالمة',
+            'SEND_MESSAGE': 'إرسال رسالة',
+            'SOS': 'طوارئ (SOS)',
+            'CONFIRM_SOS': 'تأكيد طوارئ',
+            'UNCLEAR': 'غير واضح',
+            'OUT_OF_SCOPE': 'خارج النطاق'
+        };
+
+        const SCENARIOS = {
+            'GET_MEDICATIONS': [
+                { name: 'نجاح (مع أدوية)', slots: { backend_result: '{"status":"success","data":[{"name":"دواء الضغط","dosage":"10mg","times":["8 صباحا"]}]}' }},
+                { name: 'قائمة فاضية', slots: { backend_result: '{"status":"success","data":[]}' }},
+                { name: 'فشل في الجلب', slots: { backend_result: '{"status":"failed"}' }},
+                { name: 'خدمة غير متاحة', slots: { backend_result: '{"status":"unavailable"}' }},
+                { name: 'غير موجود', slots: { backend_result: '{"status":"not_found"}' }},
+            ],
+            'GET_MEDICATION_SCHEDULE': [
+                { name: 'جدول متاح', slots: { medication_list: 'دواء الضغط (8 صباحاً)، دواء السكر (2 ظهراً)', next_dose_info: 'الجرعة القادمة: دواء الضغط في الساعة 8 صباحاً' }},
+                { name: 'لا توجد أدوية', slots: { medication_list: 'لا توجد أدوية مسجلة', next_dose_info: '' }},
+                { name: 'دواء محدد', slots: { medication_list: 'دواء الضغط: 8 صباحاً، 8 مساءً' }}
+            ],
+            'CREATE_MEDICATION_REMINDER': [
+                { name: 'نجاح', slots: { medication_name: 'دواء الضغط', time: 'الساعة 8 صباحاً', frequency_text: 'يومياً', backend_result: '{"status":"success"}' }},
+                { name: 'اسم الدواء مفقود', slots: { time: 'الساعة 8 صباحاً', backend_result: '{"status":"success"}' }},
+                { name: 'الوقت مفقود', slots: { medication_name: 'دواء الضغط', backend_result: '{"status":"success"}' }},
+                { name: 'كلاهما مفقود', slots: { backend_result: '{"status":"success"}' }},
+                { name: 'فشل الإنشاء', slots: { medication_name: 'دواء الضغط', time: 'الساعة 8 صباحاً', backend_result: '{"status":"failed"}' }}
+            ],
+            'UPDATE_MEDICATION_STATUS': [
+                { name: 'تم أخذ الدواء', slots: { medication_name: 'دواء الضغط', dose_status: 'taken', details: 'الجرعة الصباحية', backend_result: '{"status":"success"}' }},
+                { name: 'لم يتم أخذ الدواء', slots: { medication_name: 'دواء السكر', dose_status: 'skipped', details: 'نسيت الجرعة', backend_result: '{"status":"success"}' }},
+                { name: 'اسم الدواء مفقود', slots: { dose_status: 'taken', backend_result: '{"status":"success"}' }},
+                { name: 'فشل التحديث', slots: { medication_name: 'دواء الضغط', dose_status: 'taken', backend_result: '{"status":"failed"}' }},
+                { name: 'دواء غير موجود', slots: { medication_name: 'دواء غير معروف', dose_status: 'taken', backend_result: '{"status":"not_found"}' }}
+            ],
+            'MANAGE_MEDICATION': [
+                { name: 'حذف ناجح', slots: { action: 'حذف', medication_name: 'دواء الضغط', details: 'تم إزالة التذكير' }},
+                { name: 'تعديل ناجح', slots: { action: 'تعديل', medication_name: 'دواء السكر', dosage: '10 ملغ', frequency: 'مرتين يومياً' }},
+                { name: 'إضافة ناجحة', slots: { action: 'إضافة', medication_name: 'دواء جديد', dosage: '5 ملغ', frequency: 'يومياً' }},
+                { name: 'معلومات ناقصة', slots: { action: 'حذف' }}
+            ],
+            'CREATE_APPOINTMENT': [
+                { name: 'حجز ناجح', slots: { doctor_name: 'د. أحمد علي', date_time: 'غداً الساعة 10 صباحاً', location_text: 'في عيادة القلب', specialty: 'قلب', backend_result: '{"status":"success"}' }},
+                { name: 'الطبيب غير متاح', slots: { doctor_name: 'د. أحمد علي', date_time: 'غداً الساعة 10 صباحاً', location_text: 'غير متاح في هذا الموعد', backend_result: '{"status":"unavailable"}' }},
+                { name: 'فشل الحجز', slots: { doctor_name: 'د. أحمد علي', date_time: 'غداً الساعة 10 صباحاً', backend_result: '{"status":"failed"}' }},
+                { name: 'معلومات ناقصة', slots: { doctor_name: 'د. أحمد علي', backend_result: '{"status":"success"}' }}
+            ],
+            'GET_APPOINTMENTS': [
+                { name: 'مواعيد موجودة', slots: { backend_result: '{"status":"success","data":[{"doctor":"د. أحمد علي","datetime":"غداً 10 ص"},{"doctor":"د. سارة محمد","datetime":"بعد غد 2 ظ"}]}' }},
+                { name: 'لا توجد مواعيد', slots: { backend_result: '{"status":"success","data":[]}' }},
+                { name: 'فشل في الجلب', slots: { backend_result: '{"status":"failed"}' }},
+                { name: 'تصفية بتاريخ', slots: { backend_result: '{"status":"success","data":[{"doctor":"د. أحمد علي","datetime":"غداً 10 ص"}]}' }},
+            ],
+            'CANCEL_APPOINTMENT': [
+                { name: 'إلغاء ناجح', slots: { doctor_name: 'د. أحمد علي', date_time: 'غداً الساعة 10 صباحاً', confirmation: 'تم الإلغاء بنجاح', backend_result: '{"status":"success"}' }},
+                { name: 'موعد غير موجود', slots: { doctor_name: 'د. أحمد علي', date_time: 'غداً الساعة 10 صباحاً', backend_result: '{"status":"not_found"}' }},
+                { name: 'فشل الإلغاء', slots: { doctor_name: 'د. أحمد علي', date_time: 'غداً الساعة 10 صباحاً', backend_result: '{"status":"failed"}' }},
+                { name: 'معلومات ناقصة', slots: { doctor_name: 'د. أحمد علي', backend_result: '{"status":"success"}' }}
+            ],
+            'CALL_CONTACT': [
+                { name: 'اتصال ناجح', slots: { contact_name: 'ابني أحمد', phone_number: '01012345678', relationship: 'ابن', backend_result: '{"status":"success"}' }},
+                { name: 'فشل الاتصال', slots: { contact_name: 'ابني أحمد', backend_result: '{"status":"failed"}' }},
+                { name: 'جهة غير متاحة', slots: { contact_name: 'ابني أحمد', backend_result: '{"status":"unavailable"}' }},
+                { name: 'جهة الاتصال مفقودة', slots: { backend_result: '{"status":"success"}' }}
+            ],
+            'SEND_MESSAGE': [
+                { name: 'إرسال ناجح', slots: { contact_name: 'الدكتور أحمد', message_preview: 'متى موعدي القادم؟', full_message: 'مرحباً دكتور، متى موعدي القادم؟', backend_result: '{"status":"success"}' }},
+                { name: 'فشل الإرسال', slots: { contact_name: 'الدكتور أحمد', message_preview: 'متى موعدي القادم؟', backend_result: '{"status":"failed"}' }},
+                { name: 'خدمة غير متاحة', slots: { contact_name: 'الدكتور أحمد', message_preview: 'متى موعدي القادم؟', backend_result: '{"status":"unavailable"}' }},
+                { name: 'المستقبل مفقود', slots: { message_preview: 'متى موعدي القادم؟', backend_result: '{"status":"success"}' }},
+                { name: 'الرسالة مفقودة', slots: { contact_name: 'الدكتور أحمد', backend_result: '{"status":"success"}' }}
+            ],
+            'SOS': [
+                { name: 'تفعيل طوارئ', slots: { emergency_number: '123', location: 'القاهرة، مصر', emergency_contacts: 'ابني أحمد، زوجتي' }},
+                { name: 'بيانات جزئية', slots: { emergency_number: '123' }}
+            ],
+            'CONFIRM_SOS': [
+                { name: 'طلب تأكيد', slots: { emergency_number: '123', emergency_contacts: 'ابني أحمد' }},
+                { name: 'بدون بيانات', slots: {}}
+            ],
+            'UNCLEAR': [
+                { name: 'رد افتراضي', slots: {}}
+            ],
+            'OUT_OF_SCOPE': [
+                { name: 'رد افتراضي', slots: {}}
+            ]
+        };
+
+        const FIELD_DEFINITIONS = {
+            'GET_MEDICATIONS': [
+                { key: 'medication_list', label: 'قائمة الأدوية', type: 'textarea', placeholder: 'مثال: 1. دواء الضغط - 10 ملغ - يومياً\n2. دواء السكر - 500 ملغ - مرتين يومياً' },
+                { key: 'backend_result', label: 'Backend Result (JSON)', type: 'textarea', placeholder: '{"status":"success","data":[{"name":"دواء الضغط","dosage":"10mg","times":["8 صباحا"]}]} أو {"status":"empty"} أو {"status":"failed"}' }
+            ],
+            'GET_MEDICATION_SCHEDULE': [
+                { key: 'medication_list', label: 'قائمة الأدوية', type: 'textarea', placeholder: 'مثال: دواء الضغط (8 صباحاً)، دواء السكر (2 ظهراً)' },
+                { key: 'next_dose_info', label: 'معلومات الجرعة القادمة', type: 'text', placeholder: 'مثال: الجرعة القادمة: دواء الضغط في الساعة 8 صباحاً' },
+                { key: 'backend_result', label: 'Backend Result (JSON)', type: 'textarea', placeholder: '{"status":"success","data":[{"name":"دواء الضغط","times":["8 صباحا","8 مساء"]}]} أو {"status":"empty"} أو {"status":"failed"}' }
+            ],
+            'CREATE_MEDICATION_REMINDER': [
+                { key: 'medication_name', label: 'اسم الدواء', type: 'text', placeholder: 'مثال: دواء الضغط' },
+                { key: 'time', label: 'الوقت', type: 'text', placeholder: 'مثال: الساعة 8 صباحاً' },
+                { key: 'frequency_text', label: 'التكرار', type: 'text', placeholder: 'مثال: يومياً، أسبوعياً' },
+                { key: 'dosage', label: 'الجرعة', type: 'text', placeholder: 'مثال: 10 ملغ' },
+                { key: 'backend_result', label: 'Backend Result (JSON)', type: 'textarea', placeholder: '{"status":"success"} أو {"status":"failed"}' }
+            ],
+            'UPDATE_MEDICATION_STATUS': [
+                { key: 'medication_name', label: 'اسم الدواء', type: 'text', placeholder: 'مثال: دواء الضغط' },
+                { key: 'dose_status', label: 'حالة الجرعة', type: 'text', placeholder: 'مثال: taken أو skipped' },
+                { key: 'details', label: 'تفاصيل', type: 'text', placeholder: 'مثال: الجرعة الصباحية، نسيت الجرعة' },
+                { key: 'dosage', label: 'الجرعة', type: 'text', placeholder: 'مثال: 10 ملغ' },
+                { key: 'time_ref', label: 'الوقت المرجعي', type: 'text', placeholder: 'مثال: الصبح، النهارده، بكرة' },
+                { key: 'backend_result', label: 'Backend Result (JSON)', type: 'textarea', placeholder: '{"status":"success"} أو {"status":"failed"} أو {"status":"not_found"}' }
+            ],
+            'MANAGE_MEDICATION': [
+                { key: 'action', label: 'الإجراء', type: 'text', placeholder: 'مثال: حذف، تعديل، إضافة' },
+                { key: 'medication_name', label: 'اسم الدواء', type: 'text', placeholder: 'مثال: دواء الضغط' },
+                { key: 'details', label: 'تفاصيل', type: 'text', placeholder: 'مثال: تم إزالة التذكير' },
+                { key: 'dosage', label: 'الجرعة', type: 'text', placeholder: 'مثال: 10 ملغ' },
+                { key: 'frequency', label: 'التكرار', type: 'text', placeholder: 'مثال: مرتين يومياً' }
+            ],
+            'CREATE_APPOINTMENT': [
+                { key: 'doctor_name', label: 'اسم الطبيب', type: 'text', placeholder: 'مثال: د. أحمد علي' },
+                { key: 'date_time', label: 'التاريخ والوقت', type: 'text', placeholder: 'مثال: غداً الساعة 10 صباحاً' },
+                { key: 'location_text', label: 'الموقع', type: 'text', placeholder: 'مثال: في عيادة القلب' },
+                { key: 'specialty', label: 'التخصص', type: 'text', placeholder: 'مثال: قلب' },
+                { key: 'notes', label: 'ملاحظات', type: 'text', placeholder: 'مثال: إحضار التحاليل' },
+                { key: 'backend_result', label: 'Backend Result (JSON)', type: 'textarea', placeholder: '{"status":"success"} أو {"status":"failed"} أو {"status":"unavailable"}' }
+            ],
+            'GET_APPOINTMENTS': [
+                { key: 'appointments_list', label: 'قائمة المواعيد', type: 'textarea', placeholder: 'مثال: 1. د. أحمد - غداً 10 ص\n2. د. سارة - بعد غد 2 ظ' },
+                { key: 'no_appointments_text', label: 'نص إذا لا توجد مواعيد', type: 'text', placeholder: 'مثال: لا توجد مواعيد قادمة' },
+                { key: 'date_filter', label: 'تصفية بتاريخ', type: 'text', placeholder: 'مثال: غداً، هذا الأسبوع' },
+                { key: 'backend_result', label: 'Backend Result (JSON)', type: 'textarea', placeholder: '{"status":"success","data":[{"doctor":"د. أحمد","datetime":"غداً 10 ص"}]} أو {"status":"empty"} أو {"status":"failed"}' }
+            ],
+            'CANCEL_APPOINTMENT': [
+                { key: 'doctor_name', label: 'اسم الطبيب', type: 'text', placeholder: 'مثال: د. أحمد علي' },
+                { key: 'date_time', label: 'التاريخ والوقت', type: 'text', placeholder: 'مثال: غداً الساعة 10 صباحاً' },
+                { key: 'confirmation', label: 'تأكيد الإلغاء', type: 'text', placeholder: 'مثال: تم الإلغاء بنجاح' },
+                { key: 'backend_result', label: 'Backend Result (JSON)', type: 'textarea', placeholder: '{"status":"success"} أو {"status":"failed"} أو {"status":"not_found"}' }
+            ],
+            'CALL_CONTACT': [
+                { key: 'contact_name', label: 'اسم جهة الاتصال', type: 'text', placeholder: 'مثال: ابني أحمد' },
+                { key: 'phone_number', label: 'رقم الهاتف', type: 'text', placeholder: 'مثال: 01012345678' },
+                { key: 'relationship', label: 'العلاقة', type: 'text', placeholder: 'مثال: ابن، ابنة، زوج' },
+                { key: 'backend_result', label: 'Backend Result (JSON)', type: 'textarea', placeholder: '{"status":"success"} أو {"status":"failed"} أو {"status":"unavailable"}' }
+            ],
+            'SEND_MESSAGE': [
+                { key: 'contact_name', label: 'اسم المستلم', type: 'text', placeholder: 'مثال: الدكتور أحمد' },
+                { key: 'message_preview', label: 'نص الرسالة (معاينة)', type: 'text', placeholder: 'مثال: متى موعدي القادم؟' },
+                { key: 'full_message', label: 'الرسالة الكاملة', type: 'textarea', placeholder: 'مثال: مرحباً دكتور، متى موعدي القادم؟' },
+                { key: 'backend_result', label: 'Backend Result (JSON)', type: 'textarea', placeholder: '{"status":"success"} أو {"status":"failed"} أو {"status":"unavailable"}' }
+            ],
+            'SOS': [
+                { key: 'emergency_number', label: 'رقم الطوارئ', type: 'text', placeholder: 'مثال: 123' },
+                { key: 'location', label: 'الموقع', type: 'text', placeholder: 'مثال: القاهرة، مصر' },
+                { key: 'emergency_contacts', label: 'جهات اتصال الطوارئ', type: 'text', placeholder: 'مثال: ابني أحمد، زوجتي' }
+            ],
+            'CONFIRM_SOS': [
+                { key: 'emergency_number', label: 'رقم الطوارئ', type: 'text', placeholder: 'مثال: 123' },
+                { key: 'emergency_contacts', label: 'جهات اتصال الطوارئ', type: 'text', placeholder: 'مثال: ابني أحمد' }
+            ],
+            'UNCLEAR': [],
+            'OUT_OF_SCOPE': []
+        };
+
+        // Initialize on load
+        document.addEventListener('DOMContentLoaded', function() {
+            initIntentDropdown();
+            initAllIntentsList();
+        });
+
+        function initIntentDropdown() {
+            const select = document.getElementById('template-intent');
+            for (const [category, intents] of Object.entries(INTENT_CATEGORIES)) {
+                const optgroup = document.createElement('optgroup');
+                optgroup.label = getCategoryName(category);
+                for (const intent of intents) {
+                    const option = document.createElement('option');
+                    option.value = intent;
+                    option.textContent = INTENT_ARABIC[intent] || intent;
+                    optgroup.appendChild(option);
+                }
+                select.appendChild(optgroup);
+            }
+            // Trigger change to load first intent's fields
+            select.dispatchEvent(new Event('change'));
+        }
+
+        function getCategoryName(category) {
+            const names = {
+                'medication': '💊 إدارة الأدوية',
+                'appointment': '📅 المواعيد',
+                'communication': '📞 المكالمات والرسائل',
+                'emergency': '🚨 الطوارئ',
+                'system': '⚙️ النظام'
+            };
+            return names[category] || category;
+        }
+
+        function initAllIntentsList() {
+            const container = document.getElementById('all-intents-list');
+            for (const [category, intents] of Object.entries(INTENT_CATEGORIES)) {
+                const catDiv = document.createElement('div');
+                catDiv.className = 'intent-category';
+                catDiv.textContent = getCategoryName(category);
+                catDiv.style.width = '100%';
+                container.appendChild(catDiv);
+                for (const intent of intents) {
+                    const btn = document.createElement('span');
+                    btn.className = 'example-btn';
+                    btn.textContent = INTENT_ARABIC[intent] || intent;
+                    btn.onclick = () => selectIntent(intent);
+                    container.appendChild(btn);
+                }
+            }
+        }
+
+        function selectIntent(intent) {
+            document.getElementById('template-intent').value = intent;
+            updateFields();
+            showTab('templates');
+        }
+
+        function updateFields() {
+            const intent = document.getElementById('template-intent').value;
+            const fieldsContainer = document.getElementById('fields');
+            const scenariosContainer = document.getElementById('scenarios');
+
+            // Update scenarios
+            scenariosContainer.innerHTML = '';
+            if (SCENARIOS[intent]) {
+                SCENARIOS[intent].forEach((scenario, idx) => {
+                    const btn = document.createElement('span');
+                    btn.className = 'scenario-btn';
+                    btn.textContent = scenario.name;
+                    btn.onclick = () => loadScenario(intent, idx);
+                    scenariosContainer.appendChild(btn);
+                });
+            }
+
+            // Update fields
+            fieldsContainer.innerHTML = '';
+            const fields = FIELD_DEFINITIONS[intent] || [];
+            fields.forEach(field => {
+                const div = document.createElement('div');
+                div.className = 'field';
+                const label = document.createElement('label');
+                label.textContent = field.label;
+                div.appendChild(label);
+                let input;
+                if (field.type === 'textarea') {
+                    input = document.createElement('textarea');
+                    input.rows = 3;
+                } else {
+                    input = document.createElement('input');
+                    input.type = 'text';
+                }
+                input.id = 'field-' + field.key;
+                input.placeholder = field.placeholder || '';
+                div.appendChild(input);
+                fieldsContainer.appendChild(div);
+            });
+        }
+
+        function loadScenario(intent, scenarioIdx) {
+            const scenario = SCENARIOS[intent][scenarioIdx];
+            if (!scenario) return;
+            for (const [key, value] of Object.entries(scenario.slots)) {
+                const input = document.getElementById('field-' + key);
+                if (input) input.value = value;
+            }
+        }
+
+        function gatherSlots() {
+            const intent = document.getElementById('template-intent').value;
+            const fields = FIELD_DEFINITIONS[intent] || [];
+            const slots = {};
+            fields.forEach(field => {
+                const input = document.getElementById('field-' + field.key);
+                if (input && input.value.trim()) {
+                    slots[field.key] = input.value.trim();
+                }
+            });
+            return slots;
+        }
+
+        async function generateResponse() {
+            const intent = document.getElementById('template-intent').value;
+            const slots = gatherSlots();
+            // Backend result from UI field
+            const backendResultText = document.getElementById('field-backend_result')?.value?.trim();
+            let backend_result = {};
+            if (backendResultText) {
+                try {
+                    backend_result = JSON.parse(backendResultText);
+                } catch (e) {
+                    console.warn('Invalid backend_result JSON:', e);
+                }
+            }
+
+            const btn = document.querySelector('#tab-templates button');
+            btn.disabled = true;
+            btn.textContent = 'جارٍ التوليد...';
+
+            const resultDiv = document.getElementById('template-result');
+            const outputDiv = document.getElementById('template-output');
+            const dataDiv = document.getElementById('template-data');
+            resultDiv.classList.remove('show');
+            outputDiv.classList.remove('error');
+
+            try {
+                const response = await fetch('/template', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ intent: intent, slots: slots, backend_result: backend_result })
+                });
+                const data = await response.json();
+
+                if (data.error) {
+                    outputDiv.textContent = 'خطأ: ' + data.error;
+                    outputDiv.classList.add('error');
+                } else {
+                    outputDiv.textContent = data.response;
+                    dataDiv.textContent = JSON.stringify({ intent: intent, slots: slots, backend_result: backend_result }, null, 2);
+                    dataDiv.style.display = 'block';
+                }
+
+                resultDiv.className = 'result show';
+                // Style based on intent
+                let className = 'result other';
+                if (intent === 'SOS') className = 'result sos';
+                else if (intent === 'CONFIRM_SOS') className = 'result confirm-sos';
+                else if (intent === 'CALL_CONTACT') className = 'result call-contact';
+                else if (intent === 'SEND_MESSAGE') className = 'result send-message';
+                else if (['CREATE_APPOINTMENT', 'GET_APPOINTMENTS', 'CANCEL_APPOINTMENT'].includes(intent)) className = 'result appointment';
+                else if (['GET_MEDICATIONS', 'GET_MEDICATION_SCHEDULE', 'CREATE_MEDICATION_REMINDER', 'UPDATE_MEDICATION_STATUS', 'MANAGE_MEDICATION'].includes(intent)) className = 'result medication';
+                else if (intent === 'OUT_OF_SCOPE') className = 'result out-of-scope';
+                resultDiv.className = className + ' show';
+            } catch (err) {
+                outputDiv.textContent = 'خطأ في الاتصال: ' + err.message;
+                outputDiv.classList.add('error');
+                resultDiv.className = 'result error show';
+            } finally {
+                btn.disabled = false;
+                btn.textContent = 'توليد الرد';
+            }
+        }
+
+        // Allow Enter key to submit in NLU tab
+        document.getElementById('utterance').addEventListener('keypress', function(e) {
+            if (e.key === 'Enter' && !e.shiftKey) {
+                e.preventDefault();
+                testUtterance();
+            }
+        });
+    </script>
+</body>
+</html>
