@@ -1,0 +1,2 @@
+models/ARBERTv2_C_inv_freq/*.safetensors filter=lfs diff=lfs merge=lfs -text
+models/kandil7_marbert/*.safetensors filter=lfs diff=lfs merge=lfs -text

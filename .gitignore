@@ -55,7 +55,10 @@ logs/
 # models/*.safetensors
 # models/*.pt
 # models/*.pth
-models/
+models/*
+# Allow required inference models (tracked via Git LFS)
+!models/ARBERTv2_C_inv_freq/
+!models/kandil7_marbert/
 
 # Data
 data/

@@ -1,0 +1,18 @@
+{
+  "model": "UBC-NLP/ARBERTv2",
+  "best_epoch": 8,
+  "best_validation": {
+    "val_loss": 0.7965791241877014,
+    "accuracy": 0.8499754058042303,
+    "macro_f1_observed": 0.8178975830560554,
+    "macro_f1_60": 0.8178975830560554,
+    "weighted_f1": 0.849778799079451,
+    "macro_precision_60": 0.8296373814745481,
+    "macro_recall_60": 0.821262355558815,
+    "epoch": 8,
+    "train_loss": 0.0831384401492139
+  },
+  "training_seconds": 734.48,
+  "test_loaded": false,
+  "test_evaluated": false
+}
