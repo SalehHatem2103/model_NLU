@@ -1,0 +1,2 @@
+cd E:\code\python\sanad_ai
+& "C:\Program Files\Git\bin\git.exe" push -u https://SaleHatem2103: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@github.com/SaleHatem2103/model_NLU.git main
