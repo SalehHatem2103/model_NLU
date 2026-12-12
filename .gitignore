@@ -34,6 +34,9 @@ ENV/
 .env.production
 .env.*.local
 
+# Private handoff files (SECRETS - NEVER COMMIT)
+BACKEND_HANDOFF_PRIVATE.txt
+
 # IDE
 .vscode/
 .idea/
