@@ -1,7 +1,7 @@
 import requests
 import json
 
-BASE_URL = "http://127.0.0.1:8000"
+BASE_URL = "http://127.0.0.1:8010"
 
 def test_understand(text, expected_intent=None):
     r = requests.post(f"{BASE_URL}/api/v1/nlu/understand", json={"text": text})

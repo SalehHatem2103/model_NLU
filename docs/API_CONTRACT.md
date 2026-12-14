@@ -24,7 +24,7 @@ All model inference runs on the API server. The Backend only consumes the struct
 ```
 Production: https://api.sanad.example.com
 Staging:    https://api-staging.sanad.example.com
-Local:      http://localhost:8000
+Local:      http://localhost:8010
 ```
 
 ---

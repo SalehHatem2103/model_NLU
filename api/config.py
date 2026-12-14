@@ -18,7 +18,7 @@ class Settings(BaseSettings):
 
     # Server Configuration
     host: str = "0.0.0.0"
-    port: int = 8000
+    port: int = 8010
     workers: int = 1
     reload: bool = False
 

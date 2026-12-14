@@ -129,12 +129,17 @@ def run_nlu_understanding(text: str) -> NLUResult:
     """
     request_id = str(uuid.uuid4())[:8]
 
+    # DEBUG: Log the received text
+    logger.info(f"NLU Input: text={text!r}, bytes={text.encode('utf-8')!r}")
+
     # Run the existing NLU router
     result = route(text)
     intent = result.get("intent", "OUT_OF_SCOPE")
     source = result.get("source", "none")
     confidence = result.get("conf")
     detail = result.get("detail", "")
+
+    logger.info(f"NLU Result: intent={intent}, source={source}, detail={detail}")
 
     # Extract slots using existing slot extraction
     try:

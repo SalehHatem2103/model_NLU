@@ -60,16 +60,16 @@ RESPONSE_TEMPLATES: Dict[SANADIntent, ResponseTemplate] = {
     SANADIntent.GET_MEDICATIONS: ResponseTemplate(
         intent=SANADIntent.GET_MEDICATIONS,
         template="دي قائمة أدويتك المسجلة عندنا: {medication_list}",
-        required_slots=("medication_list",),
-        optional_slots=(),
+        required_slots=(),  # Backend provides medication_list, not user
+        optional_slots=("medication_list",),
         followup="عايز تشوف قائمة أدويتك؟"
     ),
 
     SANADIntent.GET_MEDICATION_SCHEDULE: ResponseTemplate(
         intent=SANADIntent.GET_MEDICATION_SCHEDULE,
         template="دي مواعيد أدويتك: {medication_list}. {next_dose_info}",
-        required_slots=("medication_list",),
-        optional_slots=("next_dose_info",),
+        required_slots=(),  # Backend provides medication_list, not user
+        optional_slots=("medication_list", "next_dose_info"),
         followup="هل تريد معرفة مواعيد دواء معين؟"
     ),
 
@@ -716,7 +716,37 @@ def _format_create_appointment(slots: Dict[str, Any], backend_result: Dict[str, 
 def _format_get_appointments(slots: Dict[str, Any], backend_result: Dict[str, Any]) -> str:
     """Format response for GET_APPOINTMENTS with backend result handling."""
     status = backend_result.get("status", "success")
+
+    # Try to get appointments from backend data (array of appointment objects)
+    data = backend_result.get("data", [])
+    if isinstance(data, dict):
+        appointments = data.get("appointments", [])
+    elif isinstance(data, list):
+        appointments = data
+    else:
+        appointments = backend_result.get("appointments", [])
+
+    # Fallback to appointments_list string if no structured data
     appointments_list = slots.get("appointments_list", "") or backend_result.get("appointments_list", "")
+    if not appointments and appointments_list:
+        # Use the string directly
+        pass
+    elif appointments:
+        # Convert appointment objects to display string
+        parts = []
+        for appt in appointments:
+            if isinstance(appt, dict):
+                doctor = appt.get("doctor", appt.get("doctor_name", ""))
+                time = appt.get("time", appt.get("date_time", ""))
+                location = appt.get("location", appt.get("location_text", ""))
+                appt_str = f"{doctor} في {time}"
+                if location:
+                    appt_str += f" ({location})"
+                parts.append(appt_str)
+            else:
+                parts.append(str(appt))
+        appointments_list = "، ".join(parts)
+
     no_appointments_text = slots.get("no_appointments_text", "") or backend_result.get("no_appointments_text", "")
     date_filter = slots.get("date_filter", "") or backend_result.get("date_filter", "")
 
@@ -846,7 +876,7 @@ def _format_confirm_sos(slots: Dict[str, Any], backend_result: Dict[str, Any]) -
     parts = [f"يبدو أنك في موقف طارئ. هل تريدني أن أتصل بالطوارئ ({emergency_number})"]
     if emergency_contacts:
         parts.append(f"أو بأحد جهات الاتصال: {emergency_contacts}")
-    parts.append('قل "نعم" للتأكيد أو "لا" للإلغاء.')
+    parts.append(' قل "نعم" للتأكيد أو "لا" للإلغاء.')  # Leading space for proper join
     return " ".join(parts)
 
 

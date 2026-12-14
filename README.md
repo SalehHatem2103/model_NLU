@@ -235,7 +235,7 @@ CONFIRM_SOS                  0            0           0            0            
 
 ### Base URL
 ```
-http://localhost:8000        # Local
+http://localhost:8010        # Local
 https://<tunnel>.trycloudflare.com  # Cloudflare Quick Tunnel
 ```
 
@@ -396,17 +396,17 @@ copy .env.example .env
 # Edit .env with your API_KEY and settings
 
 # 6. Start API server
-python -m uvicorn api.main:app --host 127.0.0.1 --port 8000 --log-level info
+python -m uvicorn api.main:app --host 127.0.0.1 --port 8010 --log-level info
 ```
 
 ### Verify Installation
 
 ```powershell
 # Health check
-curl http://127.0.0.1:8000/health
+curl http://127.0.0.1:8010/health
 
 # NLU test
-curl -X POST http://127.0.0.1:8000/api/v1/nlu/understand `
+curl -X POST http://127.0.0.1:8010/api/v1/nlu/understand `
   -H "Content-Type: application/json" `
   -d '{"text": "فكرني بالدواء الساعة 8"}'
 ```
@@ -418,7 +418,7 @@ curl -X POST http://127.0.0.1:8000/api/v1/nlu/understand `
 | `API_KEY` | (empty) | Bearer token for authentication |
 | `DEVICE` | `cpu` | Inference device: `cpu` or `cuda` |
 | `HOST` | `0.0.0.0` | Server bind address |
-| `PORT` | `8000` | Server port |
+| `PORT` | `8010` | Server port |
 | `WORKERS` | `1` | Uvicorn workers (production) |
 | `CORS_ORIGINS` | `*` | Allowed CORS origins |
 | `LOG_LEVEL` | `INFO` | Logging level |
@@ -440,7 +440,7 @@ python -m pytest scripts/tests/test_medication_rules.py -v
 ### API Integration Tests
 
 ```powershell
-# Requires running API server on http://127.0.0.1:8000
+# Requires running API server on http://127.0.0.1:8010
 python -m pytest tests/test_api.py -v
 ```
 

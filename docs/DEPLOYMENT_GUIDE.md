@@ -28,7 +28,7 @@ docker build -t sanad-nlu-api:latest .
 ```bash
 docker run -d \
   --name sanad-nlu-api \
-  -p 8000:8000 \
+  -p 8010:8010 \
   -e API_KEY="your-secure-api-key-here" \
   -e DEVICE=cpu \
   -e LOG_LEVEL=INFO \
@@ -39,7 +39,7 @@ docker run -d \
 ### 3. Verify
 
 ```bash
-curl http://localhost:8000/health
+curl http://localhost:8010/health
 ```
 
 Expected response:
@@ -88,16 +88,16 @@ DEVICE=cpu  # or cuda if GPU available
 
 ```bash
 # Development (with auto-reload)
-uvicorn api.main:app --host 0.0.0.0 --port 8000 --reload
+uvicorn api.main:app --host 0.0.0.0 --port 8010 --reload
 
 # Production
-uvicorn api.main:app --host 0.0.0.0 --port 8000 --workers 4
+uvicorn api.main:app --host 0.0.0.0 --port 8010 --workers 4
 ```
 
 ### 5. Verify
 
 ```bash
-curl http://localhost:8000/health
+curl http://localhost:8010/health
 ```
 
 ---
@@ -114,7 +114,7 @@ services:
     build: .
     container_name: sanad-nlu-api
     ports:
-      - "8000:8000"
+      - "8010:8010"
     environment:
       - API_KEY=${API_KEY}
       - DEVICE=cpu
@@ -124,7 +124,7 @@ services:
       - ./models:/app/models:ro
     restart: unless-stopped
     healthcheck:
-      test: ["CMD", "python", "-c", "import requests; requests.get('http://localhost:8000/health', timeout=5)"]
+      test: ["CMD", "python", "-c", "import requests; requests.get('http://localhost:8010/health', timeout=5)"]
       interval: 30s
       timeout: 10s
       retries: 3
@@ -162,7 +162,7 @@ docker compose up -d
 docker compose logs -f nlu-api
 
 # Check health
-curl http://localhost:8000/health
+curl http://localhost:8010/health
 ```
 
 ---
@@ -203,7 +203,7 @@ Mount model directory as read-only volume (shown above).
 ```bash
 docker run -d \
   --gpus all \
-  -p 8000:8000 \
+  -p 8010:8010 \
   -e DEVICE=cuda \
   -v $(pwd)/models:/app/models:ro \
   sanad-nlu-api:latest
@@ -227,7 +227,7 @@ events {
 
 http {
     upstream nlu_api {
-        server nlu-api:8000;
+        server nlu-api:8010;
     }
 
     server {
@@ -292,7 +292,7 @@ spec:
       - name: nlu-api
         image: your-registry/sanad-nlu-api:latest
         ports:
-        - containerPort: 8000
+        - containerPort: 8010
         env:
         - name: API_KEY
           valueFrom:
@@ -317,13 +317,13 @@ spec:
         livenessProbe:
           httpGet:
             path: /health
-            port: 8000
+            port: 8010
           initialDelaySeconds: 60
           periodSeconds: 30
         readinessProbe:
           httpGet:
             path: /health
-            port: 8000
+            port: 8010
           initialDelaySeconds: 30
           periodSeconds: 10
       volumes:
@@ -339,8 +339,8 @@ spec:
   selector:
     app: sanad-nlu-api
   ports:
-  - port: 8000
-    targetPort: 8000
+  - port: 8010
+    targetPort: 8010
   type: ClusterIP
 ```
 
@@ -351,10 +351,10 @@ spec:
 ### Health Check Endpoint
 ```bash
 # Basic
-curl http://localhost:8000/health
+curl http://localhost:8010/health
 
 # With details
-curl -H "X-API-Key: your-key" http://localhost:8000/health | jq .
+curl -H "X-API-Key: your-key" http://localhost:8010/health | jq .
 ```
 
 ### Key Metrics to Monitor
@@ -417,7 +417,7 @@ docker logs sanad-nlu-api
 ### Health Check Fails
 ```bash
 # Test inside container
-docker exec sanad-nlu-api python -c "import requests; print(requests.get('http://localhost:8000/health').json())"
+docker exec sanad-nlu-api python -c "import requests; print(requests.get('http://localhost:8010/health').json())"
 
 # Check if models loaded
 docker exec sanad-nlu-api python -c "from api.model_loader import is_ready; print(is_ready())"

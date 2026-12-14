@@ -13,7 +13,7 @@
 #>
 
 param(
-    [string]$ApiPort = 8000,
+    [string]$ApiPort = 8010,
     [string]$PythonCmd = "py",
     [string]$CloudflaredPath = "C:\Program Files (x86)\cloudflared\cloudflared.exe",
     [string]$ProjectPath = "E:\code\python\sanad_ai",
@@ -51,7 +51,7 @@ if (-not (Test-Path $arbertPath) -or -not (Test-Path $kandilPath)) {
     exit 1
 }
 
-Write-Host "✓ Models found" -ForegroundColor Green
+Write-Host "[OK] Models found" -ForegroundColor Green
 Write-Host "  ARBERTv2: $arbertPath" -ForegroundColor Gray
 Write-Host "  Kandil7:  $kandilPath" -ForegroundColor Gray
 Write-Host ""
@@ -59,9 +59,9 @@ Write-Host ""
 # Set API key if provided
 if ($ApiKey) {
     $env:API_KEY = $ApiKey
-    Write-Host "✓ API_KEY set" -ForegroundColor Green
+    Write-Host "[OK] API_KEY set" -ForegroundColor Green
 } else {
-    Write-Host "⚠ No API_KEY set - authentication disabled" -ForegroundColor Yellow
+    Write-Host "[WARN] No API_KEY set - authentication disabled" -ForegroundColor Yellow
 }
 
 # Start API Server
@@ -92,7 +92,7 @@ if (-not $apiReady) {
     exit 1
 }
 
-Write-Host "✓ API is healthy" -ForegroundColor Green
+Write-Host "[OK] API is healthy" -ForegroundColor Green
 Write-Host ""
 
 # Start Cloudflare Quick Tunnel
@@ -124,7 +124,7 @@ if (-not $tunnelUrl) {
 
 Write-Host "" -ForegroundColor Green
 Write-Host "==========================================" -ForegroundColor Green
-Write-Host "✓ TUNNEL ACTIVE" -ForegroundColor Green
+Write-Host "[OK] TUNNEL ACTIVE" -ForegroundColor Green
 Write-Host "==========================================" -ForegroundColor Green
 Write-Host ""
 Write-Host "Public API URL: $tunnelUrl" -ForegroundColor Cyan
@@ -140,7 +140,7 @@ if ($ApiKey) {
     Write-Host "Authentication: Bearer Token required" -ForegroundColor Yellow
     Write-Host "Header: Authorization: Bearer YOUR_API_KEY" -ForegroundColor White
 } else {
-    Write-Host "⚠ Authentication: DISABLED (no API_KEY set)" -ForegroundColor Yellow
+    Write-Host "[WARN] Authentication: DISABLED (no API_KEY set)" -ForegroundColor Yellow
     Write-Host "   Set API_KEY in .env or pass -ApiKey parameter" -ForegroundColor Gray
 }
 
