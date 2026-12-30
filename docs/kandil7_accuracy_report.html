@@ -1,0 +1,274 @@
+<title>Kandil7 MARBERT Accuracy Report</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="claude:search" content="Verified Kandil7 MARBERT accuracy metrics for the SANAD NLU pipeline: 96.5% accuracy on the deduplicated test set (n=86, seed 0), source files, caveats, and why it is not directly comparable to ARBERTv2. A reference document for model documentation.">
+<style>
+/* Layout: single column, side gutters clearing phone safe areas, content max-width for reading. */
+:root {
+  --bg: #ffffff;
+  --fg: #1a1a1a;
+  --muted: #5c5c5c;
+  --line: #e2e2e2;
+  --accent: #0b6e4f;
+  --accent-dark: #085a3f;
+  --warn: #b3541e;
+  --ok: #1e7a3c;
+  --chip-bg: #f3f6f4;
+  --border: #d8d8d8;
+  --table-head-bg: #f7f7f7;
+  --code-bg: #f2f2f2;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0e0e10;
+    --fg: #e8e8ea;
+    --muted: #a6a6ab;
+    --line: #2a2a2f;
+    --accent: #5ec98e;
+    --accent-dark: #4bb078;
+    --warn: #e88355;
+    --ok: #6ecf8a;
+    --chip-bg: #16171b;
+    --border: #333339;
+    --table-head-bg: #18181c;
+    --code-bg: #141418;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0e0e10;
+  --fg: #e8e8ea;
+  --muted: #a6a6ab;
+  --line: #2a2a2f;
+  --accent: #5ec98e;
+  --accent-dark: #4bb078;
+  --warn: #e88355;
+  --ok: #6ecf8a;
+  --chip-bg: #16171b;
+  --border: #333339;
+  --table-head-bg: #18181c;
+  --code-bg: #141418;
+  color-scheme: dark;
+}
+body {
+  background: var(--bg);
+  color: var(--fg);
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  font-size: 15px;
+  line-height: 1.6;
+  margin: 0;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 24px;
+  max-width: 900px;
+}
+a { color: var(--accent); text-decoration: underline; }
+h1, h2, h3, h4 { font-family: "Space Grotesk", Inter, sans-serif; line-height: 1.25; color: var(--fg); }
+h1 { font-size: 30px; margin: 0 0 4px 0; text-wrap: balance; }
+h2 { font-size: 20px; margin: 32px 0 10px 0; }
+h3 { font-size: 17px; margin: 24px 0 8px 0; }
+h4 { font-size: 15px; margin: 18px 0 6px 0; font-weight: 600; }
+p { margin: 0 0 12px 0; }
+strong { color: var(--fg); }
+.lead { color: var(--muted); font-size: 14px; margin-top: 4px; }
+.status { display: inline-block; font-size: 12px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; padding: 2px 8px; border-radius: 10px; }
+.status--verified { background: #dcf7e7; color: var(--ok); }
+.status--verified-dark { background: #16331f; color: #8ee0a8; }
+table { border-collapse: collapse; width: 100%; margin: 10px 0 16px 0; font-size: 14px; }
+th, td { border: 1px solid var(--border); padding: 6px 9px; text-align: left; vertical-align: top; }
+th { background: var(--table-head-bg); font-weight: 600; color: var(--fg); font-size: 12.5px; text-transform: uppercase; letter-spacing: 0.04em; }
+tr:nth-child(even) td { background: rgba(0,0,0,0.02); }
+tr:nth-child(even) td, tr:nth-child(even) th { }
+.wrap { overflow-x: auto; }
+.kv { margin: 10px 0 16px 0; }
+.kv td:first-child { width: 30%; font-weight: 600; color: var(--muted); }
+.flag { font-weight: 700; }
+.flag--ok { color: var(--ok); }
+.flag--warn { color: var(--warn); }
+.code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 12.5px; background: var(--code-bg); padding: 2px 6px; border-radius: 6px; color: var(--fg); }
+pre.codeblock { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 12.5px; background: var(--code-bg); padding: 12px; border-radius: 8px; overflow-x: auto; margin: 10px 0 16px 0; white-space: pre; color: var(--fg); }
+.card { border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px; margin: 14px 0; background: var(--chip-bg); }
+.section { margin: 26px 0; }
+.section h2 { border-bottom: 2px solid var(--line); padding-bottom: 6px; margin-bottom: 14px; }
+.small { font-size: 13px; color: var(--muted); }
+ul, ol { margin: 4px 0 12px 0; padding-left: 20px; }
+li { margin: 3px 0; }
+.caveat { border-left: 3px solid var(--warn); padding-left: 12px; margin: 12px 0; background: var(--chip-bg); }
+.note { font-size: 13px; color: var(--muted); }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { .wrap {} }
+}
+</style>
+
+<main>
+<h1>Kandil7 MARBERT Accuracy Report</h1>
+<p class="lead">Verified Kandil7 MARBERT metrics for the SANAD NLU pipeline &mdash; read directly from project files. No fabricated figures; caveats noted where data is missing.</p>
+
+<div class="card">
+  <span class="status status--verified">Verified against project files</span>
+</div>
+
+<div class="section">
+<h2>1. Headline results</h2>
+<p>Kandil7 is a fine-tuned <code class="code">UBC-NLP/MARBERT</code> intent classifier for the SANAD call/message/emergency domain (10 classes). It runs after rule-based routing in <code class="code">nlu_router.py</code> and maps its labels via <code class="code">KANDIL_MAP</code> (<code class="code">call_contact &rarr; CALL_CONTACT</code>, <code class="code">send_whatsapp</code>/<code class="code">send_voice_message &rarr; SEND_MESSAGE</code>).</p>
+
+<h3>Official Kandil7 results &mdash; primary metric</h3>
+<div class="card">
+<table class="kv">
+<tbody>
+<tr><td>Evaluation Dataset</td><td>Deduplicated Test Set</td></tr>
+<tr><td>Number of Test Samples</td><td>86</td></tr>
+<tr><td>Accuracy on the Deduplicated Test Set</td><td><strong>96.5%</strong> (seed 0, saved model at <code class="code">models/kandil7_marbert</code>)</td></tr>
+<tr><td>Macro-F1 on the Deduplicated Test Set</td><td><strong>96.2%</strong> (seed 0)</td></tr>
+</tbody>
+</table>
+<p class="small">These results were obtained after removing duplicate samples from the test dataset. They correspond to the saved model with seed 0 (training: seed=0, epochs=10, lr=3e-5, batch=16, max_len=32, AdamW + linear warmup (10%)).</p>
+</div>
+
+<h3>Seed 0 &mdash; full results across all splits (saved checkpoint at <code class="code">models/kandil7_marbert</code>)</h3>
+<div class="wrap">
+<table>
+<thead><tr><th>Split</th><th>n</th><th>Accuracy</th><th>macro-F1</th><th>Source</th><th>Role</th></tr></thead>
+<tbody>
+<tr><td>test_dedup</td><td>86</td><td><strong>96.5%</strong> (0.965)</td><td><strong>96.2%</strong> (0.962)</td><td><code class="code">data/derived/kandil7_final_model_eval.txt</code> line 3</td><td><strong>Primary</strong></td></tr>
+<tr><td>test_original</td><td>102</td><td>97.1% (0.971)</td><td>97.5% (0.975)</td><td><code class="code">data/derived/kandil7_final_model_eval.txt</code> line 2</td><td>Secondary reference &mdash; original test split (before dedup)</td></tr>
+<tr><td>eval_dedup</td><td>19</td><td>100% (1.000)</td><td>100% (1.000)</td><td><code class="code">data/derived/kandil7_final_model_eval.txt</code> line 3</td><td>Held-out dev/eval split (small n=19 &mdash; indicative)</td></tr>
+</tbody>
+</table>
+</div>
+
+<h3>5-seed averages (<code class="code">data/derived/marbert_kandil7_results.json</code>)</h3>
+<div class="wrap">
+<table>
+<thead><tr><th>Split</th><th>n</th><th>Accuracy (mean &plusmn; std)</th><th>macro-F1 (mean &plusmn; std)</th><th>Role</th></tr></thead>
+<tbody>
+<tr><td>test_dedup</td><td>86</td><td><strong>96.5% &plusmn; 0.0</strong> (0.965 &plusmn; 0.000)</td><td><strong>97.0% &plusmn; 0.6</strong> (0.970 &plusmn; 0.006)</td><td>Primary (5-seed average)</td></tr>
+<tr><td>test_original</td><td>102</td><td>97.6% &plusmn; 0.5 (0.976 &plusmn; 0.005)</td><td>97.9% &plusmn; 0.5 (0.979 &plusmn; 0.005)</td><td>Secondary reference &mdash; original test split</td></tr>
+<tr><td>eval_dedup</td><td>19</td><td>100% &plusmn; 0.0 (1.000 &plusmn; 0.000)</td><td>100% &plusmn; 0.0 (1.000 &plusmn; 0.000)</td><td>Held-out dev/eval split</td></tr>
+</tbody>
+</table>
+</div>
+<p class="small">Single-seed and five-seed results are reported in separate tables above and are not mixed. Per-seed test_dedup accuracies: 0.965 &times; 5 (identical across seeds). Per-seed test_original accuracies: 0.971, 0.971, 0.980, 0.980, 0.980. eval_dedup: 1.000 on all five seeds (tiny n=19 set &mdash; see caveats below).</p>
+
+<h3>TF-IDF baseline for context (<code class="code">data/derived/baseline_kandil7_dedup.txt</code>)</h3>
+<p>Char n-gram TF-IDF + LogisticRegression (C=100) on the same splits:</p>
+<div class="wrap">
+<table>
+<thead><tr><th>Split</th><th>n</th><th>Accuracy</th><th>macro-F1</th></tr></thead>
+<tbody>
+<tr><td>TEST original</td><td>102</td><td>96.1%</td><td>95.9%</td></tr>
+<tr><td>TEST dedup</td><td>86</td><td>95.3%</td><td>94.5%</td></tr>
+<tr><td>EVAL dedup</td><td>19</td><td>100.0%</td><td>100.0%</td></tr>
+</tbody>
+</table>
+</div>
+<p class="small">Kandil7 MARBERT improves over the TF-IDF baseline on test_original (97.1% vs 96.1% acc) and test_dedup (96.5% vs 95.3% acc).</p>
+</div>
+
+<div class="section">
+<h2>2. What was measured</h2>
+<div class="wrap">
+<table class="kv">
+<tbody>
+<tr><td>Base model</td><td><code class="code">UBC-NLP/MARBERT</code> (Arabic BERT, 12-layer, hidden 768, 12 heads, vocab 100k, max position 512)</td></tr>
+<tr><td>Task</td><td>Single-label sequence classification, <code class="code">BertForSequenceClassification</code></td></tr>
+<tr><td>Classes (10)</td><td>call_contact, device_control, emergency, open_app, read_contacts, read_missed_calls, read_time, send_voice_message, send_whatsapp, set_alarm</td></tr>
+<tr><td>Dataset</td><td>Egyptian Voice Commands &mdash; <code class="code">raw/egyptian-voice-commands/egyptian_voice_commands/*.jsonl</code></td></tr>
+<tr><td>Raw splits</td><td>train=665, eval=49, test=102</td></tr>
+<tr><td>Dedup splits</td><td>train=661, eval=19, test=86 (dropped indices per <code class="code">data/derived/kandil7_dedup_index.json</code>)</td></tr>
+<tr><td>Label source</td><td><code class="code">messages[-1].content.function</code> from JSONL records</td></tr>
+<tr><td>Saved checkpoint</td><td><code class="code">models/kandil7_marbert</code> (<code class="code">transformers_version</code> 5.26.0, <code class="code">problem_type</code> single_label_classification)</td></tr>
+</tbody>
+</table>
+</div>
+<p class="note">These are <strong>held-out test metrics</strong>, not validation metrics: test_original/test_dedup are the held-out test split; eval_dedup is a held-out dev/eval split.</p>
+</div>
+
+<div class="section">
+<h2>3. Comparison with ARBERTv2 &mdash; not directly comparable</h2>
+<div class="wrap">
+<table>
+<thead><tr><th>Model</th><th>Dataset</th><th>Task</th><th>Metric type</th><th>Value</th></tr></thead>
+<tbody>
+<tr><td>Kandil7 MARBERT</td><td>Egyptian Voice Commands (dialect voice commands)</td><td>10 intent classes</td><td>held-out test (dedup, primary)</td><td>acc 96.5%, macro-F1 96.2% (seed 0, primary); acc 97.1%, macro-F1 97.5% (original test, secondary)</td></tr>
+<tr><td>ARBERTv2 (<code class="code">models/ARBERTv2_C_inv_freq</code>)</td><td>MASSIVE ar-SA</td><td>60 intent classes</td><td>validation</td><td>acc 85.0%, macro-F1 81.79%</td></tr>
+</tbody>
+</table>
+</div>
+<p class="flag--warn"><strong>Verdict:</strong> Kandil7 and ARBERTv2 solve different problems on different data (10 dialect voice-command classes vs 60-class MASSIVE ar-SA; test vs validation metrics; single saved seed vs baseline documentation). Their numbers must <strong>not</strong> be compared head-to-head. No same-data head-to-head exists in the repo. Both are strong within their own domains; neither figure implies superiority of one model over the other.</p>
+</div>
+
+<div class="section">
+<h2>4. What is NOT verified (do not cite as Kandil7 accuracy)</h2>
+<ul>
+<li><strong>Per-class breakdown for Kandil7 itself</strong> &mdash; <code class="code">kandil7_final_model_eval.txt</code> reports only aggregate accuracy and macro-F1. Per-class precision/recall/F1 for Kandil7 is not present in <code class="code">data/derived/</code>. (The per-class table in <code class="code">baseline_kandil7_dedup.txt</code> belongs to the TF-IDF baseline, not Kandil7.)</li>
+<li><strong><code class="code">scripts/tests/niyyah_evaluation/kandil7_niyyah_evaluation.json</code></strong> &mdash; Kandil7 evaluated on <code class="code">niyyah_test</code> (n=263, 5 classes): acc=62.7%, macro-F1=33.0%. This is an <strong>out-of-domain</strong> evaluation on a different dataset/label set; it is <strong>not</strong> Kandil7's accuracy on Egyptian Voice Commands and must not be cited as such.</li>
+<li><strong><code class="code">scripts/tests/niyyah_evaluation/paired_comparison/kandil7_classification_report.csv</code></strong> &mdash; macro-F1 0.768 on n=158, 3 classes. The exact comparison setup is undocumented; treat as an experiment artifact only.</li>
+<li><strong>eval_dedup n=19</strong> &mdash; 100% accuracy on a 19-sample set is statistically weak; treat as indicative, not conclusive.</li>
+</ul>
+</div>
+
+<div class="section">
+<h2>5. Documentation section ready for insertion</h2>
+<p>Insert the following block into <code class="code">docs/evaluation_report.md</code> after the "Calls/Messages (Kandil7)" subsection:</p>
+<pre class="codeblock">### Kandil7 MARBERT &mdash; verified model metrics
+
+Fine-tuned UBC-NLP/MARBERT (BertForSequenceClassification, 10 labels) on the Egyptian Voice
+Commands dataset (raw/egyptian-voice-commands/egyptian_voice_commands), dedup splits:
+train=661, eval=19, test=86. Training: seed=0, epochs=10, lr=3e-5, batch=16, max_len=32.
+Saved to models/kandil7_marbert. These are held-out TEST metrics.
+
+**Primary result (seed 0):**
+| Metric | Result |
+|--------|--------|
+| Evaluation Dataset | Deduplicated Test Set |
+| Number of Test Samples | 86 |
+| Accuracy on the Deduplicated Test Set | **96.5%** |
+| Macro-F1 on the Deduplicated Test Set | **96.2%** |
+
+These results were obtained after removing duplicate samples from the test dataset and correspond to the saved model with seed 0.
+
+| Split | n | Accuracy | macro-F1 | Source | Role |
+|-------|---|----------|----------|--------|------|
+| test_dedup | 86 | 96.5% | 96.2% | data/derived/kandil7_final_model_eval.txt | Primary |
+| test_original | 102 | 97.1% | 97.5% | data/derived/kandil7_final_model_eval.txt | Secondary &mdash; original test split (before dedup) |
+| eval_dedup | 19 | 100% | 100% | data/derived/kandil7_final_model_eval.txt | Held-out dev/eval (small n=19 &mdash; indicative) |
+
+5-seed averages (data/derived/marbert_kandil7_results.json):
+test_dedup acc 96.5% &plusmn; 0.0 / macro-F1 97.0% &plusmn; 0.6 (primary);
+test_original acc 97.6% &plusmn; 0.5 / macro-F1 97.9% &plusmn; 0.5 (secondary);
+eval_dedup acc 100% &plusmn; 0.0 / macro-F1 100% &plusmn; 0.0.
+
+TF-IDF baseline on the same splits (data/derived/baseline_kandil7_dedup.txt):
+test_original acc 96.1% / macro-F1 95.9% (n=102); test_dedup acc 95.3% / macro-F1 94.5% (n=86);
+eval_dedup 100% / 100% (n=19).
+
+Caveats: per-class breakdown for Kandil7 is not recorded; eval_dedup n=19 is small.
+The niyyah_test out-of-domain evaluation (acc 62.7%) is a different dataset and is not
+Kandil7's accuracy. Kandil7 vs ARBERTv2 are not directly comparable (different datasets,
+10 vs 60 classes, test vs validation metrics).</pre>
+</div>
+
+<div class="section">
+<h2>6. Evidence files</h2>
+<ul>
+<li><code class="code">data/derived/kandil7_final_model_eval.txt</code> &mdash; seed-0 results (lines 1&ndash;3)</li>
+<li><code class="code">data/derived/marbert_kandil7_results.json</code> &mdash; 5-seed results</li>
+<li><code class="code">data/derived/baseline_kandil7_dedup.txt</code> &mdash; TF-IDF baseline (and <code class="code">data/derived/baseline_kandil7.txt</code>: test_original acc 0.961 macro-F1 0.959, n=102)</li>
+<li><code class="code">data/derived/kandil7_dedup_index.json</code> &mdash; dropped indices per split</li>
+<li><code class="code">models/kandil7_marbert/config.json</code> &mdash; 10-label id2label/label2id, MARBERT config</li>
+<li><code class="code">scripts/train_save_kandil7.py</code> &mdash; training script (MODEL=UBC-NLP/MARBERT, LR=3e-5, EPOCHS=10, BATCH=16, SEED=0, MAX_LEN=32)</li>
+<li><code class="code">raw/egyptian-voice-commands/egyptian_voice_commands/</code> &mdash; source dataset (train=665, eval=49, test=102 raw)</li>
+</ul>
+</div>
+
+<div class="section">
+<h2>7. Where this appears</h2>
+<ul>
+<li><code class="code">docs/kandil7_accuracy_report.md</code> &mdash; full evidence-based report</li>
+<li><code class="code">docs/evaluation_report.md</code> &mdash; Kandil7 section inserted under Calls/Messages</li>
+<li><code class="code">C:\Users\saleh\.claude\projects\E--code-python-sanad-ai\memory\kandil7-metrics.md</code> &mdash; memory record with index pointer in MEMORY.md</li>
+</ul>
+</div>
+
+<p class="small">Prepared 2026-12-30. All figures verified against the files listed above; nothing fabricated.</p>
+</main>

@@ -129,7 +129,18 @@ flowchart TD
 - `call_contact` → `CALL_CONTACT`
 - `send_whatsapp` / `send_voice_message` → `SEND_MESSAGE`
 
-**Note:** Kandil7's standalone classification accuracy on the held-out test set is not independently reported in this repository. Its performance is measured as part of the integrated NLU pipeline (see [Evaluation Results](#evaluation-results)).
+**Note:** Kandil7's standalone classification accuracy is reported below on the held-out test set (see `data/derived/kandil7_final_model_eval.txt`). Its performance is also measured as part of the integrated NLU pipeline (see [Evaluation Results](#evaluation-results)).
+
+**Standalone metrics (held-out test, saved model with seed 0):**
+
+| Metric | Result |
+|--------|--------|
+| Evaluation Dataset | Deduplicated Test Set |
+| Number of Test Samples | 86 |
+| Accuracy on the Deduplicated Test Set | **96.5%** |
+| Macro-F1 on the Deduplicated Test Set | **96.2%** |
+
+These results were obtained after removing duplicate samples from the test dataset. The original test split (before dedup, n=102) reports 97.1% accuracy / 97.5% macro-F1 as a secondary reference. Five-seed averages: dedup test acc 96.5% ± 0.0 / macro-F1 97.0% ± 0.6.
 
 ---
 
@@ -510,7 +521,7 @@ model_NLU/
 | **Medication Evaluation** | `GET_MEDICATIONS` and `UPDATE_MEDICATION_STATUS` absent from held-out dataset; `MANAGE_MEDICATION` legacy label inflates error rate |
 | **Dialect Coverage** | Optimized for Egyptian Arabic; other dialects may have lower accuracy |
 | **ASR Robustness** | No explicit handling of transcription errors (e.g., homophones, missing diacritics) |
-| **Kandil7 Standalone Metrics** | Independent test-set accuracy not reported; measured only in integrated pipeline |
+| **Kandil7 Standalone Metrics** | 96.5% accuracy / 96.2% macro-F1 on deduplicated test set (n=86, seed 0, primary); 97.1% accuracy / 97.5% macro-F1 on original test split (n=102, secondary) |
 
 ### Planned Improvements
 

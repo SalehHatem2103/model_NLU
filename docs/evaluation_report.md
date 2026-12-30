@@ -89,6 +89,45 @@ Successfully implemented hybrid NLU architecture replacing MASSIVE model with AR
 
 **Issues:** Some confusion between call/message verbs; "واتساب"/"تيليجرام" context affects classification.
 
+### Kandil7 MARBERT — verified model metrics (dataset-level)
+
+Kandil7 is a fine-tuned `UBC-NLP/MARBERT` (BertForSequenceClassification, 10 labels) on the
+Egyptian Voice Commands dataset (`raw/egyptian-voice-commands/egyptian_voice_commands`),
+dedup splits: train=661, eval=19, test=86. Training: seed=0, epochs=10, lr=3e-5, batch=16,
+max_len=32. Saved checkpoint: `models/kandil7_marbert`. These are held-out TEST metrics.
+
+**Primary result (seed 0):**
+| Metric | Result |
+|--------|--------|
+| Evaluation Dataset | Deduplicated Test Set |
+| Number of Test Samples | 86 |
+| Accuracy on the Deduplicated Test Set | **96.5%** |
+| Macro-F1 on the Deduplicated Test Set | **96.2%** |
+
+These results were obtained after removing duplicate samples from the test dataset and correspond to the saved model with seed 0.
+
+| Split | n | Accuracy | macro-F1 | Source | Role |
+|-------|---|----------|----------|--------|------|
+| test_dedup | 86 | **96.5%** | **96.2%** | `data/derived/kandil7_final_model_eval.txt` | Primary |
+| test_original | 102 | 97.1% | 97.5% | `data/derived/kandil7_final_model_eval.txt` | Secondary — original test split (before dedup) |
+| eval_dedup | 19 | 100% | 100% | `data/derived/kandil7_final_model_eval.txt` | Held-out dev/eval (small n=19 — indicative) |
+
+5-seed averages (`data/derived/marbert_kandil7_results.json`):
+test_dedup acc 96.5% ± 0.0 / macro-F1 97.0% ± 0.6 (primary);
+test_original acc 97.6% ± 0.5 / macro-F1 97.9% ± 0.5 (secondary);
+eval_dedup acc 100% ± 0.0 / macro-F1 100% ± 0.0.
+
+TF-IDF baseline on the same splits (`data/derived/baseline_kandil7_dedup.txt`):
+test_original acc 96.1% / macro-F1 95.9% (n=102); test_dedup acc 95.3% / macro-F1 94.5% (n=86);
+eval_dedup 100% / 100% (n=19).
+
+**Caveats:** per-class precision/recall/F1 for Kandil7 itself is not recorded in
+`data/derived/`; eval_dedup n=19 is small, so 100% is indicative, not conclusive.
+The out-of-domain `niyyah_test` evaluation (acc 62.7%, macro-F1 33.0% on n=263, 5 classes)
+is a different dataset and is **not** Kandil7's accuracy. Kandil7 vs ARBERTv2 are not
+directly comparable: different datasets (Egyptian Voice Commands vs MASSIVE ar-SA),
+different class counts (10 vs 60), and test vs validation metrics.
+
 ### Out of Scope - TARGET: <5% false positive rate ✅
 
 | Metric | Value | Target | Status |
