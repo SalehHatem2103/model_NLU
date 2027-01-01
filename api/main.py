@@ -21,6 +21,7 @@ from api.schemas import (
     RenderResponse,
     HealthResponse,
     IntentsResponse,
+    IntentInfo,
     ErrorResponse,
 )
 from api.services import (

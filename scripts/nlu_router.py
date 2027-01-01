@@ -95,10 +95,6 @@ def route(text):
     if allc & {normalize(w) for w in {"هات", "هاتلي", "هاتلى"}} and allc & MEDICAL_CTX:
         return {"intent": "CALL_CONTACT", "source": "rule", "detail": "hat+medical", "conf": None}
 
-    # "كلم ... على التلجرام/تيليجرام/التليجرام/واتساب" -> SEND_MESSAGE (منصة رسائل)
-    if allc & CALL_VERBS and allc & {normalize(w) for w in {"تلجرام", "تيليجرام", "تليجرام", "واتساب", "واتس", "ماسنجر", "فيسبوك"}}:
-        return {"intent": "SEND_MESSAGE", "source": "rule", "detail": "call-verb+message-platform", "conf": None}
-
     # "أتكلم مع / تكلم مع / عايز أكلم" + سياق طبي -> CALL_CONTACT
     # (قبل gate و Kandil7 عشان النموذج ممكن يصنفها emergency بالخطأ)
     if allc & CALL_VERBS and {normalize(w) for w in {"مع", "ل"}}.intersection(allc) and allc & MEDICAL_CTX:
